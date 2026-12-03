@@ -1221,6 +1221,17 @@ body.authenticated{background:var(--ext-canvas)!important}
 #appShell .ext-primary .editable-text[data-field="comentario"]{min-height:92px!important;cursor:text}
 #appShell .ext-primary .editable-text[data-field="comentario"]:empty::before{content:attr(data-placeholder);color:#8494aa;pointer-events:none;font-weight:400}
 </style>
+<style>
+/* EXT 2.0.10: edición fiable de comentarios médicos */
+#appShell .ext-primary textarea.editable-text {
+ display:block!important; width:100%!important; min-height:170px!important;
+ resize:vertical!important; white-space:pre-wrap!important;
+ font-family:inherit!important; font-size:13px!important;
+ line-height:1.65!important; color:#20345c!important;
+ user-select:text!important; pointer-events:auto!important;
+}
+#appShell .ext-primary textarea.editable-text.appeal { min-height:150px!important; }
+</style>
 </head>
 <body>
 <div id="appShell" hidden>
@@ -1613,28 +1624,47 @@ function creditAmountFromLines(lines){
  return '';
 }
 function extractClientComment(lines){
- const source=lines.map(x=>String(x||'').trim());
- let start=-1, prefix='';
+ // Reconoce encabezados completos y partidos por la maquetación de tablas PDF.
+ // No confunde COMENTARIO INTERNO con el comentario dirigido al cliente.
+ const source=lines.map(x=>String(x||'').replace(/\s+/g,' ').trim());
+ const full=/^(?:COMENTARIOS?|OBSERVACIONES?)\s+(?:(?:PARA|AL)\s+)?(?:EL\s+)?CLIENTE\b\s*[:：-]?\s*/i;
+ const partial=/^(?:COMENTARIOS?|OBSERVACIONES?)(?:\s+(?:PARA|AL)(?:\s+EL)?)?\s*$/i;
+ let start=-1, consumed=0, first='';
  for(let i=0;i<source.length;i++){
-  if(!/^(?:COMENTARIO\s+PARA\b|OBSERVACIONES\s+PARA\b|COMENTARIO\s*$)/i.test(source[i]))continue;
-  const combined=source.slice(i,i+3).join(' ').replace(/\s+/g,' ');
-  if(/COMENTARIO\s+PARA\s+(?:EL\s+)?CLIENTE\b/i.test(combined)||
-     /COMENTARIO\s+PARA\s+EL\b/i.test(combined)||
-     /OBSERVACIONES\s+PARA\s+(?:EL\s+)?CLIENTE\b/i.test(combined)){
-   start=i;
-   prefix=source[i].replace(/^.*?(?:COMENTARIO\s+PARA\s+(?:EL\b\s*)?(?:CLIENTE)?|OBSERVACIONES\s+PARA\s+(?:EL\b\s*)?CLIENTE)\s*[:：-]?\s*/i,'');
-   if(/^(?:COMENTARIO|OBSERVACIONES)\b/i.test(prefix))prefix='';
+  const line=source[i];
+  let m=line.match(full);
+  if(m){start=i;first=line.slice(m[0].length).trim();break;}
+  if(partial.test(line)){
+   // Ejemplos: COMENTARIO PARA EL / CLIENTE,
+   // COMENTARIO PARA / EL CLIENTE, COMENTARIO / PARA EL CLIENTE.
+   for(let count=1;count<=2 && i+count<source.length;count++){
+    const combined=source.slice(i,i+count+1).join(' ');
+    m=combined.match(full);
+    if(m){
+     start=i;consumed=count;
+     first=combined.slice(m[0].length).trim();
+     break;
+    }
+   }
+   if(start>=0)break;
+  }
+  // A veces PDF.js intercala el contenido de la columna derecha
+  // antes de la palabra CLIENTE situada debajo en la columna izquierda.
+  const broken=line.match(/^(?:COMENTARIOS?|OBSERVACIONES?)\s+(?:PARA|AL)\s+EL\s+(.+)$/i);
+  if(broken && !/^CLIENTE\b/i.test(broken[1]) && /^CLIENTE\b/i.test(source[i+1]||'')){
+   start=i;consumed=1;
+   first=[broken[1],source[i+1].replace(/^CLIENTE\b\s*[:：-]?\s*/i,'')].filter(Boolean).join('\n');
    break;
   }
  }
  if(start<0)return '';
  const output=[];
- if(prefix && !/^(?:CLIENTE|COMENTARIO\s+INTERNO)$/i.test(prefix))output.push(prefix);
- for(let i=start+1;i<source.length;i++){
-  let line=source[i];
-  if(/^(?:Atentamente|Firmado\s+digitalmente|FREDY\s+RICARDO|FREDDY\s+RICARDO|Dr\.?\s*Freddy|Dr\.?\s*Fredy|Quito\s*[-–]\s*Ecuador)\b/i.test(line))break;
-  if(/^(?:CLIENTE|COMENTARIO\s+INTERNO)\s*:?$/i.test(line))continue;
-  line=line.replace(/^CLIENTE\s*[:：-]?\s*(?=\S)/i,'');
+ if(first)output.push(first);
+ for(let i=start+1+consumed;i<source.length;i++){
+  const line=source[i];
+  if(/^(?:Atentamente\b|Firmado\s+digitalmente\b|FREDY\s+RICARDO\b|FREDDY\s+RICARDO\b|Dr\.?\s*Freddy\b|Dr\.?\s*Fredy\b|Quito\s*[-–]\s*Ecuador\b|FECHA\s+DE\s+FIRMA\b)/i.test(line))break;
+  if(/^(?:COMENTARIO\s+INTERNO|DICTAMEN\s+DEL\s+RIESGO|OBSERVACIONES\s+INTERNAS)\b/i.test(line))break;
+  if(/^(?:CLIENTE|COMENTARIO\s+CLIENTE)\s*:?$/i.test(line))continue;
   if(line)output.push(line);
  }
  return output.join('\n').replace(/\n{3,}/g,'\n\n').trim();
@@ -1722,10 +1752,10 @@ function parse(raw,file,rows=[],geometry=[]){
  let apelable=apela?'SI':comentario?'REVISAR':'N/A';
  let req='';
  const introPos=comentario.search(/(?:^|\n)\s*La única manera que podamos reconsiderar/i);
- const reqPos=comentario.search(/(?:^|\n)\s*(?:1[.)]\s*)?(?:Una valoraci[oó]n|Un informe|Presentar|Certificado)/im);
- const cutPos=introPos>=0?introPos:reqPos;
- if(reqPos>=0)req=comentario.slice(reqPos).replace(/^\s*1[.)]\s*/,'').trim();
- if(cutPos>=0)comentario=comentario.slice(0,cutPos).trim().replace(/\n{3,}/g,'\n\n');
+ if(introPos>=0){
+  req=comentario.slice(introPos).trim();
+  comentario=comentario.slice(0,introPos).trim().replace(/\n{3,}/g,'\n\n');
+ }
  return {file,cliente,edad,amount,dictamen:normalizeRisk(dictamen),apelable,comentario,apelacion:req,warning:!cliente||!edad||!dictamen||!amount||(/ALTO/i.test(dictamen)&&!comentario)};
 }
 function rowsFromItems(items){
@@ -1770,7 +1800,7 @@ async function load(files){if(!remoteReady){alert('EXT está sincronizando tus r
 function riskClass(r){let d=r.toLowerCase();return d.includes('alto')?'alto':d.includes('moderado')?'moderado':d.includes('normal')||d.includes('bajo')?'normal':'otro'}
 function render(){
  $('#counter').textContent=`Resultados (${state.length})`;
- $('#results').innerHTML=state.length?state.map((r,i)=>`<section class="card" data-index="${i}"><div class="meta"><span>📄 ${escapeHtml(r.file)} ${r.warning?'<b class="warn"> • Revisar extracción</b>':''}</span><button class="delete" data-remove="${i}" title="Eliminar registro">✕</button></div><div class="record-contractor">CONTRATANTE: ${escapeHtml(r.contratante||'No asignado')}</div><div class="summary"><div class="heading">CLIENTE</div><div class="heading">EDAD</div><div class="heading">CRÉDITO</div><div class="heading">DICTAMEN</div><div class="heading">APELABLE</div><div class="val centered-cell" data-label="CLIENTE"><input data-field="cliente" value="${escapeHtml(r.cliente)}"></div><div class="val centered-cell" data-label="EDAD"><input data-field="edad" value="${escapeHtml(r.edad)}"></div><div class="val centered-cell" data-label="CRÉDITO"><input data-field="amount" value="${escapeHtml(r.amount)}"></div><div class="val risk ${riskClass(r.dictamen)}" data-label="DICTAMEN"><input data-field="dictamen" value="${escapeHtml(r.dictamen)}"></div><div class="val appeal-pill ${r.apelable==='SI'?'appeal-yes':'appeal-no'}" data-label="APELABLE"><select data-field="apelable">${['N/A','SI','NO','REVISAR'].map(v=>`<option ${v===r.apelable?'selected':''}>${v}</option>`).join('')}</select></div></div><div class="details"><label>Comentario para el cliente (editable)</label><div class="editable-text" contenteditable="true" role="textbox" aria-label="Comentario para el cliente" aria-multiline="true" data-field="comentario" data-placeholder="Escribe aquí un comentario o corrige el texto extraído del PDF...">${escapeHtml(r.comentario||'')}</div>${r.apelacion?`<label>Requisitos para reconsideración (editable)</label><div class="editable-text appeal" contenteditable="true" role="textbox" aria-multiline="true" data-field="apelacion">${escapeHtml(r.apelacion)}</div>`:''}</div><div class="notice">Dictamen transcrito del PDF. Confirma datos y apelabilidad antes de comunicar al cliente.</div></section>`).join(''):'<div class="empty">Sube el primer PDF para mostrar sus datos.</div>';
+ $('#results').innerHTML=state.length?state.map((r,i)=>`<section class="card" data-index="${i}"><div class="meta"><span>📄 ${escapeHtml(r.file)} ${r.warning?'<b class="warn"> • Revisar extracción</b>':''}</span><button class="delete" data-remove="${i}" title="Eliminar registro">✕</button></div><div class="record-contractor">CONTRATANTE: ${escapeHtml(r.contratante||'No asignado')}</div><div class="summary"><div class="heading">CLIENTE</div><div class="heading">EDAD</div><div class="heading">CRÉDITO</div><div class="heading">DICTAMEN</div><div class="heading">APELABLE</div><div class="val centered-cell" data-label="CLIENTE"><input data-field="cliente" value="${escapeHtml(r.cliente)}"></div><div class="val centered-cell" data-label="EDAD"><input data-field="edad" value="${escapeHtml(r.edad)}"></div><div class="val centered-cell" data-label="CRÉDITO"><input data-field="amount" value="${escapeHtml(r.amount)}"></div><div class="val risk ${riskClass(r.dictamen)}" data-label="DICTAMEN"><input data-field="dictamen" value="${escapeHtml(r.dictamen)}"></div><div class="val appeal-pill ${r.apelable==='SI'?'appeal-yes':'appeal-no'}" data-label="APELABLE"><select data-field="apelable">${['N/A','SI','NO','REVISAR'].map(v=>`<option ${v===r.apelable?'selected':''}>${v}</option>`).join('')}</select></div></div><div class="details"><label>Comentario para el cliente (editable)</label><textarea class="editable-text" data-field="comentario" aria-label="Comentario para el cliente" placeholder="Escribe aquí un comentario o corrige el texto extraído del PDF..." spellcheck="true">${escapeHtml(r.comentario||'')}</textarea>${r.apelacion?`<label>Requisitos para reconsideración (editable)</label><textarea class="editable-text appeal" data-field="apelacion" aria-label="Requisitos para reconsideración" spellcheck="true">${escapeHtml(r.apelacion)}</textarea>`:''}</div><div class="notice">Dictamen transcrito del PDF. Confirma datos y apelabilidad antes de comunicar al cliente.</div></section>`).join(''):'<div class="empty">Sube el primer PDF para mostrar sus datos.</div>';
  updateDashboard();
 }
 $('#results').addEventListener('input',e=>{let el=e.target.closest('[data-field]');if(!el)return;let i=Number(el.closest('[data-index]').dataset.index);state[i][el.dataset.field]=el.isContentEditable?el.innerText:el.value;queueHistorySave(state[i])});$('#results').addEventListener('change',e=>{let el=e.target.closest('[data-field]');if(!el)return;let i=Number(el.closest('[data-index]').dataset.index);state[i][el.dataset.field]=el.isContentEditable?el.innerText:el.value;queueHistorySave(state[i])});$('#results').addEventListener('click',e=>{let el=e.target.closest('[data-remove]');if(!el)return;state.splice(Number(el.dataset.remove),1);render()});
