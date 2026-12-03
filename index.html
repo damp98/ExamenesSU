@@ -1216,6 +1216,11 @@ body.authenticated{background:var(--ext-canvas)!important}
   object-position: center center !important;
 }
 </style>
+<style>
+/* EXT 2.0.9 | Edición manual de comentarios */
+#appShell .ext-primary .editable-text[data-field="comentario"]{min-height:92px!important;cursor:text}
+#appShell .ext-primary .editable-text[data-field="comentario"]:empty::before{content:attr(data-placeholder);color:#8494aa;pointer-events:none;font-weight:400}
+</style>
 </head>
 <body>
 <div id="appShell" hidden>
@@ -1559,7 +1564,11 @@ for(const id of ['sideSearch','filterRisk','filterContractor','filterUser','filt
 $('#clearFilters').addEventListener('click',()=>{for(const id of ['sideSearch','filterRisk','filterContractor','filterUser','filterDate'])$('#'+id).value='';renderSideHistory()});
 $('#sideHistoryList').addEventListener('click',e=>{const el=e.target.closest('[data-history-open]');if(!el)return;const h=historyEntries.find(x=>x.id===el.dataset.historyOpen);if(h){state.push({...h,_historyId:h.id});render();$('#results').lastElementChild?.scrollIntoView({behavior:'smooth'})}});
 function storeRecord(r){if(!remoteReady){console.warn('EXT: guardado bloqueado durante sincronización');return}const id=r._historyId||uuid();r._historyId=id;const prev=historyEntries.find(h=>h.id===id);const stored={id,file:r.file,cliente:r.cliente,edad:r.edad,amount:r.amount,dictamen:r.dictamen,apelable:r.apelable,comentario:r.comentario,apelacion:r.apelacion,warning:r.warning,contratante:r.contratante||'',usuario:r.usuario||currentUser?.name||'',createdAt:prev?.createdAt||new Date().toISOString()};historyEntries=[stored,...historyEntries.filter(h=>h.id!==id)].slice(0,250);persistHistory();renderHistory();updateDashboard();if(remoteReady)remoteWrite('historial_ext',{id,usuario_id:currentUser.id,modulo:'examenes',contratante:stored.contratante,asegurado:stored.cliente,datos:stored}).catch(remoteWarn)}
-let historySaveTimer;function queueHistorySave(r){clearTimeout(historySaveTimer);historySaveTimer=setTimeout(()=>storeRecord(r),450)}
+const historySaveTimers=new Map();function queueHistorySave(r){
+ const key=r._historyId||r.file;
+ clearTimeout(historySaveTimers.get(key));
+ historySaveTimers.set(key,setTimeout(()=>{historySaveTimers.delete(key);storeRecord(r)},450));
+}
 function renderHistory(){const list=$('#historyList');if(!list)return;const query=($('#historySearch')?.value||'').toLowerCase().trim();const rows=historyEntries.filter(h=>(h.cliente+' '+h.file).toLowerCase().includes(query));$('#historyCount').textContent=historyEntries.length+' registros';list.innerHTML=rows.length?rows.map(h=>`<div class="history-item"><button type="button" class="history-open" data-history-open="${escapeHtml(h.id)}" title="Recuperar ficha"><span class="pdfmark">PDF</span><span class="h-text"><span class="h-title">${escapeHtml(h.cliente||h.file)}</span><span class="h-sub">${escapeHtml(h.file)} · ${new Date(h.createdAt).toLocaleString('es-EC',{dateStyle:'short',timeStyle:'short'})}</span></span></button><span class="h-risk ${riskClass(h.dictamen||'')}">${escapeHtml((h.dictamen||'REVISAR').replace('RIESGO ',''))}</span><button class="h-remove" title="Borrar del historial" aria-label="Borrar del historial" data-history-remove="${escapeHtml(h.id)}">×</button></div>`).join(''):'<div class="history-empty">No hay exámenes guardados.</div>';renderSideHistory()}
 function closeHistory(){ $('#historyPanel').hidden=true;$('#historyToggle').setAttribute('aria-expanded','false') }
 $('#historyToggle').addEventListener('click',()=>{const panel=$('#historyPanel');panel.hidden=!panel.hidden;$('#historyToggle').setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden)renderHistory()});
@@ -1572,13 +1581,63 @@ function segment(t,start,end){let i=t.search(start);if(i<0)return '';let s=t.sli
 function compact(t){return t.replace(/\s+/g,' ').trim()}
 function normalizeRisk(value){return compact(value).replace(/\bRIESG\s+O\b/gi,'RIESGO').replace(/\bRIESG\s*O\b/gi,'RIESGO').toUpperCase()}
 function moneyFormat(value){
- const source=String(value||'').replace(/\s/g,'');
- const n=source.match(/\d[\d.,]*/)?.[0];if(!n)return '';
- // Medical auditor formats 350.000.00 meaning three hundred fifty thousand.
- const parts=n.split(/[.,]/);let normalized;
- if(parts.length>1&&parts.at(-1).length===2)normalized=parts.slice(0,-1).join('')+'.'+parts.at(-1);
- else normalized=parts.join('');
- const amount=Number(normalized);return Number.isFinite(amount)&&amount>0?amount.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'';
+ const source=String(value??'').replace(/\s/g,'').replace(/(?:USD|US\$|\$)/gi,'');
+ const token=source.match(/\d[\d.,]*/)?.[0]?.replace(/[.,]$/,'');
+ if(!token)return '';
+ let normalized=token;
+ const separators=[...token.matchAll(/[.,]/g)].map(m=>m.index);
+ if(separators.length){
+  const last=separators.at(-1),fraction=token.length-last-1;
+  if(fraction===2)normalized=token.slice(0,last).replace(/[.,]/g,'')+'.'+token.slice(last+1);
+  else if(fraction===3)normalized=token.replace(/[.,]/g,'');
+  else normalized=token.replace(/[.,]/g,'');
+ }
+ const amount=Number(normalized);
+ return Number.isFinite(amount)&&amount>0?amount.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'';
+}
+function creditAmountFromLines(lines){
+ // Only use monetary values adjacent to a credit/cumulative-amount label.
+ // Never mistake laboratory results, policy fees or other USD figures for the credit.
+ const context=/(?:C[ÚU]MULO(?:\s+(?:TOTAL|DE\s+CR[EÉ]DITO))?|MONTO\s+(?:DEL?\s+)?CR[EÉ]DITO|VALOR\s+(?:DEL?\s+)?CR[EÉ]DITO|SALDO\s+INICIAL|SUMA\s+ASEGURADA)/i;
+ const value=/((?:USD\.?\s*|US\$\s*|\$\s*)\d[\d.,]*|\d[\d.,]*\s*(?:USD|US\$))/i;
+ for(let i=0;i<lines.length;i++){
+  if(!context.test(lines[i]))continue;
+  // The credit cell may be on the same line or a following PDF text row.
+  for(let j=i;j<Math.min(lines.length,i+4);j++){
+   const line=String(lines[j]||'');
+   if(j>i && /^(?:RESULTADOS|AN[AÁ]LISIS|DICTAMEN|FECHA|CIUDAD|CLIENTE|EDAD)\b/i.test(line))break;
+   const m=line.match(value);
+   if(m){const result=moneyFormat(m[1]);if(result)return result}
+  }
+ }
+ return '';
+}
+function extractClientComment(lines){
+ const source=lines.map(x=>String(x||'').trim());
+ let start=-1, prefix='';
+ for(let i=0;i<source.length;i++){
+  if(!/^(?:COMENTARIO\s+PARA\b|OBSERVACIONES\s+PARA\b|COMENTARIO\s*$)/i.test(source[i]))continue;
+  const combined=source.slice(i,i+3).join(' ').replace(/\s+/g,' ');
+  if(/COMENTARIO\s+PARA\s+(?:EL\s+)?CLIENTE\b/i.test(combined)||
+     /COMENTARIO\s+PARA\s+EL\b/i.test(combined)||
+     /OBSERVACIONES\s+PARA\s+(?:EL\s+)?CLIENTE\b/i.test(combined)){
+   start=i;
+   prefix=source[i].replace(/^.*?(?:COMENTARIO\s+PARA\s+(?:EL\b\s*)?(?:CLIENTE)?|OBSERVACIONES\s+PARA\s+(?:EL\b\s*)?CLIENTE)\s*[:：-]?\s*/i,'');
+   if(/^(?:COMENTARIO|OBSERVACIONES)\b/i.test(prefix))prefix='';
+   break;
+  }
+ }
+ if(start<0)return '';
+ const output=[];
+ if(prefix && !/^(?:CLIENTE|COMENTARIO\s+INTERNO)$/i.test(prefix))output.push(prefix);
+ for(let i=start+1;i<source.length;i++){
+  let line=source[i];
+  if(/^(?:Atentamente|Firmado\s+digitalmente|FREDY\s+RICARDO|FREDDY\s+RICARDO|Dr\.?\s*Freddy|Dr\.?\s*Fredy|Quito\s*[-–]\s*Ecuador)\b/i.test(line))break;
+  if(/^(?:CLIENTE|COMENTARIO\s+INTERNO)\s*:?$/i.test(line))continue;
+  line=line.replace(/^CLIENTE\s*[:：-]?\s*(?=\S)/i,'');
+  if(line)output.push(line);
+ }
+ return output.join('\n').replace(/\n{3,}/g,'\n\n').trim();
 }
 function spatialFields(pages){
  // Read VALUE CELLS using coordinates; PDF.js sometimes splits digits into separate items.
@@ -1588,7 +1647,7 @@ function spatialFields(pages){
  for(const items of pages){
   const parts=items.filter(i=>typeof i.str==='string' && i.str.trim())
    .map(i=>({text:String(i.str),x:Number(i.transform?.[4]||0),y:Number(i.transform?.[5]||0)}));
-  const labels=parts.filter(p=>/^(EDAD|C[ÚU]MULO|CREDITO|CRÉDITO)\s*:?$/i.test(compact(p.text)));
+  const labels=parts.filter(p=>/^(EDAD|C[ÚU]MULO(?:\s+TOTAL)?|CREDITO|CRÉDITO)\s*:?$/i.test(compact(p.text)));
   function rowOf(p){return parts.filter(t=>Math.abs(t.y-p.y)<4.5).sort((a,b)=>a.x-b.x)}
   function cell(p){
    // These auditor reports place values in the right-hand table column.
@@ -1603,7 +1662,7 @@ function spatialFields(pages){
     const m=c.compact.match(/(\d{1,3})a[ñn]os?/i);
     if(m && Number(m[1])>=1 && Number(m[1])<=110)edad=m[1];
    }
-   if(/^C[ÚU]MULO$/.test(name) && !amount){
+   if(/^C[ÚU]MULO(?:\s+TOTAL)?$/.test(name) && !amount){
     const c=cell(label);debug.push('CUMULO cell: '+c.raw);
     const m=c.compact.match(/(\d[\d.,]*[.,]\d{2})USD/i);
     if(m)amount=moneyFormat(m[1]);
@@ -1644,26 +1703,19 @@ function parse(raw,file,rows=[],geometry=[]){
  const ageFromRows=match(lineFor(/^EDAD\s+/i),/^EDAD\s*[:：]?\s*(\d{1,3})\s*años?/i);
  let edad=spatial.edad||ageInAnalysis||ageFromRows;
  if(edad)edad=edad+' AÑOS';
- let amount=spatial.amount||'';
+ let amount=spatial.amount||creditAmountFromLines(lines)||creditAmountFromLines(raw.split('\n'));
+ // If a PDF splits the currency value into isolated text fragments, check the
+ // geometric rows only after a labeled lookup has failed.
  if(!amount){
-  for(const txt of [t,...geometry.flat().map(i=>String(i.str||'')),...lines]){
-   const m=txt.match(/(\d{1,3}(?:[.,]\d{3})+[.,]\d{2})\s*USD/i);
-   if(m){amount=moneyFormat(m[1]);if(amount)break}
+  const relevant=lines.filter(l=>/C[ÚU]MULO|MONTO\s+DEL?\s+CR[EÉ]DITO|VALOR\s+DEL?\s+CR[EÉ]DITO/i.test(l));
+  if(relevant.length){
+   const m=compact(raw).match(/C[ÚU]MULO.{0,95}?((?:USD\.?\s*|\$\s*)\d[\d.,]*|\d[\d.,]*\s*USD)/i);
+   if(m)amount=moneyFormat(m[1]);
   }
  }
  let dictamen=match(lineFor(/^DICTAMEN\s+DEL\s+RIESGO/i),/DICTAMEN\s+DEL\s+RIESGO\s+(.+)/i)||match(t,/DICTAMEN\s+DEL\s+RIESGO\s+(.*?)\s+COMENTARIO\s+INTERNO/i);
- let commentLines=[],collect=false;
- for(let i=0;i<lines.length;i++){
-   let l=lines[i];
-   if(/^COMENTARIO\s+PARA\s+EL\b/i.test(l)){
-     collect=true;l=l.replace(/^COMENTARIO\s+PARA\s+EL\s*/i,'').replace(/^CLIENTE\s*/i,'');
-   }else if(!collect)continue;
-   if(/^(Atentamente|Firmado digitalmente|FREDY\s+RICARDO|Dr\.\s*Freddy)/i.test(l))break;
-   if(/^CLIENTE$/i.test(l))continue;
-   if(l)commentLines.push(l);
-   else if(commentLines.length&&commentLines.at(-1)!=='')commentLines.push('');
- }
- let comentario=commentLines.join('\n').replace(/\n{3,}/g,'\n\n').trim();
+ let comentario=extractClientComment(lines);
+ if(!comentario)comentario=extractClientComment(raw.split('\n'));
  comentario=comentario.replace(/([^.!?:;\n])\n(?=[a-záéíóúüñ])/g,'$1 ').replace(/\n(?=[a-záéíóúüñ])/g,' ').replace(/\b(\d+)\.\s*\n+\s*(?=[A-ZÁÉÍÓÚÑ])/g,'$1. ');
  comentario=spacedSentences(comentario);
  const apela=/(?:reconsiderar|reconsideraci[oó]n|reevaluar|reevaluaci[oó]n|apelar|apelaci[oó]n)/i.test(comentario);
@@ -1674,7 +1726,7 @@ function parse(raw,file,rows=[],geometry=[]){
  const cutPos=introPos>=0?introPos:reqPos;
  if(reqPos>=0)req=comentario.slice(reqPos).replace(/^\s*1[.)]\s*/,'').trim();
  if(cutPos>=0)comentario=comentario.slice(0,cutPos).trim().replace(/\n{3,}/g,'\n\n');
- return {file,cliente,edad,amount,dictamen:normalizeRisk(dictamen),apelable,comentario,apelacion:req,warning:!cliente||!edad||!dictamen||!amount};
+ return {file,cliente,edad,amount,dictamen:normalizeRisk(dictamen),apelable,comentario,apelacion:req,warning:!cliente||!edad||!dictamen||!amount||(/ALTO/i.test(dictamen)&&!comentario)};
 }
 function rowsFromItems(items){
  const groups=[];
@@ -1718,7 +1770,7 @@ async function load(files){if(!remoteReady){alert('EXT está sincronizando tus r
 function riskClass(r){let d=r.toLowerCase();return d.includes('alto')?'alto':d.includes('moderado')?'moderado':d.includes('normal')||d.includes('bajo')?'normal':'otro'}
 function render(){
  $('#counter').textContent=`Resultados (${state.length})`;
- $('#results').innerHTML=state.length?state.map((r,i)=>`<section class="card" data-index="${i}"><div class="meta"><span>📄 ${escapeHtml(r.file)} ${r.warning?'<b class="warn"> • Revisar extracción</b>':''}</span><button class="delete" data-remove="${i}" title="Eliminar registro">✕</button></div><div class="record-contractor">CONTRATANTE: ${escapeHtml(r.contratante||'No asignado')}</div><div class="summary"><div class="heading">CLIENTE</div><div class="heading">EDAD</div><div class="heading">CRÉDITO</div><div class="heading">DICTAMEN</div><div class="heading">APELABLE</div><div class="val centered-cell" data-label="CLIENTE"><input data-field="cliente" value="${escapeHtml(r.cliente)}"></div><div class="val centered-cell" data-label="EDAD"><input data-field="edad" value="${escapeHtml(r.edad)}"></div><div class="val centered-cell" data-label="CRÉDITO"><input data-field="amount" value="${escapeHtml(r.amount)}"></div><div class="val risk ${riskClass(r.dictamen)}" data-label="DICTAMEN"><input data-field="dictamen" value="${escapeHtml(r.dictamen)}"></div><div class="val appeal-pill ${r.apelable==='SI'?'appeal-yes':'appeal-no'}" data-label="APELABLE"><select data-field="apelable">${['N/A','SI','NO','REVISAR'].map(v=>`<option ${v===r.apelable?'selected':''}>${v}</option>`).join('')}</select></div></div>${r.comentario||r.apelacion?`<div class="details">${r.comentario?`<label>Comentario para el cliente (editable)</label><div class="editable-text" contenteditable="true" role="textbox" aria-multiline="true" data-field="comentario">${escapeHtml(r.comentario)}</div>`:''}${r.apelacion?`<label>Requisitos para reconsideración (editable)</label><div class="editable-text appeal" contenteditable="true" role="textbox" aria-multiline="true" data-field="apelacion">${escapeHtml(r.apelacion)}</div>`:''}</div>`:''}<div class="notice">Dictamen transcrito del PDF. Confirma datos y apelabilidad antes de comunicar al cliente.</div></section>`).join(''):'<div class="empty">Sube el primer PDF para mostrar sus datos.</div>';
+ $('#results').innerHTML=state.length?state.map((r,i)=>`<section class="card" data-index="${i}"><div class="meta"><span>📄 ${escapeHtml(r.file)} ${r.warning?'<b class="warn"> • Revisar extracción</b>':''}</span><button class="delete" data-remove="${i}" title="Eliminar registro">✕</button></div><div class="record-contractor">CONTRATANTE: ${escapeHtml(r.contratante||'No asignado')}</div><div class="summary"><div class="heading">CLIENTE</div><div class="heading">EDAD</div><div class="heading">CRÉDITO</div><div class="heading">DICTAMEN</div><div class="heading">APELABLE</div><div class="val centered-cell" data-label="CLIENTE"><input data-field="cliente" value="${escapeHtml(r.cliente)}"></div><div class="val centered-cell" data-label="EDAD"><input data-field="edad" value="${escapeHtml(r.edad)}"></div><div class="val centered-cell" data-label="CRÉDITO"><input data-field="amount" value="${escapeHtml(r.amount)}"></div><div class="val risk ${riskClass(r.dictamen)}" data-label="DICTAMEN"><input data-field="dictamen" value="${escapeHtml(r.dictamen)}"></div><div class="val appeal-pill ${r.apelable==='SI'?'appeal-yes':'appeal-no'}" data-label="APELABLE"><select data-field="apelable">${['N/A','SI','NO','REVISAR'].map(v=>`<option ${v===r.apelable?'selected':''}>${v}</option>`).join('')}</select></div></div><div class="details"><label>Comentario para el cliente (editable)</label><div class="editable-text" contenteditable="true" role="textbox" aria-label="Comentario para el cliente" aria-multiline="true" data-field="comentario" data-placeholder="Escribe aquí un comentario o corrige el texto extraído del PDF...">${escapeHtml(r.comentario||'')}</div>${r.apelacion?`<label>Requisitos para reconsideración (editable)</label><div class="editable-text appeal" contenteditable="true" role="textbox" aria-multiline="true" data-field="apelacion">${escapeHtml(r.apelacion)}</div>`:''}</div><div class="notice">Dictamen transcrito del PDF. Confirma datos y apelabilidad antes de comunicar al cliente.</div></section>`).join(''):'<div class="empty">Sube el primer PDF para mostrar sus datos.</div>';
  updateDashboard();
 }
 $('#results').addEventListener('input',e=>{let el=e.target.closest('[data-field]');if(!el)return;let i=Number(el.closest('[data-index]').dataset.index);state[i][el.dataset.field]=el.isContentEditable?el.innerText:el.value;queueHistorySave(state[i])});$('#results').addEventListener('change',e=>{let el=e.target.closest('[data-field]');if(!el)return;let i=Number(el.closest('[data-index]').dataset.index);state[i][el.dataset.field]=el.isContentEditable?el.innerText:el.value;queueHistorySave(state[i])});$('#results').addEventListener('click',e=>{let el=e.target.closest('[data-remove]');if(!el)return;state.splice(Number(el.dataset.remove),1);render()});
