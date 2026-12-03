@@ -1232,6 +1232,64 @@ body.authenticated{background:var(--ext-canvas)!important}
 }
 #appShell .ext-primary textarea.editable-text.appeal { min-height:150px!important; }
 </style>
+
+<style>
+/* EXT 2.0.12 | Declaraciones: más espacio útil y un historial desplegable */
+#appShell #extDeclarationsView .ds-history-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#appShell #extDeclarationsView .ds-history-heading .ds-card-title{margin-bottom:0!important}
+#appShell #extDeclarationsView button.ds-history-toggle{display:inline-flex!important;align-items:center;gap:10px;background:#edf3fb!important;border:1px solid #d9e5f6!important;color:#20365f!important;border-radius:10px!important;padding:10px 14px!important;font-size:12px!important;font-weight:700!important;cursor:pointer}
+#appShell #extDeclarationsView button.ds-history-toggle:hover{background:#e4eefb!important}
+#appShell #extDeclarationsView .ds-history-chevron{font-size:18px;line-height:1;transition:transform .2s}
+#appShell #extDeclarationsView button.ds-history-toggle[aria-expanded="false"] .ds-history-chevron{transform:rotate(180deg)}
+#appShell #extDeclarationsView .ds-history-content{display:flex;flex-direction:column;gap:12px;min-height:0;margin-top:14px}
+#appShell #extDeclarationsView .ds-history-content[hidden]{display:none!important}
+#appShell #extDeclarationsView .ds-stats{margin:0!important;gap:10px!important}
+#appShell #extDeclarationsView .ds-stats>div{padding:9px 8px!important;border-radius:10px!important}
+#appShell #extDeclarationsView .ds-stats strong{font-size:19px!important;line-height:1.15!important}
+#appShell #extDeclarationsView .ds-stats small{font-size:10px!important}
+#appShell #extDeclarationsView .ds-history-table-wrap{min-height:160px;max-height:360px;overflow:auto;border:1px solid #e0e8f4;border-radius:12px;overscroll-behavior:contain}
+#appShell #extDeclarationsView .ds-history-table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:12px;color:#26395e}
+#appShell #extDeclarationsView .ds-history-table th{position:sticky;top:0;z-index:1;background:#f1f5fb;text-align:left;color:#5b6f91;font-size:10px;letter-spacing:.3px;padding:12px 13px;border-bottom:1px solid #dce5f2}
+#appShell #extDeclarationsView .ds-history-table td{padding:11px 13px;vertical-align:middle;border-bottom:1px solid #edf1f7;overflow-wrap:anywhere}
+#appShell #extDeclarationsView .ds-history-table tbody tr:hover{background:#f8faff}
+#appShell #extDeclarationsView .ds-history-table th:nth-child(1){width:31%}
+#appShell #extDeclarationsView .ds-history-table th:nth-child(2){width:27%}
+#appShell #extDeclarationsView .ds-history-table th:nth-child(3){width:17%}
+#appShell #extDeclarationsView .ds-history-table th:nth-child(4){width:14%}
+#appShell #extDeclarationsView .ds-history-table th:nth-child(5){width:11%}
+#appShell #extDeclarationsView button.ds-history-open{display:inline!important;background:transparent!important;border:0!important;color:#203a6b!important;font-weight:700!important;text-align:left!important;padding:0!important;font-size:12px!important;line-height:1.45!important;cursor:pointer!important}
+#appShell #extDeclarationsView button.ds-history-open:hover{text-decoration:underline!important}
+#appShell #extDeclarationsView .ds-history-status{display:inline-block;padding:5px 8px;border-radius:999px;background:#fff3db;color:#86611b;font-size:11px;font-weight:700;white-space:nowrap}
+#appShell #extDeclarationsView .ds-history-status.aprobado{background:#e7f5ec;color:#187147}
+#appShell #extDeclarationsView .ds-history-status.negado{background:#fdebee;color:#aa3549}
+#appShell #extDeclarationsView .ds-history-status.revision{background:#fff3db;color:#86611b}
+#appShell #extDeclarationsView button.ds-history-delete{background:transparent!important;border:0!important;color:#a53e51!important;font-size:11px!important;padding:5px!important;cursor:pointer!important}
+#appShell #extDeclarationsView button.ds-history-delete:hover{text-decoration:underline!important}
+#appShell #extDeclarationsView .ds-history-empty{text-align:center;color:#7a8ba4;padding:30px 10px!important}
+/* Desactivar el encierro de pantalla completa que dejaba el historial cortado. */
+@media (min-width:1001px) and (min-height:650px){
+ html:has(#extDeclarationsView:not([hidden])),body:has(#extDeclarationsView:not([hidden])){height:auto!important;overflow-y:auto!important;overflow-x:hidden!important}
+ #appShell:has(#extDeclarationsView:not([hidden])){height:auto!important;min-height:100dvh!important;max-height:none!important;overflow:visible!important}
+ #appShell #extDeclarationsView:not([hidden]){height:auto!important;max-height:none!important;min-height:0!important;overflow:visible!important;display:block!important;padding:20px 26px 40px!important}
+ #appShell #extDeclarationsView .ds-layout{height:auto!important;min-height:0!important;flex:none!important;grid-template-rows:auto auto!important;gap:16px!important}
+ #appShell #extDeclarationsView .ds-main,#appShell #extDeclarationsView .ds-side{height:auto!important;min-height:0!important}
+ #appShell #extDeclarationsView .ds-main>.ds-card,#appShell #extDeclarationsView .ds-side>.ds-card{height:365px!important;min-height:0!important;max-height:none!important;overflow:hidden!important}
+ #appShell #extDeclarationsView .ds-history-full{height:auto!important;min-height:280px!important;max-height:none!important;overflow:visible!important;display:block!important;padding:18px 20px!important}
+ #appShell #extDeclarationsView .ds-history-content{height:auto!important;max-height:none!important}
+ #appShell #extDeclarationsView .ds-history-table-wrap{max-height:360px!important;min-height:160px!important;overflow:auto!important}
+}
+@media (max-width:1000px){
+ #appShell #extDeclarationsView .ds-history-full{height:auto!important;max-height:none!important;min-height:0!important;overflow:visible!important;padding:18px!important}
+ #appShell #extDeclarationsView .ds-main>.ds-card,#appShell #extDeclarationsView .ds-side>.ds-card{height:auto!important;max-height:none!important;min-height:0!important}
+ #appShell #extDeclarationsView .ds-paste{min-height:200px!important;height:220px!important;resize:vertical!important}
+ #appShell #extDeclarationsView .ds-history-table-wrap{max-height:380px!important}
+}
+@media (max-width:650px){
+ #appShell #extDeclarationsView .ds-history-table{min-width:650px}
+ #appShell #extDeclarationsView .ds-history-heading{align-items:flex-start}
+ #appShell #extDeclarationsView .ds-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+</style>
 </head>
 <body>
 <div id="appShell" hidden>
@@ -1272,7 +1330,7 @@ body.authenticated{background:var(--ext-canvas)!important}
 <aside class="ds-side"><div class="ds-card"><div class="ds-card-title"><span class="ds-step">02</span><div><h2>Respuesta editable</h2><p>Los datos aparecen al escribir o pegar. Puedes corregirlos aquí mismo.</p></div></div>
 <div id="dsCapture" class="ds-capture"><div class="ds-capture-head">DECLARACIÓN DE SALUD</div><div class="ds-capture-row"><span>Nombre del cliente</span><strong id="dsPreviewClient" contenteditable="true" role="textbox" aria-label="Editar Client" spellcheck="false">—</strong></div><div class="ds-capture-row"><span>Producto</span><strong id="dsPreviewProduct" contenteditable="true" role="textbox" aria-label="Editar Product" spellcheck="false">—</strong></div><div class="ds-capture-row"><span>Monto</span><strong id="dsPreviewAmount" contenteditable="true" role="textbox" aria-label="Editar Amount" spellcheck="false">—</strong></div><div class="ds-capture-row"><span>Plazo</span><strong id="dsPreviewTerm" contenteditable="true" role="textbox" aria-label="Editar Term" spellcheck="false">—</strong></div><div class="ds-capture-row"><span>Aprobación de riesgo</span><select id="dsDecision" class="ds-decision" aria-label="Aprobación de riesgo"><option value="">Seleccionar dictamen…</option><option value="Aprobado">Aprobado</option><option value="Negado">Negado</option><option value="Revisión Médica">Revisión Médica</option></select></div><div class="ds-capture-row"><span>Persona que aprueba</span><strong id="dsPreviewApprover">—</strong></div></div>
 <div class="ds-response-footer"><button type="button" id="dsCopy" class="ds-primary">Copiar imagen y guardar</button><p class="ds-help">Edita directamente la tabla y elige el dictamen. EXT no decide automáticamente la aprobación.</p></div></div>
-</aside><div class="ds-history-full ds-card"><div class="ds-card-title"><span class="ds-step">↗</span><div><h2>Historial de declaraciones</h2><p>Independiente de Exámenes Médicos.</p></div></div><div class="ds-stats"><div><strong id="dsCount">0</strong><small>Total</small></div><div><strong id="dsApproved">0</strong><small>Aprobadas</small></div><div><strong id="dsDenied">0</strong><small>Negadas</small></div><div><strong id="dsReview">0</strong><small>Revisión</small></div></div><div id="dsHistory" class="ds-history"></div></div></div></section>
+</aside><div class="ds-history-full ds-card"><div class="ds-history-heading"><div class="ds-card-title"><span class="ds-step">↗</span><div><h2>Historial de declaraciones</h2><p>Consulta y recupera declaraciones anteriores.</p></div></div><button type="button" id="dsHistoryToggle" class="ds-history-toggle" aria-controls="dsHistoryContent" aria-expanded="true"><span id="dsHistoryToggleLabel">Ocultar historial</span><span class="ds-history-chevron" aria-hidden="true">⌃</span></button></div><div id="dsHistoryContent" class="ds-history-content"><div class="ds-stats"><div><strong id="dsCount">0</strong><small>Total</small></div><div><strong id="dsApproved">0</strong><small>Aprobadas</small></div><div><strong id="dsDenied">0</strong><small>Negadas</small></div><div><strong id="dsReview">0</strong><small>Revisión</small></div></div><div class="ds-history-table-wrap" role="region" aria-label="Listado de declaraciones" tabindex="0"><table class="ds-history-table"><thead><tr><th>Cliente</th><th>Contratante</th><th>Dictamen</th><th>Fecha</th><th>Acción</th></tr></thead><tbody id="dsHistory"></tbody></table></div></div></div></div></section>
 <section id="extAssistanceView" class="ext-view" hidden>
 <div class="ext-view-head"><span class="ext-eyebrow">HERRAMIENTA · APOYO TÉCNICO</span><h1>Estandarización de Asistencias</h1><p>Convierte cotizaciones PDF en cuadros corporativos editables de Seguros Unidos.</p></div>
 <div class="as-wrap">
@@ -1907,6 +1965,14 @@ renderHistory();render();applySession();
 // EXT 3.0: declaraciones guardadas en una clave independiente por usuario, sin PDF ni servicios externos.
 const dsIds=['Client','Product','Amount','Term','Decision','Approver'];
 const dsEl=id=>document.getElementById('ds'+id);
+const dsHistoryToggle=document.getElementById('dsHistoryToggle');
+const dsHistoryContent=document.getElementById('dsHistoryContent');
+dsHistoryToggle.addEventListener('click',()=>{
+ const expanded=dsHistoryToggle.getAttribute('aria-expanded')!=='true';
+ dsHistoryToggle.setAttribute('aria-expanded',String(expanded));
+ dsHistoryContent.hidden=!expanded;
+ document.getElementById('dsHistoryToggleLabel').textContent=expanded?'Ocultar historial':'Mostrar historial';
+});
 function dsKey(){return 'ext_declaraciones_v1_'+(currentUser?.username||'sin_sesion')}
 function dsRecords(){try{return JSON.parse(localStorage.getItem(dsKey())||'[]')}catch{return []}}
 function dsStore(records){if(!remoteReady)return false;try{const old=dsRecords();localStorage.setItem(dsKey(),JSON.stringify(records));const ids=new Set(records.map(x=>x.id));for(const r of records){if(!old.some(x=>x.id===r.id)){remoteWrite('historial_ext',{id:r.id,usuario_id:currentUser.id,modulo:'declaraciones',contratante:r.contractor||'',asegurado:r.client||'',datos:r}).catch(remoteWarn)}}for(const r of old){if(!ids.has(r.id)&&(!r._ownerId||r._ownerId===currentUser.id))remoteDelete('historial_ext',r.id).catch(remoteWarn)}return true}catch(e){console.error(e);return false}}
@@ -1936,14 +2002,38 @@ function dsRefresh(){
  for(const [id,value] of [['Count',records.length],['Approved',records.filter(r=>r.decision==='Aprobado').length],['Denied',records.filter(r=>r.decision==='Negado').length],['Review',records.filter(r=>r.decision==='Revisión Médica').length]])
   dsEl(id).textContent=value;
  const history=dsEl('History');history.replaceChildren();
- if(!records.length){const p=document.createElement('p');p.className='ds-help';p.textContent='Todavía no hay declaraciones guardadas.';history.append(p)}
+ if(!records.length){
+  const row=document.createElement('tr');
+  const cell=document.createElement('td');cell.colSpan=5;cell.className='ds-history-empty';
+  cell.textContent='Todavía no hay declaraciones guardadas.';
+  row.append(cell);history.append(row);
+ }
  records.forEach(r=>{
-  const line=document.createElement('div');line.className='ds-history-entry';
-  const open=document.createElement('button');open.type='button';open.textContent=r.client||'Sin nombre';
-  const sub=document.createElement('small');sub.textContent=new Date(r.date).toLocaleString('es-EC')+' · '+r.decision;open.append(sub);
-  open.onclick=()=>{for(const key of ['Client','Product','Amount','Term'])dsValues[key]=r[key.toLowerCase()]||'';dsEl('Paste').value='';dsEl('Decision').value=r.decision;document.getElementById('dsContractor').value=r.contractor||'';dsEl('Message').textContent='Declaración recuperada del historial.';dsRefresh()};
-  const del=document.createElement('button');del.type='button';del.className='ds-delete';del.textContent='✕';del.title='Eliminar registro';del.onclick=()=>{if(confirm('¿Eliminar esta declaración del historial?')){dsStore(dsRecords().filter(x=>x.id!==r.id));dsRefresh()}};
-  line.append(open,del);history.append(line);
+  const row=document.createElement('tr');
+  const nameCell=document.createElement('td');
+  const open=document.createElement('button');open.type='button';open.className='ds-history-open';
+  open.textContent=r.client||'Sin nombre';open.title='Recuperar declaración';
+  open.onclick=()=>{
+   for(const key of ['Client','Product','Amount','Term'])dsValues[key]=r[key.toLowerCase()]||'';
+   dsEl('Paste').value='';dsEl('Decision').value=r.decision;
+   document.getElementById('dsContractor').value=r.contractor||'';
+   dsEl('Message').textContent='Declaración recuperada del historial.';
+   dsRefresh();
+   document.getElementById('extDeclarationsView').scrollIntoView({behavior:'smooth',block:'start'});
+  };
+  nameCell.append(open);
+  const contractorCell=document.createElement('td');contractorCell.textContent=r.contractor||'—';
+  const statusCell=document.createElement('td');
+  const status=document.createElement('span');status.className='ds-history-status '+(r.decision==='Aprobado'?'aprobado':r.decision==='Negado'?'negado':'revision');
+  status.textContent=r.decision||'Pendiente';statusCell.append(status);
+  const dateCell=document.createElement('td');
+  const date=new Date(r.date);dateCell.textContent=Number.isNaN(date.getTime())?'—':date.toLocaleDateString('es-EC');
+  const actionCell=document.createElement('td');
+  const del=document.createElement('button');del.type='button';del.className='ds-history-delete';
+  del.textContent='Eliminar';del.title='Eliminar registro';
+  del.onclick=()=>{if(confirm('¿Eliminar esta declaración del historial?')){dsStore(dsRecords().filter(x=>x.id!==r.id));dsRefresh()}};
+  actionCell.append(del);
+  row.append(nameCell,contractorCell,statusCell,dateCell,actionCell);history.append(row);
  });
 }
 function dsData(){return {client:dsValues.Client.trim(),product:dsValues.Product.trim(),amount:dsValues.Amount.trim(),term:dsValues.Term.trim(),decision:dsEl('Decision').value,approver:currentUser?.name||'',contractor:document.getElementById('dsContractor')?.value||''}}
