@@ -200,9 +200,9 @@ main.ext-main{max-width:1600px;margin:28px auto;padding:0 28px}
 .login-screen .login-field:focus-within{border-color:var(--ext-brand-blue)!important;box-shadow:0 0 0 3px #1f2f591a!important}
 .login-screen .login-field input:-webkit-autofill{-webkit-text-fill-color:var(--ext-brand-blue)!important}
 /* Botones principales y enlaces de navegación del panel */
-#appShell button:not(.outline):not(.delete):not(.h-remove):not(.history-purge):not(.menu-trigger):not(.history-open):not(.nav-link):not(.nav-logout):not(.ext-subitem):not(.ext-module-card),
+#appShell button:not(.outline):not(.delete):not(.h-remove):not(.history-purge):not(.menu-trigger):not(.history-open):not(.nav-link):not(.nav-logout):not(.ext-subitem):not(.ext-module-card):not(.cv-item):not(.cv-tab),
 #appShell .drop button,#appShell #choose{background:var(--ext-brand-blue)!important;color:#fff!important}
-#appShell button:not(.outline):not(.delete):not(.h-remove):not(.history-purge):not(.menu-trigger):not(.history-open):not(.nav-link):not(.nav-logout):not(.ext-subitem):not(.ext-module-card):hover{background:#2a3e72!important}
+#appShell button:not(.outline):not(.delete):not(.h-remove):not(.history-purge):not(.menu-trigger):not(.history-open):not(.nav-link):not(.nav-logout):not(.ext-subitem):not(.ext-module-card):not(.cv-item):not(.cv-tab):hover{background:#2a3e72!important}
 #appShell .dashboard-welcome h1,#appShell .toolbar h3,#appShell .ext-sidebar h3,
 #appShell .session-meta strong,#appShell .contractor-panel label,
 #appShell .kpi .k-value:not(.red .k-value):not(.amber .k-value){color:var(--ext-brand-blue)}
@@ -1302,7 +1302,10 @@ body.authenticated{background:var(--ext-canvas)!important}
 #extCoverageView .cv-sidebar,#extCoverageView .cv-content{background:#fff;border:1px solid #dce5ef;border-radius:14px;padding:18px;min-width:0}
 #extCoverageView .cv-sidebar{position:sticky;top:92px}#extCoverageView .cv-caption{font-size:11px;color:#667d9c;margin:0 0 7px}#extCoverageView .cv-sidebar h2{font-size:15px;margin:0 0 18px;color:#1f2f59}#extCoverageView .cv-sidebar input{margin-bottom:15px}
 #extCoverageView .cv-list{display:grid;gap:4px;max-height:calc(100vh - 300px);overflow:auto;min-height:100px}#extCoverageView .cv-item{font-weight:500;line-height:1.45;font-size:12px;background:transparent;color:#1f2f59;text-align:left;padding:11px 10px;border-radius:8px;width:100%;overflow-wrap:anywhere}
-#extCoverageView .cv-item:hover,#extCoverageView .cv-item.active{background:#e3edf9;color:#123761}#extCoverageView .cv-item.active{font-weight:750}
+#appShell #extCoverageView button.cv-item{background:transparent;color:#1f2f59;font-weight:500;border:1px solid transparent;box-shadow:none;transition:background .15s,color .15s}
+#appShell #extCoverageView button.cv-item:not(.active):hover{background:#f0f5fb;color:#1f2f59}
+#appShell #extCoverageView button.cv-item.active{background:#e3edf9;color:#123761;font-weight:750;border-color:#cbdcf0;box-shadow:inset 3px 0 0 #4678ae}
+#appShell #extCoverageView button.cv-item:focus-visible,#appShell #extCoverageView button.cv-tab:focus-visible{outline:2px solid #478ac6;outline-offset:2px}
 #extCoverageView .cv-content h2{font-size:21px;line-height:1.35;margin:0 0 8px;color:#1f2f59}#extCoverageView .cv-meta{font-size:11px;color:#697f9b;line-height:1.6;margin-bottom:17px;overflow-wrap:anywhere}
 #extCoverageView .cv-warning{background:#f3f7fc;border-radius:8px;padding:10px 12px;font-size:12px;line-height:1.5;color:#586f90;margin-bottom:16px}
 #extCoverageView .cv-section{border:1px solid #dce5ef;border-radius:10px;margin:0 0 12px;overflow:hidden}#extCoverageView .cv-section:last-child{margin-bottom:0}
@@ -1318,7 +1321,8 @@ body.authenticated{background:var(--ext-canvas)!important}
 #appShell .ext-nav [data-nav="coberturas"][aria-expanded="true"] .cv-nav-chevron{transform:rotate(180deg)}
 #extCoverageView .cv-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px}
 #extCoverageView .cv-tab{background:#e7eff7;color:#1f2f59;padding:11px 13px;border-radius:8px;font-size:12px;font-weight:550;text-align:left}
-#extCoverageView .cv-tab:hover{background:#d5e5f6}#extCoverageView .cv-tab.active{background:#1f2f59;color:#fff}
+#appShell #extCoverageView button.cv-tab:not(.active):hover{background:#d5e5f6;color:#1f2f59}
+#appShell #extCoverageView button.cv-tab.active{background:#1f2f59;color:#fff;font-weight:700}
 #extCoverageView .cv-section-head{background:#fff;padding:18px 20px 10px;align-items:flex-start}
 #extCoverageView .cv-section-title{flex:1;min-width:0;font-size:14px;font-weight:700;color:#1f2f59}
 #extCoverageView .cv-section-source{display:block;font-size:11px;font-weight:400;color:#697f9b;margin-top:7px;line-height:1.5}
@@ -1949,7 +1953,7 @@ const extSubmenu=document.getElementById('extSubmenu');
 
 // EXT 6.0 | Biblioteca estática de consulta. Sin tablas ni escrituras en Supabase.
 // Agregar un ramo aquí cuando su JSON esté disponible y validado.
-const cvCatalogs=[{id:'vida-deudores',label:'Vida Desgravamen',url:'./coberturas/vida_desgravamen.json'}];
+const cvCatalogs=[{id:'vida-deudores',label:'Vida Desgravamen',sourceRamo:'VIDA DEUDORES',url:'./coberturas/vida_desgravamen.json'}];
 const cvEl=id=>document.getElementById(id);
 const cvSections=[['cobertura','Cobertura'],['exclusiones','Exclusiones'],['documentos','Documentos necesarios para en caso de siniestro'],['definiciones','Definiciones']];
 let cvRows=[],cvSelected=null,cvRequest=0,cvRamo='vida-deudores',cvTab='cobertura',cvProduct='',cvLoadedRamo=null;
@@ -1966,7 +1970,7 @@ async function cvLoad(force=false){
  cvEl('cvLayout').hidden=true;cvStatus('Cargando biblioteca…');
  try{if(!config)throw Error('Ramo no disponible');const response=await fetch(config.url,{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);const data=await response.json();
  if(request!==cvRequest||currentUser?.id!==userId)return;
- if(!Array.isArray(data.coberturas)||data.ramo!==config.label||!data.coberturas.every(c=>c.id&&c.nombre&&c.apartados?.cobertura?.texto))throw Error('Catálogo inválido');
+ if(!Array.isArray(data.coberturas)||![config.sourceRamo,config.label].includes(data.ramo)||!data.coberturas.every(c=>c.id&&c.nombre&&c.apartados?.cobertura?.texto))throw Error('Catálogo inválido');
  cvRows=data.coberturas;cvProduct=data.producto;cvLoadedRamo=cvRamo;cvEl('cvLayout').hidden=!cvRows.length;cvRenderList();cvStatus(cvRows.length?'':'No hay coberturas disponibles.');
  }catch(error){if(request!==cvRequest)return;cvRows=[];cvSelected=null;cvLoadedRamo=null;cvEl('cvLayout').hidden=true;cvStatus('No se pudo cargar la biblioteca. Verifica que el archivo JSON esté publicado en la carpeta coberturas.',true);console.warn('EXT Coberturas:',error?.message)}
 }
