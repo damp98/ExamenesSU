@@ -1289,6 +1289,48 @@ body.authenticated{background:var(--ext-canvas)!important}
  #appShell #extDeclarationsView .ds-history-heading{align-items:flex-start}
  #appShell #extDeclarationsView .ds-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
+
+/* EXT 6.0 | Biblioteca de coberturas: estilos aislados */
+#extCoverageView{color:#1f2f59}#extCoverageView .ext-view-head{margin-bottom:22px}
+#extCoverageView .cv-toolbar{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin-bottom:14px}
+#extCoverageView .cv-toolbar label{font-size:11px;text-transform:uppercase;letter-spacing:.5px;font-weight:750;display:grid;gap:6px;min-width:190px;flex:1}
+#extCoverageView select,#extCoverageView input{font:inherit;font-size:13px;background:white;color:#1f2f59;border:1px solid #cbd9e9;border-radius:9px;padding:11px 12px;width:100%;min-width:0;outline:none}
+#extCoverageView input:focus,#extCoverageView select:focus{border-color:#478ac6;box-shadow:0 0 0 3px #dcebf8}
+#extCoverageView .cv-secondary{background:#fff;color:#1f2f59;border:1px solid #cbd9e9;border-radius:9px;padding:11px 14px;white-space:nowrap}
+#extCoverageView .cv-status{color:#5e7394;font-size:12px;margin:10px 0 16px;line-height:1.5}#extCoverageView .cv-status[data-error="true"]{color:#a1323e}
+#extCoverageView .cv-layout{display:grid;grid-template-columns:minmax(235px,300px) minmax(0,1fr);gap:18px;align-items:start}
+#extCoverageView .cv-sidebar,#extCoverageView .cv-content{background:#fff;border:1px solid #dce5ef;border-radius:14px;padding:18px;min-width:0}
+#extCoverageView .cv-sidebar{position:sticky;top:92px}#extCoverageView .cv-caption{font-size:11px;color:#667d9c;margin:0 0 7px}#extCoverageView .cv-sidebar h2{font-size:15px;margin:0 0 18px;color:#1f2f59}#extCoverageView .cv-sidebar input{margin-bottom:15px}
+#extCoverageView .cv-list{display:grid;gap:4px;max-height:calc(100vh - 300px);overflow:auto;min-height:100px}#extCoverageView .cv-item{font-weight:500;line-height:1.45;font-size:12px;background:transparent;color:#1f2f59;text-align:left;padding:11px 10px;border-radius:8px;width:100%;overflow-wrap:anywhere}
+#extCoverageView .cv-item:hover,#extCoverageView .cv-item.active{background:#e3edf9;color:#123761}#extCoverageView .cv-item.active{font-weight:750}
+#extCoverageView .cv-content h2{font-size:21px;line-height:1.35;margin:0 0 8px;color:#1f2f59}#extCoverageView .cv-meta{font-size:11px;color:#697f9b;line-height:1.6;margin-bottom:17px;overflow-wrap:anywhere}
+#extCoverageView .cv-warning{background:#f3f7fc;border-radius:8px;padding:10px 12px;font-size:12px;line-height:1.5;color:#586f90;margin-bottom:16px}
+#extCoverageView .cv-section{border:1px solid #dce5ef;border-radius:10px;margin:0 0 12px;overflow:hidden}#extCoverageView .cv-section:last-child{margin-bottom:0}
+#extCoverageView .cv-section-head{display:flex;align-items:center;gap:8px;padding:12px;background:#f6f9fc}#extCoverageView .cv-toggle{display:flex;align-items:center;gap:9px;text-align:left;flex:1;background:transparent;color:#1f2f59;padding:5px 0;font-size:13px;min-width:0}#extCoverageView .cv-toggle:hover{background:transparent;color:#3d76aa}#extCoverageView .cv-toggle span:first-child{font-size:13px;width:14px;flex-shrink:0}
+#extCoverageView .cv-copy{background:#1f2f59;color:white;border-radius:8px;font-size:11px;white-space:nowrap;padding:8px 11px}#extCoverageView .cv-copy:hover{background:#345780}
+#extCoverageView .cv-section-body{padding:17px;color:#263955;font-size:13px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}#extCoverageView .cv-section-body strong{display:block;margin-bottom:12px;font-size:13px;color:#1f2f59}#extCoverageView .cv-section-body table{white-space:normal;width:100%;border-collapse:collapse;margin:14px 0;font-size:12px}#extCoverageView .cv-section-body th,#extCoverageView .cv-section-body td{border:1px solid #d3dfed;padding:8px;text-align:left}#extCoverageView .cv-section-body th{background:#e9f1fa}#extCoverageView .cv-section-body td:last-child{text-align:center;white-space:nowrap}
+#extCoverageView .cv-empty{padding:20px;color:#667d9c;text-align:center;font-size:13px}
+@media(max-width:900px){#extCoverageView .cv-layout{grid-template-columns:1fr}#extCoverageView .cv-sidebar{position:static}#extCoverageView .cv-list{max-height:280px}#extCoverageView .cv-toolbar label{min-width:150px}}
+
+
+/* EXT 6.0 | Navegación por ramos y pestañas de consulta */
+#appShell .ext-nav [data-nav="coberturas"] .cv-nav-chevron{width:14px!important;height:14px!important;margin-left:auto;flex:none;transition:transform .15s}
+#appShell .ext-nav [data-nav="coberturas"][aria-expanded="true"] .cv-nav-chevron{transform:rotate(180deg)}
+#extCoverageView .cv-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px}
+#extCoverageView .cv-tab{background:#e7eff7;color:#1f2f59;padding:11px 13px;border-radius:8px;font-size:12px;font-weight:550;text-align:left}
+#extCoverageView .cv-tab:hover{background:#d5e5f6}#extCoverageView .cv-tab.active{background:#1f2f59;color:#fff}
+#extCoverageView .cv-section-head{background:#fff;padding:18px 20px 10px;align-items:flex-start}
+#extCoverageView .cv-section-title{flex:1;min-width:0;font-size:14px;font-weight:700;color:#1f2f59}
+#extCoverageView .cv-section-source{display:block;font-size:11px;font-weight:400;color:#697f9b;margin-top:7px;line-height:1.5}
+#extCoverageView .cv-copy{font-size:12px;padding:11px 14px}
+#extCoverageView .cv-section-body{padding:22px 20px;line-height:1.75;font-size:14px}
+#extCoverageView .cv-section-body p{margin:0 0 14px;white-space:pre-wrap}
+#extCoverageView .cv-section-body p:last-child{margin-bottom:0}
+#extCoverageView .cv-section-body strong{margin-bottom:22px;font-size:14px}
+#extCoverageView .cv-content{padding:20px}#extCoverageView .cv-kind{font-size:11px;color:#667d9c;margin-bottom:12px;text-transform:uppercase}
+#extCoverageView .cv-status button{margin-left:8px}
+@media(max-width:600px){#extCoverageView .cv-content,#extCoverageView .cv-sidebar{padding:13px}#extCoverageView .cv-section-body{padding:15px}#extCoverageView .cv-section-head{padding:13px}#extCoverageView .cv-tabs{gap:6px}}
+
 </style>
 </head>
 <body>
@@ -1296,7 +1338,7 @@ body.authenticated{background:var(--ext-canvas)!important}
 <nav class="ext-nav" aria-label="Navegación principal"><div class="ext-nav-logo"><img src="./LOGOBLUE.png" alt="EXT Exámenes"><div class="ext-nav-brand-fallback">EXÁMENES <span>TÉCNICO</span></div></div><div class="ext-nav-links"><button type="button" class="nav-link active" data-nav="inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg> <span>Inicio</span></button><div class="ext-submenu" id="extSubmenu">
 <button type="button" class="ext-subitem" data-nav="examenes"><span class="sub-dot"></span>Exámenes Médicos</button>
 <button type="button" class="ext-subitem" data-nav="declaraciones"><span class="sub-dot"></span>Declaraciones de Salud</button>
-</div><button type="button" class="nav-link" data-nav="asistencias"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg> <span>Asistencias</span></button><button type="button" class="nav-link" data-nav="historial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> <span>Historial</span></button><button type="button" class="nav-link" data-nav="kpi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V12h4v8M10 20V4h4v16M16 20v-9h4v9M3 20h18"/></svg> <span>KPI</span></button><button type="button" class="nav-link" data-nav="perfil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg> <span>Mi perfil</span></button></div><button type="button" class="nav-logout" id="navLogout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17l5-5-5-5M15 12H3M12 3h6a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-6"/></svg> <span>Cerrar sesión</span></button></nav>
+</div><button type="button" class="nav-link" data-nav="asistencias"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg> <span>Asistencias</span></button><button type="button" class="nav-link" data-nav="coberturas" aria-controls="cvNavRamos" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3z"/></svg> <span>Coberturas</span><svg class="cv-nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="ext-submenu" id="cvNavRamos" hidden></div><button type="button" class="nav-link" data-nav="historial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> <span>Historial</span></button><button type="button" class="nav-link" data-nav="kpi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V12h4v8M10 20V4h4v16M16 20v-9h4v9M3 20h18"/></svg> <span>KPI</span></button><button type="button" class="nav-link" data-nav="perfil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg> <span>Mi perfil</span></button></div><button type="button" class="nav-logout" id="navLogout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17l5-5-5-5M15 12H3M12 3h6a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-6"/></svg> <span>Cerrar sesión</span></button></nav>
 <div class="ext-topbar"><div id="extAdminPanel" class="ext-admin-top-control" hidden aria-label="Vista administrativa">
   <span class="ext-admin-top-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
   <div class="ext-admin-top-fields"><label for="extAdminView">VISTA ADMINISTRATIVA</label><select id="extAdminView" aria-label="Seleccionar registros administrativos"></select></div>
@@ -1344,6 +1386,11 @@ body.authenticated{background:var(--ext-canvas)!important}
  <div id="asCards" class="as-cards"><div class="as-empty">Carga una cotización para comenzar o añade una cobertura manualmente.</div></div>
  <div class="as-footer"><span>Revisión técnica obligatoria: la extracción automática puede cometer errores en tablas complejas o documentos escaneados.</span><button type="button" id="asExport" class="as-export" disabled>Descargar Word (.docx)</button></div>
 </div>
+</section>
+<section id="extCoverageView" class="ext-view" hidden>
+<div class="ext-view-head"><span class="ext-eyebrow">MÓDULO · SUSCRIPCIÓN</span><h1>Coberturas</h1><p>Consulta las coberturas por ramo y copia los textos para tus ofertas.</p></div>
+<div id="cvStatus" class="cv-status" role="status" aria-live="polite" hidden></div>
+<div class="cv-layout" id="cvLayout" hidden><aside class="cv-sidebar"><div class="cv-caption" id="cvRamoLabel"></div><h2 id="cvProductLabel"></h2><input id="cvSearch" type="search" placeholder="Buscar cobertura..." aria-label="Buscar cobertura"><div id="cvCount" class="cv-caption"></div><div id="cvList" class="cv-list"></div></aside><div class="cv-content" id="cvContent"></div></div>
 </section>
 <section id="extProfileView" class="ext-view" hidden>
   <div class="ext-view-head"><span class="ext-eyebrow">CUENTA · PERSONAL</span><h1>Mi perfil</h1><p>Tu información de acceso y un resumen de tu actividad en EXT.</p></div>
@@ -1569,7 +1616,7 @@ async function setSession(u){
  renderHistory();render();applySession();scrollAppTop();
  if(!u.mustChangePassword)extScheduleBackgroundSync(u.id);
 }
-async function clearSession(){clearTimeout(extSyncTimer);if(currentUser?.id)sessionStorage.removeItem('ext_active_view_'+currentUser.id);contractorSelect.value='';remoteReady=false;await supabase.auth.signOut();localStorage.removeItem(SESSION_KEY);currentUser=null;historyEntries=[];state.length=0;renderHistory();render();applySession();scrollAppTop();window.location.replace('./login.html')}
+async function clearSession(){cvReset();clearTimeout(extSyncTimer);if(currentUser?.id)sessionStorage.removeItem('ext_active_view_'+currentUser.id);contractorSelect.value='';remoteReady=false;await supabase.auth.signOut();localStorage.removeItem(SESSION_KEY);currentUser=null;historyEntries=[];state.length=0;renderHistory();render();applySession();scrollAppTop();window.location.replace('./login.html')}
 function applySession(){
  const pending=!!currentUser?.mustChangePassword;
  const logged=!!currentUser&&!pending;
@@ -1897,8 +1944,40 @@ document.addEventListener('keydown',e=>{if($('#logoutModal').hidden)return;if(e.
 // EXT 2.2 navigation uses existing panels and data; no new server dependencies.
 const navButtons=document.querySelectorAll('#appShell [data-nav]');
 let extCurrentView='inicio';
-const extViews={inicio:'extWelcome',examenes:'extMedicalView',declaraciones:'extDeclarationsView',asistencias:'extAssistanceView',historial:'extHistoryView',kpi:'extKpiView',perfil:'extProfileView'};
+const extViews={inicio:'extWelcome',examenes:'extMedicalView',declaraciones:'extDeclarationsView',asistencias:'extAssistanceView',coberturas:'extCoverageView',historial:'extHistoryView',kpi:'extKpiView',perfil:'extProfileView'};
 const extSubmenu=document.getElementById('extSubmenu');
+
+// EXT 6.0 | Biblioteca estática de consulta. Sin tablas ni escrituras en Supabase.
+// Agregar un ramo aquí cuando su JSON esté disponible y validado.
+const cvCatalogs=[{id:'vida-deudores',label:'VIDA DEUDORES',url:'./coberturas/vida_desgravamen.json'}];
+const cvEl=id=>document.getElementById(id);
+const cvSections=[['cobertura','Cobertura'],['exclusiones','Exclusiones'],['documentos','Documentos necesarios para en caso de siniestro'],['definiciones','Definiciones']];
+let cvRows=[],cvSelected=null,cvRequest=0,cvRamo='vida-deudores',cvTab='cobertura',cvProduct='',cvLoadedRamo=null;
+const cvNormalize=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const cvNode=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+function cvStatus(text='',error=false){const e=cvEl('cvStatus');e.textContent=text;e.dataset.error=String(error);e.hidden=!text;if(error){const retry=cvNode('button','cv-secondary','Reintentar');retry.type='button';retry.addEventListener('click',()=>cvLoad(true));e.append(retry)}}
+function cvReset(){cvRequest++;cvRows=[];cvSelected=null;cvLoadedRamo=null;cvTab='cobertura';cvProduct='';cvEl('cvSearch').value='';cvEl('cvList').replaceChildren();cvEl('cvContent').replaceChildren();cvEl('cvLayout').hidden=true;cvStatus()}
+function cvNavSync(open){const menu=cvEl('cvNavRamos');menu.hidden=!open;document.querySelector('[data-nav="coberturas"]').setAttribute('aria-expanded',String(open));menu.querySelectorAll('[data-coverage-ramo]').forEach(b=>{const active=open&&b.dataset.coverageRamo===cvRamo;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})}
+cvCatalogs.forEach(r=>{const b=cvNode('button','ext-subitem');b.type='button';b.dataset.coverageRamo=r.id;b.append(cvNode('span','sub-dot'),document.createTextNode(r.label));b.addEventListener('click',()=>{if(cvRamo!==r.id){cvReset();cvRamo=r.id}extNavigate('coberturas')});cvEl('cvNavRamos').append(b)});
+async function cvLoad(force=false){
+ if(!currentUser?.id||currentUser.mustChangePassword){cvReset();return}
+ if(cvLoadedRamo===cvRamo&&!force){cvRenderList();return}
+ const userId=currentUser.id,request=++cvRequest,config=cvCatalogs.find(r=>r.id===cvRamo);
+ cvEl('cvLayout').hidden=true;cvStatus('Cargando biblioteca…');
+ try{if(!config)throw Error('Ramo no disponible');const response=await fetch(config.url,{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);const data=await response.json();
+ if(request!==cvRequest||currentUser?.id!==userId)return;
+ if(!Array.isArray(data.coberturas)||data.ramo!==config.label||!data.coberturas.every(c=>c.id&&c.nombre&&c.apartados?.cobertura?.texto))throw Error('Catálogo inválido');
+ cvRows=data.coberturas;cvProduct=data.producto;cvLoadedRamo=cvRamo;cvEl('cvLayout').hidden=!cvRows.length;cvRenderList();cvStatus(cvRows.length?'':'No hay coberturas disponibles.');
+ }catch(error){if(request!==cvRequest)return;cvRows=[];cvSelected=null;cvLoadedRamo=null;cvEl('cvLayout').hidden=true;cvStatus('No se pudo cargar la biblioteca. Verifica que el archivo JSON esté publicado en la carpeta coberturas.',true);console.warn('EXT Coberturas:',error?.message)}
+}
+function cvRenderList(){const q=cvNormalize(cvEl('cvSearch').value.trim());const rows=cvRows.filter(r=>cvNormalize(r.nombre).includes(q));cvEl('cvRamoLabel').textContent='RAMO · '+(cvCatalogs.find(r=>r.id===cvRamo)?.label||'');cvEl('cvProductLabel').textContent=cvProduct==='VIDA DESGRAVAMEN POR SALDOS'?'Vida Desgravamen por Saldos':cvProduct;cvEl('cvCount').textContent=rows.length+' de '+cvRows.length+' coberturas';if(!rows.some(r=>r.id===cvSelected)){cvSelected=rows[0]?.id||null;cvTab='cobertura'}const list=cvEl('cvList');list.replaceChildren();rows.forEach(r=>{const b=cvNode('button','cv-item'+(r.id===cvSelected?' active':''),r.nombre);b.type='button';b.setAttribute('aria-pressed',String(r.id===cvSelected));b.addEventListener('click',()=>{if(cvSelected!==r.id)cvTab='cobertura';cvSelected=r.id;cvRenderList()});list.append(b)});cvRenderDetail(rows.find(r=>r.id===cvSelected))}
+function cvParagraphs(box,text){String(text||'').trim().split(/\n\s*\n/).filter(Boolean).forEach(t=>{const p=cvNode('p','',t);p.style.whiteSpace='pre-wrap';p.style.margin='0 0 12px';box.append(p)})}
+function cvBody(section){const box=cvNode('div');if(section.tabla&&section.texto_con_marcador?.includes('[[TABLA_DESMEMBRACION]]')){const [before,after]=section.texto_con_marcador.split('[[TABLA_DESMEMBRACION]]');cvParagraphs(box,before);const table=cvNode('table'),thead=cvNode('thead'),tr=cvNode('tr'),tbody=cvNode('tbody');table.style.cssText='border-collapse:collapse;width:100%;margin:12px 0;white-space:normal';section.tabla.columnas.forEach(c=>tr.append(cvNode('th','',c)));thead.append(tr);table.append(thead);section.tabla.filas.forEach(row=>{const r=cvNode('tr');row.forEach(c=>r.append(cvNode('td','',c)));tbody.append(r)});table.append(tbody);table.querySelectorAll('th,td').forEach(c=>{c.style.cssText='border:1px solid #9aabc0;padding:6px;text-align:left';if(c.tagName==='TH')c.style.backgroundColor='#e7eff7'});box.append(table);cvParagraphs(box,after)}else cvParagraphs(box,section.texto);return box}
+function cvLegacyCopy(value){const t=cvNode('textarea');t.value=value;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw Error('No se pudo copiar')}
+async function cvCopy(row,section,button){const value=row.nombre+':\n\n'+section.texto;try{let copied=false;if(window.ClipboardItem&&navigator.clipboard?.write){const wrapper=cvNode('div'),heading=cvNode('p');heading.append(cvNode('strong','',row.nombre+':'));wrapper.append(heading,cvBody(section));wrapper.style.cssText='white-space:pre-wrap;color:#000;font-family:Arial,sans-serif;font-size:11pt';try{await navigator.clipboard.write([new ClipboardItem({'text/plain':new Blob([value],{type:'text/plain'}),'text/html':new Blob([wrapper.outerHTML],{type:'text/html'})})]);copied=true}catch(e){/* Fallback a texto */}}if(!copied){try{if(!navigator.clipboard?.writeText)throw Error('Clipboard API unavailable');await navigator.clipboard.writeText(value)}catch(e){cvLegacyCopy(value)}}button.textContent='Copiado';setTimeout(()=>button.textContent='Copiar texto',1400);cvStatus()}catch(e){cvStatus('No se pudo copiar. Selecciona el texto manualmente o verifica los permisos del navegador.')}}
+function cvRenderDetail(row){const root=cvEl('cvContent');root.replaceChildren();if(!row){root.append(cvNode('div','cv-empty','No se encontraron coberturas.'));return}root.append(cvNode('div','cv-kind',row.tipo==='basica'?'Cobertura básica':'Cobertura adicional'),cvNode('h2','',row.nombre));const date=row.fecha_registro?.split('-').reverse().join('/');root.append(cvNode('div','cv-meta',[row.registro_scvs,date?'Registro: '+date:''].filter(Boolean).join(' · ')));const pending=row.estado!=='validado';const extra=Object.keys(row.condiciones_adicionales_pendientes||{}).length;if(pending||extra)root.append(cvNode('div','cv-warning',(pending?'Contenido pendiente de validación técnica. Contrasta con el PDF original antes de emitir una oferta. ':'')+(extra?'El documento incluye otras condiciones no incorporadas en estos apartados.':'')));const available=cvSections.filter(([key])=>row.apartados?.[key]?.texto);if(!available.some(([key])=>key===cvTab))cvTab=available[0]?.[0];const tabs=cvNode('div','cv-tabs');tabs.setAttribute('role','group');tabs.setAttribute('aria-label','Apartados de la cobertura');available.forEach(([key,label])=>{const b=cvNode('button','cv-tab'+(cvTab===key?' active':''),label);b.type='button';b.setAttribute('aria-pressed',String(cvTab===key));b.addEventListener('click',()=>{cvTab=key;cvRenderDetail(row)});tabs.append(b)});root.append(tabs);const section=row.apartados?.[cvTab];if(!section)return;const card=cvNode('article','cv-section'),head=cvNode('div','cv-section-head'),title=cvNode('div','cv-section-title',available.find(([key])=>key===cvTab)?.[1]),source=cvNode('span','cv-section-source',[section.encabezado_origen,section.pagina_inicio?'pág. '+section.pagina_inicio+(section.pagina_fin!==section.pagina_inicio?'–'+section.pagina_fin:''):''].filter(Boolean).join(' · ')),body=cvNode('div','cv-section-body'),copy=cvNode('button','cv-copy','Copiar texto');copy.type='button';copy.addEventListener('click',()=>cvCopy(row,section,copy));title.append(source);head.append(title,copy);body.append(cvNode('strong','',row.nombre+':'),cvBody(section));card.append(head,body);root.append(card)}
+cvEl('cvSearch').addEventListener('input',cvRenderList);
+
 function extNavigate(view){
  if(!extViews[view])return;
  // Los resultados médicos son un espacio temporal de trabajo.
@@ -1922,6 +2001,8 @@ function extNavigate(view){
  document.getElementById('extProfileRole').textContent=currentUser?roleLabel(currentUser.role):'';
  document.querySelector('#appShell').classList.remove('nav-open');
  if(view==='declaraciones')dsRefresh();
+ cvNavSync(view==='coberturas');
+ if(view==='coberturas')cvLoad();
  if(view==='perfil')pfRender();
  window.scrollTo({top:0,behavior:'instant'});
 }
@@ -1929,7 +2010,8 @@ navButtons.forEach(btn=>btn.addEventListener('click',()=>{
  if(btn.dataset.nav==='inicio'){
    extSubmenu.hidden=!extSubmenu.hidden;
    extNavigate('inicio');
- }else extNavigate(btn.dataset.nav);
+ }else if(btn.dataset.nav==='coberturas'&&extCurrentView==='coberturas'){cvNavSync(cvEl('cvNavRamos').hidden);}
+ else extNavigate(btn.dataset.nav);
 }));
 document.querySelectorAll('[data-open-module]').forEach(b=>b.addEventListener('click',()=>extNavigate(b.dataset.openModule)));
 document.querySelector('#navLogout')?.addEventListener('click',()=>document.querySelector('#logoutBtn')?.click());
