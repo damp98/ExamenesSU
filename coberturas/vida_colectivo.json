@@ -1,0 +1,525 @@
+{
+  "version": "0.1",
+  "ramo": "VIDA COLECTIVO",
+  "producto": "Vida Colectivo",
+  "estado": "borrador_para_validacion",
+  "coberturas": [
+    {
+      "id": "vc-01",
+      "nombre": "MUERTE POR CUALQUIER CAUSA",
+      "tipo": "basica",
+      "archivo_origen": "Condiciones Generales(2).pdf",
+      "sha256": "2d9d980804282c81969c753b1797bb216f90447fe8ca11625f681ffa97fbcd8a",
+      "registro_scvs": "SCVS-1-2-CG-194-144004425-09052025",
+      "fecha_registro": "2025-05-09",
+      "introduccion_retirada": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "ARTÍCULO 1: AMPARO O COBERTURA BÁSICA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía se obliga a pagar al (los) beneficiario(s) designado(s), o a los que la ley determine, previo al pago de prima correspondiente, hasta el límite de la suma asegurada especificada en las condiciones particulares de esta Póliza, el riesgo de fallecimiento de cualquiera de la persona asegurada, especificados en las mismas condiciones, producido por cualquier causa y en cualquier lugar del mundo, sin más exclusiones que las definidas como tales en la presente Póliza."
+        },
+        "exclusiones": {
+          "encabezado_origen": "ARTÍCULO 3: EXCLUSIONES GENERALES",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía no estará obligada a otorgar cobertura en aquellos casos en que el fallecimiento del Asegurado sobrevenga, o sea como consecuencia de suicidio ya sea en estado de cordura o de demencia, ocurrido durante los dos (2) primeros años de vigencia ininterrumpida del contrato o de las solicitudes de aumento de valor asegurado.\n\nCuando exista aumento de valor asegurado y de producirse el siniestro por suicidio, la indemnización se otorgará por el valor inicial, sin considerar el incremento de valor asegurado hasta superar dos (2) años consecutivos desde el nuevo aumento del valor asegurado."
+        },
+        "definiciones": {
+          "encabezado_origen": "ARTÍCULO 4: DEFINICIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 3,
+          "texto": "ASEGURADO: Es la persona natural que conforma un grupo asegurable, cuya vida se ampara, por la ocurrencia de un determinado evento llamado siniestro.\n\nBENEFICIARIO: El Asegurado en los amparos opcionales de incapacidad e invalidez, o la persona o personas designadas por el Asegurado, para que reciban la indemnización, de acuerdo con las condiciones y montos contratados. El Beneficiario puede ser a título oneroso o a título gratuito. Es beneficiario a título gratuito aquel cuya designación tiene por causa la simple liberalidad del Asegurado. En los demás casos, el Beneficiario lo será a título oneroso. A falta de estipulación en contrario, se presume que el Beneficiario ha sido designado a título gratuito. Cuando el Beneficiario es a título gratuito, el Asegurado podrá nombrarlo o sustituirlo en cualquier momento. Cuando el Beneficiario es a título oneroso, el cambio o la revocatoria del mismo requerirá del consentimiento del Beneficiario. A falta de beneficiarios se considerarán los herederos legales.\n\nBENEFICIARIO ACREEDOR/TÍTULO ONEROSO: Es aquel que ha sido designado en condiciones particulares, a fin de proteger un interés económico que respalda una obligación adquirida por el Asegurado. El Asegurado no puede revocar la designación de beneficiario acreedor/título oneroso mientras subsista el interés que lo legitima, a menos que dicho beneficiario consienta expresamente en la revocación.\n\nCOMPAÑÍA ASEGURADORA: Compañía autorizada legalmente para asumir riesgos de vida, que asume la cobertura de estos, especificados en las condiciones particulares de esta Póliza y que garantiza el pago de la indemnización, de acuerdo con los términos descritos en las condiciones generales, particulares y especiales contratadas por el contratante.\n\nCONTRATANTE: Persona natural o jurídica que suscribe el presente contrato con la Compañía para asegurar un número específico de personas a las que representa, que es responsable del pago de la prima y que es el único que puede solicitar cambios a esta Póliza con el respaldo del consentimiento expreso del Asegurado que solicita el cambio.\n\nFECHA DE EMISIÓN: Fecha en la cual se emite la póliza y que se indica en las condiciones particulares.\n\nFECHA DE INICIO DE VIGENCIA: Fecha en la cual a las doce (12) horas entra en vigencia la póliza.\n\nFECHA DE VENCIMIENTO: Fecha en la cual a las doce (12) horas expira la cobertura de la presente póliza.\n\nACCIDENTE: Para los efectos de la presente Póliza, se considera como accidente el hecho súbito, violento, fortuito e inesperado, de origen externo y ajeno a la voluntad del tomador, Asegurado y/o beneficiarios que por su acción directa y exclusiva produzca la muerte o la pérdida de miembros, órganos o facultades, manifestadas dentro de los ciento ochenta (180) días comunes contados a partir de la fecha de ocurrencia del accidente.\n\nGRUPO ASEGURABLE: Conjunto de personas vinculadas entre sí por algún interés común, agrupadas bajo una personería jurídica o con relaciones estables de igual naturaleza, cuyo vinculo común no tenga como origen el contratar una Póliza.\n\nPÓLIZA: documento que contiene las condiciones generales, particulares y especiales del contrato de seguro y que incluirá el registro de Asegurados.\n\nPRIMA: Obligación de carácter económica que debe cumplir el Contratante para obtener la cobertura contratada.\n\nSINIESTRO: Es el hecho accidental, súbito e imprevisto ocurrido durante la vigencia del seguro y que da lugar a la ocurrencia del riesgo asegurado, es decir el fallecimiento del Asegurado.\n\nVALOR ASEGURADO: Suma asegurada señalada en las condiciones particulares de la presente Póliza.\n\nEDAD MÁXIMA DE INGRESO: Es la edad hasta la cual una persona, que cumpla con las condiciones para ser asegurada, puede adherirse a la presente Póliza. EDAD MÍNIMA DE INGRESO: Es la edad a partir de la cual una persona, que cumpla con las condiciones para ser asegurada, puede adherirse a la presente Póliza.\n\nEDAD MÁXIMA DE PERMANENCIA: Es la edad hasta la cual una persona puede permanecer asegurada en la presente Póliza. Una vez cumplida la edad máxima de permanencia, el seguro se dará por terminado.\n\nPREEXISTENCIA: Toda alteración del estado de salud originada, conocida y/o diagnosticada con anterioridad a la fecha de inclusión del Asegurado en la Póliza, así como cualquier enfermedad, defecto, deformidad, patología o situación médico-quirúrgica que pueda derivarse de aquella alteración.\n\nPERÍODO DE CARENCIA: Es el periodo posterior inmediato a la fecha de inicio de vigencia de la Póliza y durante el cual el Asegurado no estará cubierto, este periodo deberá cumplirse por única vez para cada Asegurado."
+        },
+        "documentos": {
+          "encabezado_origen": "ARTÍCULO 20: DOCUMENTOS NECESARIOS PARA LA RECLAMACIÓN DE SINIESTROS",
+          "pagina_inicio": 8,
+          "pagina_fin": 9,
+          "texto": "Para reclamar el pago de cualquier indemnización con cargo a esta Póliza, el Contratante deberá remitir a la Compañía la solicitud de indemnización, junto con los siguientes documentos:\n\na. Carta formal y explicativa dirigida a la Compañía, incluidos medios electrónicos, indicando las circunstancias del siniestro.\nb. Formulario de reclamación de indemnización diligenciado.\nc. Fotocopia a color de la cédula de ciudadanía del Asegurado y a falta de esta, la partida de nacimiento.\nd. Historia clínica completa del Asegurado.\ne. Informe y certificado del o los médicos tratantes, que haya asistido al Asegurado, indicando el origen, evolución y naturaleza de la enfermedad o accidente que le causó la muerte.\nf. Certificado de inhumación y sepultura.\ng. Original del acta de defunción.\nh. Original de la posesión efectiva de bienes.\ni. Copia legible de la cédula de ciudadanía de los beneficiarios o herederos legales mayores de edad, a falta de estas la compañía solicitará partidas de nacimiento.\nj. Acta del levantamiento del cadáver, de ser el caso.\nk. Parte policial, de ser el caso.\nl. Protocolo de autopsia, de ser el caso.\nm. Declaratoria de muerte presunta, publicaciones, de ser el caso.\nn. Certificación del monto de la deuda si el beneficiario es un acreedor.\no. Certificado del saldo insoluto de la deuda a la fecha del evento cubierto, cuando se trate de beneficiario oneroso.\np. Cualquier otro documento o informe requerido por la Compañía, siempre que estos, guarden relación con la naturaleza de este contrato o con las circunstancias del siniestro."
+        }
+      },
+      "condiciones_adicionales_pendientes": []
+    },
+    {
+      "id": "vc-02",
+      "nombre": "INCAPACIDAD TOTAL Y PERMANENTE",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Incapacidad Total y Permanente(2).pdf",
+      "sha256": "7d5687ae516cd9d90d0f5c24849a7a1400b2e3215bab42bbf7dd2f78793762ae",
+      "registro_scvs": "SCVS-1-2-CA-592-144004425-09052025",
+      "fecha_registro": "2025-05-09",
+      "introduccion_retirada": "Con pago de prima adicional por parte del Asegurado, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía indemnizará al Asegurado y/o beneficiario, según sea el caso, hasta el límite del valor asegurado descrito en las condiciones particulares de la Póliza, la incapacidad total y permanente sufrida por el Asegurado, menor de sesenta y cinco (65) años de edad.\n\nPara los efectos de esta Póliza se entiende por la incapacidad sufrida por el Asegurado, un accidente o enfermedad ocurrido y/o manifestado estando asegurado bajo la vigencia de la presente Póliza y que produzca lesiones orgánicas o alteraciones funcionales que de por vida impidan a la persona desempeñar todas las ocupaciones o empleos remunerados siempre que dicha incapacidad haya existido por un período continuo no menor de ciento ochenta (180) días y estar el Asegurado cubierto bajo este amparo al menos seis (6) meses desde inicio de su vigencia, no haya sido provocado por el Asegurado y haya sido calificada en un porcentaje igual o superior al 50% de la pérdida de la capacidad laboral de acuerdo con lo señalado en la presente Póliza.\n\nSin perjuicio de cualquier otra causa de incapacidad total y permanente, para efectos de esta cláusula se entenderá por incapacidad total y permanente lo siguiente:\n\na. La pérdida total e irreparable de la visión en ambos ojos.\nb. La amputación de ambas manos o de ambos pies.\nc. La pérdida de toda una mano y de todo un pie.\nd. La pérdida de toda una mano o de todo un pie y la visión por un ojo.\ne. La pérdida total del habla.\nf. La pérdida total de la audición por ambos oídos.\n\nSe entenderá por pérdida, para efectos de la presente cláusula, lo siguiente:\n\na. Manos: la amputación traumática o quirúrgica, así como la pérdida funcional, al nivel de la articulación radiocarpiana (muñeca), o por encima de ella.\nb. Pies: la amputación traumática o quirúrgica, así como la pérdida funcional, al nivel de la articulación tibiotarsiana (tobillo), o por encima de ella.\nc. Ojos: la pérdida total e irrecuperable de la visión.\n\nLa suma reconocida por la cláusula de incapacidad total y permanente no es acumulable con el valor asegurado del amparo básico y se deduce al 100%. En consecuencia, pagado el valor asegurado por concepto de la presente cláusula, el seguro terminará automáticamente.\n\nSi el Asegurado fallece después que se ha proporcionado a la Compañía debida prueba de su incapacidad, pero antes de que se le haya hecho pago alguno, la indemnización bajo esta estipulación se pagará a los beneficiarios.\n\nSi el Asegurado fallece después que se hayan realizado pagos bajo esta cobertura, el remanente de la indemnización bajo esta estipulación se pagará a los beneficiarios."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 2,
+          "pagina_fin": 3,
+          "texto": "La presente cláusula excluye la incapacidad total y permanente ocurrida por las siguientes causas:\n\na. Cualquier incapacidad total o permanente, enfermedad diagnosticada o manifiesta, incluyendo enfermedades graves o catastróficas, con anterioridad al ingreso del Asegurado a la Póliza a la cual se adhiere esta cláusula o su rehabilitación.\nb. Cuando los trámites de la calificación de la incapacidad total y permanente hayan iniciado con seis (6) meses o más de antelación al inicio de la vigencia de esta cláusula o su rehabilitación.\nc. Accidente o enfermedad preexistente al ingreso del Asegurado a la Póliza a la que se adhiere esta cláusula.\nd. Las incapacidades cuya causa, directa o indirecta, sea alguno de los eventos considerados como exclusiones de cobertura que, individual o colectivamente, hayan sido establecidas para el seguro básico por muerte al que aplica la presente cláusula.\ne. Incapacidad ocasionada en el ejercicio de actividades ilícitas del Asegurado.\nf. Participación del Asegurado en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes de alto riesgo y/o deportes extremos, tales como, pero no limitados a: carrera de karts, motocross, cacería, esquí acuático, trineo, carreras de obstáculos, pesca submarina, pesca en alta mar, navegación en barcos de vela, remo o motor, buceo, navegación en alta mar, montañismo y/o senderismo, ascensiones, rafting, canotaje, viajes de aventura a destinos remotos, espeleísmo, bicicleta de montaña, tirolesa o “zip line” o cable vuelo, puentismo o salto con liana, rapel o descenso en cuerdas, paracaidismo, parapente, entre otros.\ng. Trabajos subterráneos, submarinos, como tripulante de cualquier embarcación marítima o fluvial.\nh. Tentativa de suicidio, o lesión intencionalmente causada a si mismo por el Asegurado, ya sea en estado de cordura o demencia.\ni. Lesiones ocurridas como consecuencia de accidentes en el que el Asegurado se encuentra bajo la influencia de bebidas embriagantes o alucinógenas o de sustancias que por su propia naturaleza produzcan dependencia física o síquica, a menos que el Asegurado no se haya colocado voluntariamente en el mencionado estado.\nj. Lesiones ocurridas como consecuencia como consecuencia de cualquier clase de participación en actividades de aviación, salvo cuando viaje como pasajero en línea aérea comercial legalmente establecida y autorizada para el transporte regular de pasajeros.\nk. Peleas o riñas, salvo en aquellos casos donde se establezca judicialmente que se ha tratado de legítima defensa.\nl. Guerra declarada o no y la participación directa y activa en huelga, revolución, conmoción civil, motines, servicio en cualquier fuerza militar o policial de cualquier país u organización.\nm. Accidentes o lesiones sufridas en actos de guerra o rebelión, alborotos populares o insurrecciones.\nn. Acontecimientos catastróficos originados por reacciones nucleares.\n\nRespecto de las enfermedades sufridas directa o indirectamente por cualquiera de los siguientes eventos:\n\no. Síndrome de inmunodeficiencia adquirida (SIDA) tal y como fue reconocido por la Organización Mundial de la Salud descubierto mediante test antivirus de SIDA con resultado positivo o cualquier síndrome de tipo similar bajo cualquier nombre, que sea diagnosticado por un médico, establecimiento hospitalario o laboratorio clínico legalmente autorizado para desempeñar su objeto social o profesión.\np. Cualquier enfermedad derivada de las enunciadas en el numeral anterior.\nq. Cuando el Asegurado haya recibido tratamiento médico o quirúrgico por cualquier enfermedad amparada por esta Póliza a la cual se le adhiere esta cláusula, o le hayan sido diagnosticadas o sean manifiestas antes de la fecha de iniciación de la vigencia de esta cláusula o durante los primeros sesenta (60) días desde la fecha de inicio de vigencia de esta Póliza a la cual se adhiere esta cláusula."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 4: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 3,
+          "pagina_fin": 3,
+          "texto": "Además de las mencionadas en el Artículo 20 de las condiciones generales de la Póliza:\n\na. Historia clínica completa.\nb. Resultados radiológicos y de laboratorio si son procedentes.\nc. Informe médico sobre la enfermedad.\nd. En caso de accidente, información policial sobre las circunstancias de este, si es procedente.\ne. Dictamen de calificación de Invalidez Total y Permanente superior al 50% emitido por la autoridad competente. (Incapacidad total y permanente).\nf. Evaluación de un médico nombrado por la Compañía, si esta lo considera conveniente."
+        }
+      },
+      "condiciones_adicionales_pendientes": []
+    },
+    {
+      "id": "vc-03",
+      "nombre": "INDEMNIZACIÓN ADICIONAL POR MUERTE ACCIDENTAL",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Cobertura de Indemnizacion Adicional por Muerte Accidental(1).pdf",
+      "sha256": "e5e989f23bdb1d4cf8b6c4cb3622eab6fdc1a89de14bc6b9e42c56a4bf8c3133",
+      "registro_scvs": "SCVS-1-2-CA-594-144004425-09052025",
+      "fecha_registro": "2025-05-09",
+      "introduccion_retirada": "Con pago de prima adicional por parte del Asegurado, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía otorgará una suma igual a la contratada en la Póliza de vida a la que se adhiere esta cláusula como doble indemnización, cuando médicamente sea comprobable por un médico legalmente autorizado, si el Asegurado fallece por un accidente sufrido dentro de la vigencia de la misma Póliza y la muerte ocurre dentro de los ciento ochenta (180) días siguientes a ocurrencia del accidente.\n\nUn mismo accidente no dará derecho acumulativamente a indemnizaciones por muerte e invalidez permanente, por consiguiente, si la muerte ocurriera a consecuencia de un accidente ya indemnizado por invalidez permanente, la Compañía deducirá de la suma asegurada a pagar por muerte accidental, la indemnización pagada por invalidez permanente.\n\nEn caso de varias pérdidas, los porcentajes se sumarán para calcular la indemnización, de tal manera que en una anualidad la suma total pagadera no excederá el valor total de la suma asegurada contratada para esta cláusula."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 2,
+          "texto": "La Compañía no estará obligada a otorgar cobertura en aquellos casos en que el fallecimiento del Asegurado sobrevenga, o sea como consecuencia de suicidio ya sea en estado de cordura o de demencia, ocurrido durante los dos (2) primeros años de vigencia ininterrumpida del contrato o de las solicitudes de aumento de valor asegurado.\n\nCuando exista aumento de valor asegurado y de producirse el siniestro por suicidio, la indemnización se otorgará por el valor inicial, sin considerar el incremento de valor asegurado hasta superar dos (2) años consecutivos desde el nuevo aumento del valor asegurado.\n\nAdemás, están excluidos de cobertura la muerte que se presenten en los siguientes casos:\n\na. Que tengan lugar después de ciento ochenta (180) días de ocurrido el accidente.\nb. Suicidio, tentativa del mismo, o enfermedad intencionalmente causada a sí mismo, ya sea en estado de cordura o demencia.\nc. Muerte o lesiones corporales (internas o externas) causadas intencionalmente por otra persona al Asegurado (homicidio o intento de homicidio). Esta exclusión no se aplicará cuando las lesiones o muerte sean inferidas al Asegurado con ocasión de robo y/o asalto o de una tentativa de dichos delitos de que haya sido víctima.\nd. Cualquier clase de participación en actividades de aviación, salvo cuando viaje como pasajero en línea aérea comercial legalmente establecida y autorizada para el transporte regular de pasajeros.\ne. Los accidentes a consecuencia de la participación del Asegurado en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes de alto riesgo y/o deportes extremos, tales como, pero no limitados a: carrera de karts, motocross, cacería, esquí acuático, trineo, carreras de obstáculos, pesca submarina, pesca en alta mar, navegación en barcos de vela, remo o motor, buceo, navegación en alta mar, montañismo y/o senderismo, ascensiones, rafting, canotaje, viajes de aventura a destinos remotos, espeleísmo, bicicleta de montaña, tirolesa o “zip line” o cable vuelo, puentismo o salto con liana, rapel o descenso en cuerdas, paracaidismo, parapente, entre otros.\nf. Los accidentes causados por el Asegurado, por violación de cualquier norma legal de carácter penal.\ng. Accidentes de tránsito cuando el Asegurado es el conductor y se encuentre bajo el efecto de bebidas embriagantes y/o al estar bajo los efectos de drogas, tóxicos, enervantes, o psicotrópicos.\nh. Encontrarse el Asegurado bajo influencia de sustancias psicoactivas, drogas alucinógenas o similares, a menos que dichas drogas hayan sido prescritas médicamente, o bajo los efectos de bebidas embriagantes.\ni. Enfermedad mental o corporal preexistentes, o infección bacterial distinta de la contraída por una lesión corporal externa y accidental.\nj. Los accidentes sufridos por el Asegurado durante intervenciones quirúrgicas o como consecuencia de ellas, o los causados por tratamientos médicos de rayos x, choques eléctricos o radiaciones.\nk. Participación en riñas, salvo el caso de legítima defensa así declarada por la autoridad competente.\nl. Cualquier enfermedad, accidente y/o consecuencias causado por el Síndrome de inmunodeficiencia Adquirida SIDA según la definición asignada por la Organización Mundial de la Salud, independiente de cómo se contraiga.\nm. Envenenamientos en general.\nn. Accidentes o lesiones sufridas en desempeño del servicio militar de cualquier clase, de policía, bomberos o similares.\no. Guerra, invasión, hostilidades u operaciones bélicas con o sin declaración de guerra, guerra civil, revolución, rebelión, insurrección, poder militar o usurpado, ley marcial, motín o conmoción civil.\np. Cualquier acto terrorista.\nq. Cualquier evento ocurrido o relacionado u ocasionado por pandemias o epidemias declaradas como tal por las autoridades sanitarias competentes, así como cualquier examen de control o procedimiento de rutina relacionados con este evento. Esta exclusión no se aplicará cuando se trate de una infección que tenga su origen en un evento traumático o herida accidental.\nr. Cualquier tipo de fisión, fusión nuclear o radiactividad."
+        },
+        "definiciones": {
+          "encabezado_origen": "CONDICIÓN 3: DEFINICIONES",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "ACCIDENTE: Se define como accidente todo suceso imprevisto, involuntario, repentino y fortuito, causado por medios externos y que de un modo violento que por su acción directa y exclusiva produzca la muerte, manifestadas dentro de los ciento ochenta (180) días comunes contados a partir de la fecha de ocurrencia del accidente.\n\nSe considera también como accidente para efectos de la presente cláusula, a las consecuencias que puedan resultar al tratar de salvar vidas humanas."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 5: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 2,
+          "pagina_fin": 3,
+          "texto": "Además de las mencionadas en el Artículo 20 de las condiciones generales de la Póliza:\n\na. Historia clínica completa.\nb. Resultados radiológicos y de laboratorio si son procedentes.\nc. Información policial sobre las circunstancias del accidente.\nd. Original y copia certificada del acta de levantamiento del cadáver.\ne. Partida de defunción.\nf. Resultado de la autopsia.\ng. Original y copia certificada del formulario estadístico de defunción.\nh. Copia a color de la cédula de Asegurado o partida de nacimiento.\ni. Copia de cédula de los beneficiarios o partida de nacimiento si estos son personas naturales, o del nombramiento y cédula del representante legal si el beneficiario es una persona jurídica."
+        }
+      },
+      "condiciones_adicionales_pendientes": []
+    },
+    {
+      "id": "vc-04",
+      "nombre": "BENEFICIO POR DESMEMBRACIÓN",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Cobertura de Beneficio por Desmembración(1).pdf",
+      "sha256": "19f3f573e5125c7a051171b1bd73ee288c0c7cb64e7b84b2c73e5436e9ae9ede",
+      "registro_scvs": "SCVS-1-2-CA-595-144004425-09052025",
+      "fecha_registro": "2025-05-09",
+      "introduccion_retirada": "Con pago de la prima adicional, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "tabla": {
+            "columnas": [
+              "Pérdida",
+              "Porcentaje"
+            ],
+            "filas": [
+              [
+                "La pérdida de ambas manos o ambas piernas o la visión de ambos ojos o la audición de los dos oídos",
+                "100%"
+              ],
+              [
+                "La pérdida de una mano y una pierna",
+                "100%"
+              ],
+              [
+                "La pérdida de una mano o una pierna y la visión de un ojo o la audición de un oído",
+                "100%"
+              ],
+              [
+                "La pérdida de una mano o una pierna o la visión de un ojo o la audición de un oído",
+                "50%"
+              ],
+              [
+                "La pérdida de un pie",
+                "50%"
+              ],
+              [
+                "La pérdida o inutilización total y permanente del dedo pulgar de una de las manos",
+                "20%"
+              ],
+              [
+                "La pérdida o inutilización total y permanente de uno de los dedos de los pies",
+                "10%"
+              ],
+              [
+                "La pérdida o inutilización total y permanente de uno de los dedos restantes de las manos",
+                "10%"
+              ]
+            ]
+          },
+          "texto_con_marcador": "La Compañía otorga los beneficios de desmembración al Asegurado detallado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, a causa de enfermedad o accidente ocurrida con al menos ciento ochenta (180) días posterior a la ocurrencia del accidente o enfermedad, siempre que ocurra dentro de la vigencia de la Póliza a la cual se adhiere esta cláusula, la Compañía indemnizará por la pérdida de las sumas que resulten de aplicar al valor asegurado, los porcentajes que a continuación se detallan:\n\n[[TABLA_DESMEMBRACION]]\n\nLa indemnización por desmembración se pagará de acuerdo con la tabla de indemnización especificada en esta cláusula sin que un mismo accidente o enfermedad de derecho a acumular indemnizaciones por muerte y desmembración. Por consiguiente, si la muerte ocurriere a consecuencia de un accidente o enfermedad ya indemnizado por el beneficio de desmembración o inhabilidad funcional, la Compañía deducirá de la suma asegurada por muerte la indemnización pagada por desmembración o inhabilidad funcional.\n\nEn caso de varias pérdidas, los porcentajes se sumarán para calcular la indemnización, de tal manera que en una anualidad la suma total pagadera no excederá el valor total de la suma asegurada contratada para esta cláusula. La presente cláusula continuará en vigencia para el caso de desmembración por otra causa accidental hasta la finalización de la anualidad, por la diferencia entre la suma total contratada y las indemnizaciones ya pagadas o causadas.\n\nLa indemnización por la pérdida de varios dedos o artejos se determinará sumando el porcentaje asignado a cada uno de los dedos o falanges perdidos.",
+          "texto": "La Compañía otorga los beneficios de desmembración al Asegurado detallado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, a causa de enfermedad o accidente ocurrida con al menos ciento ochenta (180) días posterior a la ocurrencia del accidente o enfermedad, siempre que ocurra dentro de la vigencia de la Póliza a la cual se adhiere esta cláusula, la Compañía indemnizará por la pérdida de las sumas que resulten de aplicar al valor asegurado, los porcentajes que a continuación se detallan:\n\nPérdida\tPorcentaje\nLa pérdida de ambas manos o ambas piernas o la visión de ambos ojos o la audición de los dos oídos\t100%\nLa pérdida de una mano y una pierna\t100%\nLa pérdida de una mano o una pierna y la visión de un ojo o la audición de un oído\t100%\nLa pérdida de una mano o una pierna o la visión de un ojo o la audición de un oído\t50%\nLa pérdida de un pie\t50%\nLa pérdida o inutilización total y permanente del dedo pulgar de una de las manos\t20%\nLa pérdida o inutilización total y permanente de uno de los dedos de los pies\t10%\nLa pérdida o inutilización total y permanente de uno de los dedos restantes de las manos\t10%\n\nLa indemnización por desmembración se pagará de acuerdo con la tabla de indemnización especificada en esta cláusula sin que un mismo accidente o enfermedad de derecho a acumular indemnizaciones por muerte y desmembración. Por consiguiente, si la muerte ocurriere a consecuencia de un accidente o enfermedad ya indemnizado por el beneficio de desmembración o inhabilidad funcional, la Compañía deducirá de la suma asegurada por muerte la indemnización pagada por desmembración o inhabilidad funcional.\n\nEn caso de varias pérdidas, los porcentajes se sumarán para calcular la indemnización, de tal manera que en una anualidad la suma total pagadera no excederá el valor total de la suma asegurada contratada para esta cláusula. La presente cláusula continuará en vigencia para el caso de desmembración por otra causa accidental hasta la finalización de la anualidad, por la diferencia entre la suma total contratada y las indemnizaciones ya pagadas o causadas.\n\nLa indemnización por la pérdida de varios dedos o artejos se determinará sumando el porcentaje asignado a cada uno de los dedos o falanges perdidos."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 3,
+          "texto": "La Compañía no estará obligada a otorgar cobertura en aquellos casos en que el fallecimiento del Asegurado sobrevenga, o sea como consecuencia de suicidio ya sea en estado de cordura o de demencia, ocurrido durante los dos (2) primeros años de vigencia ininterrumpida del contrato o de las solicitudes de aumento de valor asegurado.\n\nCuando exista aumento de valor asegurado y de producirse el siniestro por suicidio, la indemnización se otorgará por el valor inicial, sin considerar el incremento de valor asegurado hasta superar dos (2) años consecutivos desde el nuevo aumento del valor asegurado.\n\nAdemás, las exclusiones que a continuación se enumeran se aplican exclusivamente a las prestaciones de la presente cláusula:\n\na. Que tengan lugar después de ciento ochenta (180) días de ocurrido el accidente.\nb. Suicidio, tentativa del mismo, o enfermedad intencionalmente causada a sí mismo, ya sea en estado de cordura o demencia.\nc. Muerte o lesiones corporales (internas o externas) causadas intencionalmente por otra persona al Asegurado (homicidio o intento de homicidio). Esta exclusión no se aplicará cuando las lesiones o muerte sean inferidas al Asegurado con ocasión de robo y/o asalto o de una tentativa de dichos delitos de que haya sido víctima.\nd. Cualquier clase de participación en actividades de aviación, salvo cuando viaje como pasajero en línea aérea comercial legalmente establecida y autorizada para el transporte regular de pasajeros.\ne. Los accidentes a consecuencia de la participación del Asegurado en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes de alto riesgo y/o deportes extremos, tales como, pero no limitados a: carrera de karts, motocross, cacería, esquí acuático, trineo, carreras de obstáculos, pesca submarina, pesca en alta mar, navegación en barcos de vela, remo o motor, buceo, navegación en alta mar, montañismo y/o senderismo, ascensiones, rafting, canotaje, viajes de aventura a destinos remotos, espeleísmo, bicicleta de montaña, tirolesa o “zip line” o cable vuelo, puentismo o salto con liana, rapel o descenso en cuerdas, paracaidismo, parapente, entre otros.\nf. Los accidentes causados por el Asegurado, por violación de cualquier norma legal de carácter penal.\ng. Accidentes de tránsito cuando el Asegurado es el conductor y se encuentre bajo el efecto de bebidas embriagantes y/o al estar bajo los efectos de drogas, tóxicos, enervantes, o psicotrópicos.\nh. Encontrarse el Asegurado bajo influencia de sustancias psicoactivas, drogas alucinógenas o similares, a menos que dichas drogas hayan sido prescritas médicamente, o bajo los efectos de bebidas embriagantes.\ni. Enfermedad mental o corporal preexistentes, o infección bacterial distinta de la contraída por una lesión corporal externa y accidental.\nj. Los accidentes sufridos por el Asegurado durante intervenciones quirúrgicas o como consecuencia de ellas, o los causados por tratamientos médicos de rayos x, choques eléctricos o radiaciones.\nk. Participación en riñas, salvo el caso de legítima defensa así declarada por la autoridad competente.\nl. Cualquier enfermedad, accidente y/o consecuencias causado por el Síndrome de inmunodeficiencia Adquirida SIDA según la definición asignada por la Organización Mundial de la Salud, independiente de cómo se contraiga.\nm. Envenenamientos en general.\nn. Accidentes o lesiones sufridas en desempeño del servicio militar de cualquier clase, de policía, bomberos o similares.\no. Guerra, invasión, hostilidades u operaciones bélicas con o sin declaración de guerra, guerra civil, revolución, rebelión, insurrección, poder militar o usurpado, ley marcial, motín o conmoción civil.\np. Cualquier acto terrorista.\nq. Cualquier evento ocurrido o relacionado u ocasionado por pandemias o epidemias declaradas como tal por las autoridades sanitarias competentes, así como cualquier examen de control o procedimiento de rutina relacionados con este evento. Esta exclusión no se aplicará cuando se trate de una infección que tenga su origen en un evento traumático o herida accidental.\nr. Cualquier tipo de fisión, fusión nuclear o radiactividad."
+        },
+        "definiciones": {
+          "encabezado_origen": "CONDICIÓN 3: DEFINICIONES",
+          "pagina_inicio": 3,
+          "pagina_fin": 3,
+          "texto": "PÉRDIDA O DESMEMBRACIÓN: La separación completa por amputación traumática o quirúrgica, o la inhabilidad total e irreparable por impotencia funcional.\n\nPara el caso manos y piernas la pérdida o desmembración debe ser a nivel de la muñeca o rodilla, según corresponda, o la privación total e irrecuperable de la visión o la audición.\n\nPara el caso de los dedos y artejos se entenderá por pérdida o desmembración la separación completa por amputación de la totalidad de las falanges."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 5: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 3,
+          "pagina_fin": 3,
+          "texto": "Además de las mencionadas en el Artículo 20 de las condiciones generales de la Póliza:\n\na. Historia clínica completa.\nb. Resultados radiológicos y de laboratorio si son procedentes.\nc. Si la desmembración fue el resultado de un accidente, la información policial sobre las circunstancias del accidente.\nd. Informe del médico tratante.\ne. Informe del médico de la Compañía, si lo considera conveniente.\nf. Certificado de la desmembración emitido por la entidad de salud correspondiente."
+        }
+      },
+      "condiciones_adicionales_pendientes": []
+    },
+    {
+      "id": "vc-05",
+      "nombre": "CANASTA FAMILIAR A CAUSA DE MUERTE POR CUALQUIER CAUSA O INCAPACIDAD TOTAL Y PERMANENTE",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Cobertura de Canasta Familiar por Muerte por Cualquier Causa e Incapacidad Total y Permanente(1).pdf",
+      "sha256": "eafe3239f8cec7e40bd727374a60063190288a2ecf7d29f8f212c50cf65ceeb1",
+      "registro_scvs": "SCVS-1-2-CA-598-144004425-09052025",
+      "fecha_registro": "2025-05-09",
+      "introduccion_retirada": "Con pago de la prima adicional, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "En caso de muerte por cualquier causa o incapacidad total y permanente para ejercer cualquier trabajo remunerativo del Asegurado, especificado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, la Compañía garantizará al Asegurado o a los beneficiarios designados en la misma, la entrega de una canasta familiar por la suma acordada en las condiciones particulares y en la forma especificada en esta cláusula, en adición a la suma asegurada para vida en el amparo básico de la Póliza a la que se adhiere esta cláusula."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 2,
+          "texto": "La Compañía no estará obligada a otorgar cobertura en aquellos casos en que el fallecimiento del Asegurado sobrevenga, o sea como consecuencia de suicidio ya sea en estado de cordura o de demencia, ocurrido durante los dos (2) primeros años de vigencia ininterrumpida del contrato o de las solicitudes de aumento de valor asegurado.\n\nCuando exista aumento de valor asegurado y de producirse el siniestro por suicidio, la indemnización se otorgará por el valor inicial, sin considerar el incremento de valor asegurado hasta superar dos (2) años consecutivos desde el nuevo aumento del valor asegurado.\n\nAdemás, están excluidos de cobertura:\n\na. Cualquier incapacidad total o permanente, enfermedad diagnosticada o manifiesta, incluyendo enfermedades graves o catastróficas, con anterioridad al ingreso del Asegurado a la Póliza a la cual se adhiere esta cláusula o su rehabilitación.\nb. Cuando los trámites de la calificación de la incapacidad total y permanente hayan iniciado con seis (6) meses o más de antelación al inicio de la vigencia de esta cláusula o su rehabilitación.\nc. Accidente preexistente al ingreso del Asegurado a la Póliza a la que se adhiere esta cláusula.\nd. Las incapacidades cuya causa, directa o indirecta, sea alguno de los eventos considerados como exclusiones de cobertura que, individual o colectivamente, hayan sido establecidas para el seguro básico por muerte al que aplica la presente cláusula.\ne. Incapacidad ocasionada en el ejercicio de actividades ilícitas del Asegurado.\nf. Participación del Asegurado en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes de alto riesgo y/o deportes extremos, tales como, pero no limitados a: carrera de karts, motocross, cacería, esquí acuático, trineo, carreras de obstáculos, pesca submarina, pesca en alta mar, navegación en barcos de vela, remo o motor, buceo, navegación en alta mar, montañismo y/o senderismo, ascensiones, rafting, canotaje, viajes de aventura a destinos remotos, espeleísmo, bicicleta de montaña, tirolesa o “zip line” o cable vuelo, puentismo o salto con liana, rapel o descenso en cuerdas, paracaidismo, parapente, entre otros.\ng. Trabajos subterráneos, submarinos, como tripulante de cualquier embarcación marítima o fluvial.\nh. Tentativa de suicidio, o lesión intencionalmente causada a si mismo por el Asegurado, ya sea en estado de cordura o demencia.\ni. Lesiones ocurridas como consecuencia de accidentes en el que el Asegurado se encuentra bajo la influencia de bebidas embriagantes o alucinógenas o de sustancias que por su propia naturaleza produzcan dependencia física o síquica, a menos que el Asegurado no se haya colocado voluntariamente en el mencionado estado.\nj. Lesiones ocurridas como consecuencia como consecuencia de cualquier clase de participación en actividades de aviación, salvo cuando viaje como pasajero en línea aérea comercial legalmente establecida y autorizada para el transporte regular de pasajeros.\nk. Peleas o riñas, salvo en aquellos casos donde se establezca judicialmente que se ha tratado de legítima defensa.\nl. Guerra declarada o no y la participación directa y activa en huelga, revolución, conmoción civil, motines, servicio en cualquier fuerza militar o policial de cualquier país u organización.\nm. Accidentes o lesiones sufridas en actos de guerra o rebelión, alborotos populares o insurrecciones.\nn. Acontecimientos catastróficos originados por reacciones nucleares.\n\nRespecto de las enfermedades sufridas directa o indirectamente por cualquiera de los siguientes eventos:\no. Síndrome de inmunodeficiencia adquirida (SIDA) tal y como fue reconocido por la Organización Mundial de la Salud descubierto mediante test antivirus de SIDA con resultado positivo o cualquier síndrome de tipo similar bajo cualquier nombre, que sea diagnosticado por un médico, establecimiento hospitalario o laboratorio clínico legalmente autorizado para desempeñar su objeto social o profesión.\np. Cualquier enfermedad derivada de las enunciadas en el numeral anterior.\nq. Cuando el Asegurado haya recibido tratamiento médico o quirúrgico por cualquier enfermedad amparada por esta Póliza a la cual se le adhiere esta cláusula, o le hayan sido diagnosticadas o sean manifiestas antes de la fecha de iniciación de la vigencia de esta cláusula o durante los primeros sesenta (60) días desde la fecha de inicio de vigencia de esta Póliza a la cual se adhiere esta cláusula."
+        },
+        "definiciones": {
+          "encabezado_origen": "CONDICIÓN 3: DEFINICIONES",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "Para los efectos de esta Póliza se entiende por la incapacidad sufrida por el Asegurado, un accidente o enfermedad ocurrido y/o manifestado estando asegurado bajo la vigencia de la presente Póliza y que produzca lesiones orgánicas o alteraciones funcionales que de por vida impidan a la persona desempeñar todas las ocupaciones o empleos remunerados siempre que dicha incapacidad haya existido por un período continuo no menor de ciento ochenta (180) días y estar el Asegurado cubierto bajo este amparo al menos seis (6) meses desde inicio de su vigencia, no haya sido provocado por el Asegurado y haya sido calificada en un porcentaje igual o superior al 50% de la pérdida de la capacidad laboral de acuerdo con lo señalado en la presente Póliza.\n\nSin perjuicio de cualquier otra causa de incapacidad total y permanente, para efectos de esta cláusula se entenderá por incapacidad total y permanente lo siguiente:\n\na. La pérdida total e irreparable de la visión en ambos ojos.\nb. La amputación de ambas manos o de ambos pies.\nc. La pérdida de toda una mano y de todo un pie.\nd. La pérdida de toda una mano o de todo un pie y la visión por un ojo.\ne. La pérdida total del habla.\nf. La pérdida total de la audición por ambos oídos.\n\nSe entenderá por pérdida, para efectos de la presente cláusula, lo siguiente:\n\na. Manos: la amputación traumática o quirúrgica, así como la pérdida funcional, al nivel de la articulación radiocarpiana (muñeca), o por encima de ella.\nb. Pies: la amputación traumática o quirúrgica, así como la pérdida funcional, al nivel de la articulación tibiotarsiana (tobillo), o por encima de ella.\nc. Ojos: la pérdida total e irrecuperable de la visión."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 5: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 3,
+          "pagina_fin": 3,
+          "texto": "Además de las mencionadas en el Artículo 20 de las condiciones generales de la Póliza:\n\na. Historia clínica completa.\nb. Resultados radiológicos y de laboratorio si son procedentes.\nc. Informe médico sobre la enfermedad.\nd. En caso de accidente, información policial sobre las circunstancias de este, si es procedente.\ne. Dictamen de calificación de Invalidez Total y Permanente superior al 50% emitido por la autoridad competente. (Incapacidad total y permanente).\nf. Evaluación de un médico nombrado por la Compañía, si esta lo considera conveniente."
+        }
+      },
+      "condiciones_adicionales_pendientes": []
+    },
+    {
+      "id": "vc-06",
+      "nombre": "BECA ESTUDIANTIL",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Cobertura de Beca Estudiantil(1).pdf",
+      "sha256": "3feb55443f96decc1a583830661cd0f3d0566fb8370614158ed7536d60106ef8",
+      "registro_scvs": "SCVS-1-2-CA-597-144004425-09052025",
+      "fecha_registro": "2025-05-09",
+      "introduccion_retirada": "En consideración al pago de la prima correspondiente, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía pagará a los beneficiarios de acuerdo con el plan contratado, sin exceder la suma asegurada máxima estipulada para este beneficio en las condiciones particulares de la Póliza o hasta la finalización de los estudios, lo que ocurra primero, los gastos por educación que a continuación se describe, en caso de fallecimiento del Asegurado mientras la Póliza esté en vigencia:\n\na. Matrículas anuales, excluyendo costos de manutención y/o alimentación, cobradas por un establecimiento educativo en la República del Ecuador, debidamente reconocido por la autoridad competente.\nb. Pensiones mensuales, excluyendo costos de manutención y/o alimentación, cobradas por un establecimiento educativo en la República del Ecuador, debidamente reconocido por la autoridad competente, en el cual el beneficiario se hubiere previamente matriculado.\n\nEste beneficio aplica para los hijos quienes, a la fecha del evento cubierto por el amparo básico, dependan económicamente del Asegurado y sean estudiantes en cualquier institución educacional."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía no estará obligada a otorgar cobertura en aquellos casos en que el fallecimiento del Asegurado sobrevenga, o sea como consecuencia de suicidio ya sea en estado de cordura o de demencia, ocurrido durante los dos (2) primeros años de vigencia ininterrumpida del contrato o de las solicitudes de aumento de valor asegurado.\n\nCuando exista aumento de valor asegurado y de producirse el siniestro por suicidio, la indemnización se otorgará por el valor inicial, sin considerar el incremento de valor asegurado hasta superar dos (2) años consecutivos desde el nuevo aumento del valor asegurado."
+        },
+        "definiciones": {
+          "encabezado_origen": "CONDICIÓN 3: DEFINICIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "HIJO DEPENDIENTE: Es o los hijos del Asegurado titular de la Póliza a la cual se adhiere esta cláusula, que viva con él o en una vivienda que éste provea y que dependen del mismo para su sustento. Para considerarse como hijo dependiente, debe ser menor a dieciocho (18) años de edad a la fecha de inicio de vigencia o renovación de esta cláusula y si estudia a tiempo completo, no tenga más de veinte y tres (23) años cumplidos.\n\nPLANES: Los planes que podrán contratarse comprenderán:\na. Plan 1: La indemnización se entregará en una sola cuota, hasta el límite de la suma asegurada contratada.\nb. Plan 2: La indemnización será pagadera de forma mensual y consecutiva durante cada ciclo lectivo o al tutor legal o a la institución educativa, tal como se haya especificado en la solicitud de la Póliza."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 4: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "Los mismos contenidos en las condiciones generales de la Póliza a la cual se adhiere esta cláusula."
+        }
+      },
+      "condiciones_adicionales_pendientes": []
+    },
+    {
+      "id": "vc-07",
+      "nombre": "GASTOS DE SEPELIO",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Cobertura de Gastos de Sepelio(1).pdf",
+      "sha256": "e8f49f08a4ea1b678eec45493627ea6e5f6221cc68ffa63c7d02927c05eae3c9",
+      "registro_scvs": "SCVS-1-2-CA-599-144004425-09052025",
+      "fecha_registro": "2025-05-09",
+      "introduccion_retirada": "En consideración al pago de la prima correspondiente, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía pagará a los beneficiarios, sin exceder la suma asegurada máxima estipulada en las condiciones particulares de la Póliza, los gastos funerarios causados por el fallecimiento del Asegurado por enfermedad no preexistente o accidente, previa comprobación del pago del servicio funerario.\n\nEste amparo está sujeto a los requisitos de ingreso y permanencia del amparo básico de la Póliza a la cual se adhiere la presente cláusula."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 2,
+          "texto": "La Compañía no estará obligada a otorgar cobertura en aquellos casos en que el fallecimiento del Asegurado sobrevenga; o sea como consecuencia directa o indirecta de:\n\na. Suicidio, tentativa del mismo o lesiones auto infligidas ya sea en estado de cordura o demencia, ocurrido durante los dos (2) primeros años de vigencia ininterrumpida de este amparo o de la última solicitud de aumento de valor asegurado de esta cobertura.\nb. Enfermedad o condición médica preexistente al inicio de la vigencia de la cobertura o su reinstauración. Se exceptúan las infecciones bacterianas contraídas por una lesión corporal externa y accidental.\nc. Muerte o lesiones corporales (internas o externas) causadas intencionalmente por otra persona al Asegurado (homicidio o intento de homicidio); salvo que las lesiones o muerte sean inferidas al Asegurado con ocasión de robo y/o asalto o de una tentativa de dichos delitos de que haya sido víctima.\nd. Participación en actividades de aviación; salvo cuando el Asegurado viaje como pasajero en línea aérea comercial legalmente establecida y autorizada para el transporte regular de pasajeros.\ne. Accidentes a consecuencia de la participación del Asegurado en competencias deportivas de alto riesgo y la práctica profesional o como aficionado de deportes extremos; tales como; pero no limitados a: carrera de karts; motocross; cacería; esquí acuático; trineo; carreras de obstáculos; pesca submarina; pesca en alta mar; navegación en barcos de vela; remo o motor; buceo; navegación en alta mar; montañismo y/o senderismo; ascensiones; rafting; canotaje; viajes de aventura a destinos remotos; espeleísmo; bicicleta de montaña; tirolesa o “zip line” o cable vuelo; puentismo o salto con liana; rapel o descenso en cuerdas; paracaidismo; parapente; entre otros.\nf. Accidentes causados por el Asegurado por violación de cualquier norma legal de carácter penal.\ng. Accidentes de tránsito cuando el Asegurado es el conductor y se encuentre bajo el efecto de bebidas embriagantes y/o al estar bajo los efectos de drogas; tóxicos; enervantes o psicotrópicos.\nh. Encontrarse el Asegurado bajo influencia de sustancias psicoactivas; drogas alucinógenas o similares; a menos que dichas drogas hayan sido prescritas médicamente; o bajo los efectos de bebidas embriagantes; salvo que la muerte no tenga relación causal con dicha influencia.\ni. Accidentes sufridos por el Asegurado durante intervenciones quirúrgicas o como consecuencia de ellas; o los causados por tratamientos médicos de rayos X; choques eléctricos o radiaciones; a menos que sean resultado de un accidente inicialmente cubierto.\nj. Participación en riñas; salvo el caso de legítima defensa así declarada por la autoridad competente.\nk. Cualquier enfermedad; accidente y/o sus consecuencias causadas por el Síndrome de Inmunodeficiencia Adquirida (SIDA) según la definición asignada por la Organización Mundial de la Salud; independiente de cómo se contraiga.\nl. Envenenamientos intencionales o auto infligidos.\nm. Accidentes o lesiones sufridas en desempeño del servicio militar de cualquier clase; de policía; bomberos o similares.\nn. Guerra; invasión; hostilidades u operaciones bélicas con o sin declaración de guerra; guerra civil; revolución; rebelión; insurrección; poder militar o usurpado; ley marcial; motín o conmoción civil.\no. Cualquier acto terrorista.\np. Cualquier evento ocurrido; relacionado u ocasionado por pandemias o epidemias declaradas como tal por las autoridades sanitarias competentes; así como cualquier examen de control o procedimiento de rutina relacionados con este evento. Esta exclusión no se aplicará cuando se trate de una infección que tenga su origen en un evento traumático o herida accidental.\nq. Cualquier tipo de fisión; fusión nuclear o radiactividad."
+        },
+        "definiciones": {
+          "encabezado_origen": "CONDICIÓN 3: DEFINICIONES",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "ACCIDENTE: Se define como accidente todo suceso imprevisto, involuntario, repentino y fortuito, causado por medios externos y que de un modo violento que por su acción directa y exclusiva produzca la muerte, manifestadas dentro de los ciento ochenta (180) días comunes contados a partir de la fecha de ocurrencia del accidente.\n\nSe considera también como accidente para efectos de la presente cláusula, a las consecuencias que puedan resultar al tratar de salvar vidas humanas."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 4: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "Además de las mencionadas en el Artículo 20 de las condiciones generales de la Póliza:\n\na. Original y copia certificada del formulario estadístico de defunción.\nb. Copia a color de la cédula de Asegurado o partida de nacimiento.\nc. Copia de cédula de los beneficiarios o partida de nacimiento si estos son personas naturales, o del nombramiento y cédula del representante legal si el beneficiario es una persona jurídica.\nd. Facturas y/o recibos de gastos de funeral (original)"
+        }
+      },
+      "condiciones_adicionales_pendientes": []
+    },
+    {
+      "id": "vc-08",
+      "nombre": "ANTICIPO POR ENFERMEDAD TERMINAL",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Cobertura de Anticipo por Enfermedad Terminal.pdf",
+      "sha256": "0cb93eed59140ea7bd6a8b71b78c73767a8436a268c18d2e9079f2a1dbd48af1",
+      "registro_scvs": "SCVS-1-2-CA-722-419004425-31122025",
+      "fecha_registro": "2025-12-31",
+      "introduccion_retirada": "Con pago de prima adicional por parte del Asegurado, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía se obliga a anticipar al Asegurado, o a quien legalmente lo represente, el porcentaje de la suma asegurada del amparo básico de vida, si el Asegurado es diagnosticado con una enfermedad terminal durante la vigencia de la Póliza.\n\nEl diagnóstico debe ser realizado por un médico legalmente facultado para ejercer la profesión, con base en pruebas clínicas, radiológicas y de laboratorio.\n\nEl porcentaje y el monto máximo de este anticipo se establecerán en las condiciones particulares de la Póliza."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía no estará obligada a otorgar cobertura en aquellos casos en que el fallecimiento del Asegurado sobrevenga, o sea como consecuencia de suicidio ya sea en estado de cordura o de demencia, ocurrido durante los dos (2) primeros años de vigencia ininterrumpida del contrato o de las solicitudes de aumento de valor asegurado.\n\nCuando exista aumento de valor asegurado y de producirse el siniestro por suicidio, la indemnización se otorgará por el valor inicial, sin considerar el incremento de valor asegurado hasta superar dos (2) años consecutivos desde el nuevo aumento del valor asegurado.\n\nAdemás, la Compañía no estará obligada a otorgar el anticipo por enfermedad terminal en los siguientes casos:\n\na. Cuando la enfermedad terminal sea diagnosticada por consecuencia de, o relacionada con, el Síndrome de Inmunodeficiencia Adquirida (SIDA) o cualquier síndrome de tipo similar bajo cualquier nombre.\nb. Cuando la enfermedad terminal sea consecuencia de alguna enfermedad preexistente que ya había sido diagnosticada, sufrida o desarrollada antes de la fecha de inicio de vigencia de esta cláusula.\nc. Cuando la enfermedad se padezca a consecuencia de prestar el servicio militar o policial, actos de guerra (declarada o no), rebelión, participación directa y activa en huelga, revolución, conmoción civil, motines, alborotos populares o insurrecciones, o riesgos nucleares.\nd. Cuando la enfermedad sea consecuencia de actos delictivos intencionales en que participe directamente el Asegurado o su participación en riñas siempre que él haya sido el provocador.\ne. Cuando el Asegurado se encuentre bajo la influencia de bebidas embriagantes o sustancias psicotrópicas, a menos que el Asegurado no se haya colocado voluntariamente en el mencionado estado."
+        },
+        "definiciones": {
+          "encabezado_origen": "CONDICIÓN 4: DEFINICIONES",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "Para efectos de esta cláusula, se aplicarán las siguientes definiciones:\n\nEnfermedad Terminal: Es una condición médica debidamente diagnosticada y certificada por un médico especialista, donde la expectativa de vida del Asegurado es de doce (12) meses o menos a partir de la fecha del diagnóstico y en la que el tratamiento médico razonable no ofrece expectativa de cura ni de prolongación de la vida más allá de dicho plazo.\n\nEl diagnóstico de enfermedad terminal, una vez certificado y validado por la Compañía según lo estipulado en la presente cláusula, se considerará el siniestro aprobado para efectos de este anticipo. La supervivencia del Asegurado más allá del plazo pronosticado de doce (12) meses no anulará la validez del anticipo ya pagado.\n\nEnfermedad Preexistente: Cualquier enfermedad cuya causa sea anterior a la fecha de contratación o incorporación del Asegurado a esta cobertura y que pudiera estar relacionada con el diagnóstico de enfermedad terminal."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 6: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "Para tramitar la solicitud del anticipo, el Asegurado deberá presentar la siguiente documentación, además de la mencionada en el Artículo 20 de las condiciones generales de la Póliza:\n\na. Historia clínica completa.\nb. Resultados radiológicos y de laboratorio.\nc. Informe médico actualizado y emitido por un médico especialista que confirme el diagnóstico y certifique que la expectativa de vida del Asegurado es igual o inferior a doce (12) meses.\nd. Evaluación de un médico nombrado por la Compañía, si esta lo considera conveniente."
+        }
+      },
+      "condiciones_adicionales_pendientes": [
+        {
+          "encabezado": "LIMITACIONES",
+          "texto": "PERÍODO DE CARENCIA: Los eventos amparados en virtud de la presente cláusula solo tendrán cobertura después de cumplidos ciento ochenta (180) días corrientes contados desde la entrada en vigencia de la presente cláusula.\n\nSUMA ASEGURADA: El anticipo será el porcentaje del valor asegurado del amparo básico estipulado en las condiciones particulares de esta Póliza o certificado individual de seguro, sin sobrepasar el monto máximo allí indicado.\n\nDEDUCCIONES: El monto pagado por concepto de este anticipo será deducido de la suma asegurada total de la cobertura de muerte por cualquier causa (amparo básico) de la Póliza, al momento de liquidar el siniestro final por muerte del Asegurado.\n\nNO AFECTACIÓN DEL CONTRATO: El pago de este anticipo no dará por terminado el contrato de seguro, el cual continuará vigente por el valor asegurado remanente y las primas de la Póliza básica se mantendrán conforme a la tabla original hasta la finalización de su vigencia.",
+          "pagina_inicio": 1,
+          "pagina_fin": 2
+        }
+      ]
+    },
+    {
+      "id": "vc-09",
+      "nombre": "RENTA POR HOSPITALIZACIÓN A CAUSA DE ENFERMEDAD O ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Cobertura de Renta por Hospitalizacion a Causa de Enfermedad o Accidente(1).pdf",
+      "sha256": "235afbbeffdd9d2c85a8e894e8b53605e4716d815f58166bbeac4f9497d36765",
+      "registro_scvs": "SCVS-1-2-CA-596-144004425-09052025",
+      "fecha_registro": "2025-05-09",
+      "introduccion_retirada": "Con pago de la prima adicional, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía pagará al Asegurado especificado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, en adición a la suma asegurada para vida en el amparo básico, una renta diaria por hospitalización en un hospital y/o clínica, sin exceder el número de días determinado como período indemnizable, determinados en las condiciones particulares y/o en los certificados individuales de seguro, a causa de enfermedad no preexistente al momento de la contratación de esta cláusula o de accidente cuyas consecuencias no hayan sido generadas en un accidente sufrido con anterioridad a la contratación de la misma cláusula."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 2,
+          "texto": "La Compañía no estará obligada a otorgar cobertura en aquellos casos en que el fallecimiento del Asegurado sobrevenga, o sea como consecuencia de suicidio ya sea en estado de cordura o de demencia, ocurrido durante los dos (2) primeros años de vigencia ininterrumpida del contrato o de las solicitudes de aumento de valor asegurado.\n\nCuando exista aumento de valor asegurado y de producirse el siniestro por suicidio, la indemnización se otorgará por el valor inicial, sin considerar el incremento de valor asegurado hasta superar dos (2) años consecutivos desde el nuevo aumento del valor asegurado.\n\nAdemás, están excluidos de cobertura:\n\na. Cualquier evento de cirugía ambulatoria.\nb. Hospitalización causada por condiciones físicas o de salud preexistentes.\nc. Hospitalización que inicien después de la edad máxima de permanencia de la presente Póliza.\nd. Hospitalización por embarazo, aborto, parto normal o quirúrgico y sus consecuencias.\ne. Hospitalización para tratamientos de fertilidad, esterilidad y/o planificación familiar.\nf. Hospitalización para realizar tratamientos no reconocidos científicamente por las autoridades de salud.\ng. Hospitalización para realización de cirugías estéticas con fines de embellecimiento, cirugía plástica; a menos que sea como consecuencia de un accidente, y en general toda operación que tenga por finalidad corregir deformaciones, malformaciones, imperfecciones y anomalías congénitas.\nh. Hospitalización a consecuencia de síndrome de inmunodeficiencia adquirida (SIDA) tal y como fue reconocido por la Organización Mundial de la Salud descubierto mediante test antivirus de SIDA con resultado positivo o cualquier síndrome de tipo similar bajo cualquier nombre, que sea diagnosticado por un médico, establecimiento hospitalario o laboratorio clínico legalmente autorizado para desempeñar su objeto social o profesión, así como todo lo relacionado directa o indirectamente con éste.\ni. Hospitalización que tenga como finalidad realizar exámenes médicos de rutina, de laboratorio, radiografías o fisioterapias, tratamientos odontológicos.\nj. Hospitalización por los denominados chequeos ejecutivos, excepto el examen que se necesite únicamente a consecuencia de una incapacidad determinada por médico o cirujano debidamente autorizado para ejercer su profesión y que dicha enfermedad se haya originado dentro de la vigencia de esta Póliza.\nk. Hospitalización derivada de actos ilícitos cometidos por el Asegurado.\nl. Hospitalización que se derive de lesiones corporales infligidas a sí mismo por el Asegurado, suicidio o intento de suicidio, bien sea en estado de cordura o demencia o bajo el influjo de sustancias psicotrópicas.\nm. Hospitalización en casas de reposo, instituciones hospitalarias para la atención de desórdenes mentales, funcionales, psicosis, neurosis o clínicas psiquiátricas.\nn. Hospitalización para recibir tratamientos por drogadicción, alcoholismo o cualquier estado psiquiátrico.\no. Hospitalización como consecuencia de accidentes de tránsito donde el Asegurado conduzca bajo la influencia de bebidas embriagantes y/o a estar bajo los efectos de drogas, tóxicos, enervantes, o psicotrópicos.\np. Hospitalización a consecuencia de accidentes donde el Asegurado se encuentre bajo la influencia de sustancias psicoactivas, drogas alucinógenas o similares, a menos que dichas drogas hayan sido prescritas médicamente.\nq. Hospitalización a consecuente de la participación del Asegurado en competencias deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes de alto riesgo y/o deportes extremos, tales como, pero no limitados a: carrera de karts, motocross, cacería, esquí acuático, trineo, carreras de obstáculos, pesca submarina, pesca en alta mar, navegación en barcos de vela, remo o motor, buceo, navegación en alta mar, montañismo y/o senderismo, ascensiones, rafting, canotaje, viajes de aventura a destinos remotos, espeleísmo, bicicleta de montaña, tirolesa o “zip line” o cable vuelo, puentismo o salto con liana, rapel o descenso en cuerdas, paracaidismo, parapente, entre otros.\nr. Hospitalización a consecuencia de cualquier clase de participación en actividades de aviación, salvo cuando viaje como pasajero en línea aérea comercial legalmente establecida y autorizada para el transporte regular de pasajeros.\ns. Hospitalización durante estados de guerra declarada o no, invasión, hostilidad, guerra civil, revolución, insurrección militar o usurpación del poder, huelga, rebelión, sedición, asonada, motín, acciones de movimientos subversivos, ingreso voluntario u obligatorio al servicio militar en cualquier fuerza armada de cualquier país u organismo internacional (fuerza pública).\nt. Hospitalización como consecuencia de enfermedades o accidentes derivados de la fusión o fisión nuclear.\nu. Hospitalización ordenada por médicos que tengan, en relación con el Asegurado, parentesco dentro del cuarto grado de consanguinidad, segundo de afinidad."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 8: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 3,
+          "pagina_fin": 3,
+          "texto": "Además de las mencionadas en el Artículo 20 de las condiciones generales de la Póliza:\n\na. Historia clínica completa.\nb. Informe emitido por la institución y/o medico adscrito a la misma, el cual especifique la causa y el número de días de hospitalización.\nc. Factura donde conste la fecha de ingreso y de salida del centro hospitalario. En caso de no poseer este documento, el Asegurado deberá presentar un certificado del centro hospitalario con la fecha de ingreso, salida y diagnóstico.\nd. Evaluación de un médico nombrado por la Compañía, si esta lo considera conveniente."
+        }
+      },
+      "condiciones_adicionales_pendientes": [
+        {
+          "encabezado": "PERÍODO CONTINUO DE HOSPITALIZACIÓN",
+          "texto": "Los períodos sucesivos de hospitalización que provengan de la misma enfermedad o accidente y que estén separados por períodos menores de noventa (90) días calendario, constituirán un solo periodo continuo de hospitalización y serán indemnizados hasta el límite de tiempo de la cobertura contratado.\n\nPeríodos sucesivos de hospitalización que provengan de la misma enfermedad o accidente y que estén separados por períodos mayores de noventa (90) días calendario, se considerarán como distintos períodos de hospitalización. Cada uno de estos será indemnizado hasta el límite previsto para el tiempo de cobertura, siempre y cuando cumpla las condiciones establecidas en la presente cláusula.\n\nSi luego a un período de hospitalización el Asegurado es hospitalizado nuevamente como resultado de una nueva enfermedad o accidente, se considera como un nuevo período de hospitalización continuo o efectivo desde la fecha de hospitalización.",
+          "pagina_inicio": 2,
+          "pagina_fin": 2
+        },
+        {
+          "encabezado": "DEDUCIBLE",
+          "texto": "Corresponde a la parte del siniestro que debe ser asumida por el Asegurado. El deducible se aplicará una vez por cada caso por el cual sea presentada una reclamación por hospitalización y que se especifique en las condiciones particulares de la Póliza y/o en los certificados individuales de seguro.",
+          "pagina_inicio": 2,
+          "pagina_fin": 2
+        },
+        {
+          "encabezado": "REDUCCIÓN DE LA SUMA ASEGURADA",
+          "texto": "La suma asegurada que constan en el cuadro de beneficios será reducida a la mitad a partir del momento en que el Asegurado cumpla la edad máxima de ingreso, indicada en las condiciones particulares de esta póliza y hasta que el Asegurado cumpla la edad máxima de permanencia, indicada en las condiciones particulares de esta póliza, fecha en la cual termina la cobertura.",
+          "pagina_inicio": 2,
+          "pagina_fin": 3
+        },
+        {
+          "encabezado": "APLAZAMIENTO DE COBERTURA",
+          "texto": "La cobertura provista en la presente cláusula no tendrá efecto alguno si el Asegurado se encuentra hospitalizado o incapacitado al momento de acceder a esta cobertura, caso en el cual la cobertura sólo entrará en vigencia treinta (30) días después de tal hospitalización o incapacidad.",
+          "pagina_inicio": 3,
+          "pagina_fin": 3
+        }
+      ]
+    },
+    {
+      "id": "vc-10",
+      "nombre": "GASTOS MÉDICOS POR ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Gastos Medicos por Accidente.pdf",
+      "sha256": "1af922aa5ce719671bc7a76b6a8cb680e97d5820886a5966017ccefb0d1284ef",
+      "registro_scvs": "SCVS-1-2-CA-719-419004425-31122025",
+      "fecha_registro": "2025-12-31",
+      "introduccion_retirada": "Con pago de prima adicional por parte del Asegurado, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía se obliga a reembolsar al Asegurado, hasta el límite de la suma asegurada estipulada para esta cobertura en las condiciones particulares de la Póliza, los gastos incurridos a consecuencia de lesiones corporales sufridas en un accidente cubierto.\n\nEl reembolso se hará efectivo siempre que:\n1. Las lesiones sean consecuencia única y directa del accidente.\n2. El Asegurado requiera tratamiento médico o quirúrgico a raíz de dichas lesiones.\n3. El tratamiento haya sido recibido dentro de los ciento ochenta (180) días contados a partir de la fecha del accidente.\n\nLa Compañía, una vez comprobadas dichas lesiones, pagará al Asegurado, vía reembolso y previa presentación de la factura a nombre del Asegurado, el costo de los siguientes servicios, sin exceder la suma asegurada contratada:\n\n• Tratamiento médico, quirúrgico, hospitalario, de enfermería y ambulancia.\n• Medicamentos recetados.\n\nEl costo de los medicamentos solo será pagadero previa presentación de la respectiva receta médica, acompañada de la factura de compra correspondiente.\n\nToda indemnización bajo esta cobertura estará sujeta a un deducible, el cual se encontrará estipulado en la Póliza o en los certificados de seguro. Se exceptúa de la aplicación de este deducible el gasto que corresponda únicamente al traslado en ambulancia terrestre."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 2,
+          "texto": "La presente cláusula excluye:\n\na. Cualquier enfermedad o accidente cuya causa sea anterior a la fecha de contratación o incorporación del Asegurado a esta cobertura (enfermedades o accidentes preexistentes).\nb. Exámenes médicos de rutina, preventivos, o de control, cuando no exista un diagnóstico o síntomas objetivos de un deterioro de la salud a causa de un accidente cubierto.\nc. Cirugías estéticas, plásticas o reconstructivas, a menos que sean necesarias para la reparación de lesiones consecuencia directa de un accidente cubierto bajo esta Póliza.\nd. Lesiones que ocurran mientras el Asegurado se encuentre bajo los efectos de bebidas alcohólicas, drogas o sustancias psicotrópicas, siempre que dicho estado sea la causa directa del siniestro y el Asegurado se haya colocado voluntariamente en dicho estado.\ne. Muerte o lesiones causadas intencionalmente por el Asegurado a sí mismo, incluyendo el suicidio o su tentativa, ya sea en estado de cordura o demencia.\nf. Lesiones derivadas de la participación voluntaria del Asegurado en la comisión de actos ilícitos, crímenes o delitos, o de la violación de cualquier norma legal de carácter penal.\ng. Lesiones provocadas por dolo o culpa grave del Asegurado, así como las derivadas de su participación en riñas o actos de violencia.\nh. Accidentes mientras el Asegurado viaje o participe en cualquier tipo de aeronave, salvo que lo haga como pasajero de una línea aérea comercial legalmente constituida y autorizada para el transporte regular de viajeros.\ni. Siniestros directa o indirectamente causados por guerra (declarada o no), invasión, guerra civil, rebelión, revolución, motín, insurrección o movimientos subversivos.\nj. Accidentes originados por fisión o fusión nuclear, radiación ionizante o contaminación radioactiva (riesgos nucleares)."
+        },
+        "definiciones": {
+          "encabezado_origen": "CONDICIÓN 3: DEFINICIONES",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "Gastos Médicos: Se entenderá por Gastos Médicos aquellos costos:\n• Indispensables y Razonables necesarios para el diagnóstico y tratamiento de las lesiones sufridas a consecuencia del accidente cubierto.\n• Equitativos: Que guarden proporción con los precios habituales y la calidad de los servicios prestados por establecimientos médicos, clínicos u hospitalarios similares, según su ubicación geográfica.\n\nAmbulancia: Vehículo de transporte de pacientes, legalmente autorizado y equipado para la prestación de atención de emergencia, que traslada al Asegurado desde el lugar del accidente hasta la unidad, centro médico, clínico u hospitalario más cercano o adecuado para su tratamiento.\n\nAccidente: Se define como Accidente todo suceso que se encuentre dentro del periodo de vigencia de la Póliza y no debe encontrarse bajo ninguna de las exclusiones establecidas en el presente Anexo y sea:\n• Súbito e Imprevisto, que ocurre de forma repentina y que no pudo ser razonablemente anticipado.\n• Provocado por una causa o violencia exterior, visible y ajena a la propia voluntad del Asegurado.\n• Que produzca directamente una lesión corporal (traumática), observable y cuantificable."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 5: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 2,
+          "pagina_fin": 3,
+          "texto": "Para tramitar la solicitud de reembolso de gastos médicos derivados de un accidente cubierto, el Asegurado o sus beneficiarios deberán presentar la siguiente documentación, además de los requisitos establecidos en las Condiciones Generales de la Póliza:\n\na. Formulario de aviso de siniestro completado y firmado por el Asegurado o su representante.\nb. Copia legible de la cédula de identidad del Asegurado o partida de nacimiento.\nc. Copia certificada y completa del historial clínico o expediente médico generado por el centro hospitalario o clínico que brindó la atención.\nd. Facturas originales por los servicios médicos, quirúrgicos y hospitalarios a nombre del Asegurado.\ne. Comprobantes originales de medicamentos, exámenes, terapias y cualquier otro servicio cuyo reembolso se solicite.\nf. Originales o copias certificadas de los resultados de todos los exámenes de diagnóstico y laboratorio realizados.\ng. Parte policial que debe incluir el resultado del examen de alcoholemia o toxicológico si el accidente se derivó de un evento de tránsito (si aplica)."
+        }
+      },
+      "condiciones_adicionales_pendientes": []
+    },
+    {
+      "id": "vc-11",
+      "nombre": "GASTOS ODONTOLÓGICOS POR ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Gastos Odontologicos por Accidente.pdf",
+      "sha256": "106ec365f2d41b71c6d420da270b5a1962d19ead22817ac75a6b95995a954c9b",
+      "registro_scvs": "SCVS-1-2-CA-720-419004425-31122025",
+      "fecha_registro": "2025-12-31",
+      "introduccion_retirada": "Con pago de prima adicional por parte del Asegurado, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía se obliga a reembolsar al Asegurado, hasta el límite de la suma asegurada estipulada en las condiciones particulares, los gastos odontológicos incurridos a consecuencia de lesiones dentales sufridas en un accidente cubierto.\n\nPara que la cobertura otorgada bajo la presente cláusula será efectiva siempre que:\n• Las lesiones dentales sean consecuencia única y directa de un accidente cubierto.\n• El tratamiento sea estrictamente necesario para la restauración o reparación de las piezas dentales o estructuras de soporte lesionadas.\n• El tratamiento haya sido iniciado dentro de los treinta (30) días siguientes a la fecha del accidente y la totalidad del tratamiento haya finalizado dentro de los ciento ochenta (180) días siguientes a la misma fecha.\n\nLa Compañía reembolsará el costo de los siguientes servicios, sin exceder la suma asegurada contratada para esta cobertura:\n• Tratamientos de conservación y/o reconstrucción de las piezas dentales naturales afectadas.\n• Prótesis dentales fijas o removibles que sustituyan las piezas naturales perdidas o fracturadas a causa directa del accidente.\n\nToda indemnización bajo esta cobertura estará sujeta a un deducible, el cual se encontrará estipulado en la Póliza o en los certificados de seguro."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 2,
+          "texto": "Además de las exclusiones generales de la Póliza, esta cláusula excluye:\n\na. Gastos derivados de cualquier enfermedad o patología odontológica preexistente o que no sean consecuencia directa de un trauma, tales como caries, periodontitis, infecciones, abscesos, quistes, tumores, o tratamientos de ortodoncia.\nb. Procedimientos odontológicos con fines meramente cosméticos o estéticos tales como pero no limitados a blanqueamientos, carillas, contorneos; así como limpiezas, extracciones simples, chequeos o tratamientos de rutina y mantenimiento.\nc. Lesiones sufridas por la participación voluntaria del Asegurado en riñas, peleas, o cualquier acto de violencia no provocado en legítima defensa.\nd. Gastos por lesiones que ocurran mientras el Asegurado se encuentre bajo los efectos de bebidas alcohólicas, drogas o sustancias psicotrópicas, siempre que dicho estado sea la causa directa del siniestro y el Asegurado se haya colocado voluntariamente en dicho estado.\ne. Gastos que se produzcan por la muerte o lesiones causadas intencionalmente por el Asegurado a sí mismo, incluyendo el suicidio o su tentativa, ya sea en estado de cordura o demencia.\nf. Gastos por lesiones derivadas de la participación voluntaria del Asegurado en la comisión de actos ilícitos, crímenes o delitos, o de la violación de cualquier norma legal de carácter penal.\ng. Siniestros directa o indirectamente causados por guerra (declarada o no), invasión, guerra civil, rebelión, revolución, motín, insurrección o movimientos subversivos.\nh. Accidentes originados por fisión o fusión nuclear, radiación ionizante o contaminación radioactiva (riesgos nucleares)."
+        },
+        "definiciones": {
+          "encabezado_origen": "CONDICIÓN 3: DEFINICIONES",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "Lesiones Dentales: Se define como la lesión corporal traumática (tales como fractura, fisura, desplazamiento o pérdida) de una o más piezas dentales naturales, sanas y permanentes (incluyendo sus raíces y estructuras de soporte óseo), que sea consecuencia única y directa de la violencia exterior de un accidente cubierto.\n\nGastos Odontológicos: Aquellos costos indispensables, razonables y equitativos incurridos por el Asegurado para el diagnóstico y la reparación o sustitución de las lesiones dentales, que guarden proporción con los precios habituales y la calidad de los servicios de la clínica odontológica."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 5: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "Para tramitar la solicitud de reembolso de gastos médicos derivados de un accidente cubierto, el Asegurado o sus beneficiarios deberán presentar la siguiente documentación, además de los requisitos establecidos en las Condiciones Generales de la Póliza:\n\na. Formulario de aviso de siniestro completado y firmado por el Asegurado o su representante.\nb. Copia legible de la cédula de identidad del Asegurado o partida de nacimiento.\nc. Informe inicial y final del odontólogo tratante que indique la fecha, causa traumática y un diagnóstico preciso de las lesiones, incluyendo la odontograma que refleje el estado pre y post- accidente.\nd. Originales o copias certificadas de las radiografías (iniciales y finales) u otra imagenología que sea necesaria para comprobar las lesiones y el tratamiento.\ne. Facturas y comprobantes de pago originales de la clínica odontológica, detallando los procedimientos realizados y emitidas a nombre del Asegurado.\nf. Parte Policial que incluya el resultado de exámenes de alcoholemia/toxicológicos si el accidente fue de tránsito (si aplica)."
+        }
+      },
+      "condiciones_adicionales_pendientes": []
+    },
+    {
+      "id": "vc-12",
+      "nombre": "GASTOS DE AMBULANCIA POR ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "Clausula de Gastos de Ambulancia por Accidente.pdf",
+      "sha256": "15f98e0d1966339d2458e8303e3bd3da878eaaea8b7323fdb417b36feb37b55b",
+      "registro_scvs": "SCVS-1-2-CA-721-419004425-31122025",
+      "fecha_registro": "2025-12-31",
+      "introduccion_retirada": "Con pago de prima adicional por parte del Asegurado, ",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "CONDICIÓN 1: COBERTURA",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía se obliga a reembolsar al Asegurado, hasta el límite de la suma asegurada estipulada en las condiciones particulares, los gastos incurridos por el uso de una ambulancia, si las lesiones sufridas a consecuencia de un accidente cubierto requieren su utilización.\n\nToda indemnización bajo esta cobertura estará sujeta a un deducible, el cual se encontrará estipulado en la Póliza o en los certificados de seguro."
+        },
+        "exclusiones": {
+          "encabezado_origen": "CONDICIÓN 2: EXCLUSIONES",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "Además de las exclusiones generales de la Póliza, esta cláusula excluye:\n\na. Gastos derivados del uso de ambulancia que sean consecuencia de accidentes médicos tales como apoplejías, infartos, síncopes, o cualquier otro evento análogo que no sea resultado de un trauma generado por un accidente cubierto.\nb. Gastos relacionados con maternidad, parto, aborto o intento del mismo o enfermedades de los órganos reproductivos de la mujer, así como los gastos relacionados con anomalías congénitas y sus consecuencias.\nc. Gastos que se relacionen con cirugía plástica o cosmética, excepto si es consecuencia necesaria de un accidente, o traslados para exámenes físicos o de rutina que no estén relacionados con la atención de urgencia de las lesiones del accidente cubierto.\nd. Traslados que no sean efectuados por una ambulancia de acuerdo con la definición de esta cláusula.\ne. Lesiones sufridas por la participación voluntaria del Asegurado en riñas, peleas, o cualquier acto de violencia no provocado en legítima defensa.\nf. Gastos por lesiones que ocurran mientras el Asegurado se encuentre bajo los efectos de bebidas alcohólicas, drogas o sustancias psicotrópicas, siempre que dicho estado sea la causa directa del siniestro y el Asegurado se haya colocado voluntariamente en dicho estado.\ng. Gastos que se produzcan por la muerte o lesiones causadas intencionalmente por el Asegurado a sí mismo, incluyendo el suicidio o su tentativa, ya sea en estado de cordura o demencia.\nh. Gastos por lesiones derivadas de la participación voluntaria del Asegurado en la comisión de actos ilícitos, crímenes o delitos, o de la violación de cualquier norma legal de carácter penal.\ni. Siniestros directa o indirectamente causados por guerra (declarada o no), invasión, guerra civil, rebelión, revolución, motín, insurrección o movimientos subversivos.\nj. Accidentes originados por fisión o fusión nuclear, radiación ionizante o contaminación radioactiva (riesgos nucleares)."
+        },
+        "definiciones": {
+          "encabezado_origen": "CONDICIÓN 3: DEFINICIONES",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "Se entenderá por Ambulancia el medio de transporte aéreo o terrestre que se encuentre debidamente equipado y autorizado por la autoridad competente para el traslado de personas lesionadas hacia un centro hospitalario que brinde asistencia médica."
+        },
+        "documentos": {
+          "encabezado_origen": "CONDICIÓN 5: DOCUMENTOS NECESARIOS PARA EN CASO DE SINIESTRO",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "Para tramitar la solicitud de reembolso de gastos médicos derivados de un accidente cubierto, el Asegurado o sus beneficiarios deberán presentar la siguiente documentación, además de los requisitos establecidos en las Condiciones Generales de la Póliza:\n\na. Formulario de aviso de siniestro completado y firmado por el Asegurado o su representante.\nb. Copia legible de la cédula de identidad del Asegurado o partida de nacimiento.\nc. Factura original por el servicio de ambulancia, emitida a nombre del Asegurado, que detalle la fecha, la ruta del traslado (origen y destino) y el costo del servicio.\nd. Informe Médico de la atención de urgencia emitido por el centro hospitalario de destino, que certifique la necesidad del traslado y la naturaleza de las lesiones sufridas a consecuencia del accidente cubierto.\nk. Parte Policial en caso de accidente de tránsito (si aplica)."
+        }
+      },
+      "condiciones_adicionales_pendientes": []
+    }
+  ]
+}
