@@ -1,0 +1,782 @@
+{
+  "version": "0.1",
+  "ramo": "ACCIDENTES PERSONALES",
+  "producto": "Accidentes Personales",
+  "estado": "borrador_para_validacion",
+  "coberturas": [
+    {
+      "id": "ap-01",
+      "nombre": "MUERTE ACCIDENTAL",
+      "tipo": "basica",
+      "archivo_origen": "Texto proporcionado por el usuario",
+      "registro_scvs": null,
+      "fecha_registro": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto proporcionado por el usuario",
+          "pagina_inicio": null,
+          "pagina_fin": null,
+          "texto": "Si el asegurado fallece a consecuencia de un accidente cubierto por la póliza y causa no excluida en la presente póliza, la Compañía se obliga a indemnizar a los herederos legales hasta el Límite estipulado en las condiciones particulares de la póliza."
+        },
+        "exclusiones": {
+          "encabezado_origen": "Texto proporcionado por el usuario",
+          "pagina_inicio": null,
+          "pagina_fin": null,
+          "texto": "• Muerte natural.\n• Accidente preexistente al ingreso del Asegurado a la Póliza a la que se adhiere esta cláusula.\n• Muerte sufrida a causa de la participación del Asegurado en actividades ilícitas.\n• Participación del Asegurado en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes: carrera de karts, paracaidismo, cometa, bungee jumping, ultralivianos, parapente, escalado de montañas, motocross, buceo, windsurf, kitesurf y demás deportes considerados de alto riesgo.\n• Tentativa de suicidio, o lesión intencionalmente causada a si mismo por el Asegurado, ya sea en estado de cordura o demencia.\n• Muerte ocurrida como consecuencia de accidentes en el que el Asegurado se encuentra bajo la influencia de bebidas embriagantes o alucinógenas o de sustancias que por su propia naturaleza produzcan dependencia física o síquica, a menos que el Asegurado no haya se haya colocado voluntariamente en el mencionado estado.\n• Muerte ocurrida como consecuencia de accidentes en que el Asegurado viaje en aviones no comerciales o en rutas no reconocidas como comerciales.\n• Guerra declarada o no y la participación directa y activa en huelga, revolución, conmoción civil, motines, servicio en cualquier fuerza militar o policial de cualquier país u organización."
+        },
+        "documentos": {
+          "encabezado_origen": "Texto proporcionado por el usuario",
+          "pagina_inicio": null,
+          "pagina_fin": null,
+          "texto": "• Historia clínica completa.\n• Resultados radiológicos y de laboratorio, si son procedentes.\n• Informe médico sobre el accidente.\n• Información policial sobre las circunstancias del accidente, si es procedente.\n• Partida de defunción.\n• Informe de autopsia.\n• Posesión efectiva.\n• Copia a color de la cédula de Asegurado o partida de nacimiento.\n• Copia a color de la cédula de los beneficiarios o partida de nacimiento."
+        }
+      }
+    },
+    {
+      "id": "ap-02",
+      "nombre": "INCAPACIDAD TOTAL Y PERMANENTE",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "CVS-3-4-CA-133-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La Compañía otorga el amparo de incapacidad total y permanente, que para los efectos de esta Póliza se entiende por la incapacidad sufrida por el Asegurado , menor de setenta (70) años de edad, por un accidente ocurrido y/o manifestado estando asegurado bajo la vigencia de la presente Póliza y que produzca lesiones orgánicas o alteraciones funcionales que de por vida impidan a la persona desempeñar una actividad económica, siempre que dicha incapacidad haya existido por un período continuo no menor de ciento ochenta días 180 y no haya sido provocado por el Asegurado.\n\nSin perjuicio de cualquier otra causa de incapacidad total y permanente, para efectos de esta Póliza se entenderá por incapacidad total y permanente la pérdida total e irreparable de la visión en ambos ojos; la amputación de ambas manos o de ambos pies o de toda una mano y de todo un pie."
+        },
+        "exclusiones": {
+          "encabezado_origen": "EXCLUSIONES DEL AMPARO DE INCAPACIDAD TOTAL Y PERMANENTE",
+          "pagina_inicio": 1,
+          "pagina_fin": 1,
+          "texto": "La presente cláusula excluye la incapacidad total y permanente ocurrida por las siguientes causas:\n1. Incapacidad a causa de cualquier enfermedad diagnosticada o no antes de la contratación del seguro o durante su vigencia\n2. Accidente preexistente al ingreso del Asegurado a la Póliza a la que se adhiere esta cláusula.\n3. Incapacidad ocasionada en el ejercicio de actividades ilícitas del Asegurado.\n4. Participación del Asegurado en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes: carrera de karts, paracaidismo, cometa, bungee jumping, ultralivianos y demás deportes considerados de alto riesgo.\n5. Tentativa de suicidio, o lesión intencionalmente causada a si mismo por el Asegurado, ya sea en estado de cordura o demencia.\n6. Lesiones ocurridas como consecuencia de accidentes en el que el Asegurado se encuentra bajo la influencia de bebidas embriagantes o alucinógenas o de sustancias que por su propia naturaleza produzcan dependencia física o síquica, a menos que el Asegurado no haya se haya colocado voluntariamente en el mencionado estado.\n7. Lesiones ocurridas como consecuencia de accidentes en que el Asegurado viaje en aviones no comerciales o en rutas no reconocidas como comerciales.\n8. Guerra declarada o no y la participación directa y activa en huelga, revolución, conmoción civil, motines, servicio en cualquier fuerza militar o policial de cualquier país u organización.\n9. Muerte ocurrida en eventos catastróficos de la naturaleza tales como pero no limitados a terremoto, erupción volcánica, inundación, tsunami, maremoto, etcétera."
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS PARA PERFECCIONAR LA RECLAMACIÓN",
+          "pagina_inicio": 1,
+          "pagina_fin": 2,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia clínica completa\n2. Resultados radiológicos y de laboratorio si son procedentes\n3. Informe médico sobre la incapacidad total y permanente\n4. Información policial sobre las circunstancias del mismo, si es procedente\n5. Certificado de incapacidad de la autoridad de salud competente o a la que se halle inscrita el Asegurado.\n6. Evaluación de un médico nombrado por la Compañía, si esta lo considera conveniente.\n\nNOTA: La Compañía se reserva el derecho de examinar clínicamente al Asegurado tantas veces lo considere necesario, mientras se encuentre en trámite un reclamo bajo esta cláusula."
+        }
+      },
+      "condiciones_adicionales_pendientes": {
+        "PAGO DE LA INDEMNIZACIÓN:": {
+          "encabezado_origen": "PAGO DE LA INDEMNIZACIÓN:",
+          "pagina_inicio": 2,
+          "pagina_fin": 2,
+          "texto": "En caso de incapacidad total y permanente la Compañía pagará la suma asegurada indicada en las condiciones particulares de esta Póliza para este amparo, después de un período continuo no menor de ciento ochenta (180) días de iniciada la incapacidad.\n\nLa indemnización por incapacidad total y permanente no es adicional al seguro de muerte accidental y por lo tanto, una vez pagada la indemnización por incapacidad total y permanente, la Compañía quedará libre de toda responsabilidad en lo que se refiere al seguro de muerte accidental del Asegurado incapacitado y esta además quedará automáticamente excluido de la Póliza a la que se adhiere esta cláusula."
+        }
+      }
+    },
+    {
+      "id": "ap-03",
+      "nombre": "BENEFICIOS POR DESMEMBRACIÓN",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-134-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 3,
+          "pagina_fin": 3,
+          "texto": "La Compañía otorga los beneficios de desmembración al Asegurado detallado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, a causa de accidente, siempre que ocurra dentro de la vigencia de la Póliza a la cual se adhiere esta cláusula y máximo dentro de los ciento ochenta (180) días siguientes al accidente, de acuerdo a la siguiente tabla de indemnizaciones:\n-La pérdida de ambas manos o ambas piernas o la visión de ambos ojos o la audición de los dos oídos: el 100% de la suma asegurada principal para accidentes personales.\n-La pérdida de una mano y una pierna: el 100% de la suma asegurada principal para accidentes personales\n-La pérdida de una mano o una pierna y la visión de un ojo o la audición de un oído: el 100% de la suma asegurada principal para accidentes personales\n-La pérdida de una mano o una pierna o la visión de un ojo o la audición de un oído: el 50% de la suma asegurada principal para accidentes personales\n-La pérdida de un pie: el 50% de la suma asegurada principal para accidentes personales\n\nNOTA: se entenderá para los efectos de esta Póliza, que pérdida es la inhabilitación funcional total y definitiva de un miembro, o la amputación traumática o quirúrgica a nivel de la muñeca o rodilla, según corresponda, o la privación total e irrecuperable de la visión o la audición."
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS NECESARIOS PARA LA RECLAMACIÓN",
+          "pagina_inicio": 3,
+          "pagina_fin": 3,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia clínica completa\n2. Resultados radiológicos y de laboratorio si son procedentes\n3. Información policial sobre las circunstancias del accidente.\n4. Informe del médico tratante\n5. Informe del médico de la Compañía, si lo considera conveniente\n6. Certificado de la desmembración emitido por la entidad de salud correspondiente.\n\nLa Compañía se reserva el derecho de examinar clínicamente al Asegurado tantas veces lo considere necesario, mientras se encuentre en trámite un reclamo bajo esta cláusula."
+        }
+      },
+      "condiciones_adicionales_pendientes": {
+        "PAGO DE LA INDEMNIZACIÓN": {
+          "encabezado_origen": "PAGO DE LA INDEMNIZACIÓN",
+          "pagina_inicio": 3,
+          "pagina_fin": 3,
+          "texto": "La Compañía pagará el porcentaje determinado de acuerdo a la tabla de indemnización especificado en esta cláusula sin que un mismo accidente de derecho a acumular indemnizaciones por muerte y desmembración. Por consiguiente, si la muerte ocurriere a consecuencia de un accidente ya indemnizado por el beneficio de desmembración o inhabilidad funcional, la Compañía deducirá de la suma asegurada por muerte la indemnización pagada por desmembración o inhabilidad funcional."
+        }
+      }
+    },
+    {
+      "id": "ap-04",
+      "nombre": "INDEMNIZACIÓN POR PÉRDIDA DE EXTREMIDADES, VISTA, OÍDO O VOZ POR ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-135-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 5,
+          "pagina_fin": 5,
+          "texto": "La Compañía otorgará cobertura cuando la lesión corporal no cause la muerte del Asegurado dentro de los ciento ochenta (180) días de ocurrido el accidente pero cause cualquiera de las pérdidas descritas a continuación, la Compañía pagará por la pérdida de:\nAmbos brazos o ambas piernas 100%\nAmbas manos o ambos pies 100%\nUn brazo y una pierna 100%\nUna mano y un pie 100%\nCualquiera de las dos manos o pies y la vista de un ojo 100%\nLa vista de ambos ojos 100%\nPérdida total y completa del habla 100%\nPérdida total y completa de la audición 100%\nEnajenación mental incurable que lo incapacite para todo trabajo 100%\nCualquier mano o pie, o un brazo o una pierna 50%\nLa vista de un ojo 50%\nPérdida total y completa de un oído 50%\nPérdida del dedo pulgar de la mano 15%\nCada uno de los otros dedos de la mano 5%\nDedo grande del pie 5%\nCada uno de los otros dedos del pie 3%\n\nLa palabra PERDIDA según se usa más arriba con referencia a las extremidades, significa la separación completa por amputación, o la inutilización por impotencia funcional definitiva de dichas extremidades; y según se emplea con referencia a los ojos, oído o voz significa pérdida total e irrecuperable de éstos.\n\nLa pérdida de las falanges de los dedos será indemnizada sólo cuando se hubiere producido por amputación total; y la indemnización será igual a la mitad de la que correspondería por la pérdida del dedo entero, si se tratare del pulgar, y a la tercera parte, por cada falange, si se tratare de otros dedos.\n\nLa ocurrencia de cualquier pérdida específica por lo cual haya de pagarse la indemnización total bajo esta parte, causará la terminación de todo seguro bajo esta Póliza, pero dicha terminación será sin perjuicio del derecho a reclamación que se origine del accidente causante de tal pérdida.\n\nBajo ninguna circunstancia se pagará indemnización por más de una de las pérdidas sufridas a aquella que corresponda mayor indemnización de acuerdo con la escala antes descrita."
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS NECESARIOS PARA LA RECLAMACIÓN",
+          "pagina_inicio": 5,
+          "pagina_fin": 5,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia clínica completa\n2. Resultados radiológicos y de laboratorio si son procedentes\n3. Información policial sobre las circunstancias del accidente.\n4. Informe del médico tratante\n5. Informe del médico de la Compañía, si lo considera conveniente\n6. Certificado de la desmembración emitido por la entidad de salud correspondiente.\n\nLa Compañía se reserva el derecho de examinar clínicamente al Asegurado tantas veces lo considere necesario, mientras se encuentre en trámite un reclamo bajo esta cláusula."
+        }
+      },
+      "condiciones_adicionales_pendientes": {
+        "PAGO DE LA INDEMNIZACIÓN": {
+          "encabezado_origen": "PAGO DE LA INDEMNIZACIÓN",
+          "pagina_inicio": 6,
+          "pagina_fin": 6,
+          "texto": "La Compañía pagará el porcentaje determinado de acuerdo a la tabla de indemnización especificado en esta cláusula sin que un mismo accidente de derecho a acumular indemnizaciones por muerte y desmembración. Por consiguiente, si la muerte ocurriere a consecuencia de un accidente ya indemnizado por el beneficio de desmembración o inhabilidad funcional, la Compañía deducirá de la suma asegurada por muerte la indemnización pagada por desmembración o inhabilidad funcional."
+        }
+      }
+    },
+    {
+      "id": "ap-05",
+      "nombre": "RENTA POR HOSPITALIZACIÓN A CAUSA DE ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-136-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 7,
+          "pagina_fin": 7,
+          "texto": "La Compañía pagará al Asegurado especificado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula la renta diaria por hospitalización determinada en las mismas condiciones, a causa de accidente cuyas consecuencias no hayan sido generadas en un accidente sufrido con anterioridad a la contratación de la misma cláusula y que la hospitalización no ocurra después de 30 días o más después de ocurrido el accidente."
+        },
+        "exclusiones": {
+          "encabezado_origen": "EXCLUSIONES DEL AMPARO DE RENTA POR HOSPITALIZACIÓN A CAUSA DE ACCIDENTE",
+          "pagina_inicio": 7,
+          "pagina_fin": 7,
+          "texto": "1. Hospitalización a causa de enfermedad\n2. Accidente preexistente al ingreso del Asegurado a la Póliza a la que se adhiere esta cláusula.\n3. Cirugía plástica o estética, así como los tratamientos y/o procedimientos con fines estéticos. Esta exclusión no se aplica cuando la cirugía o el tratamiento se practique como consecuencia de un accidente amparado.\n4. Tratamientos de alcoholismo o drogadicción\n5. Hospitalización originada por el ejercicio de actividades ilícitas del Asegurado.\n6. Hospitalización originada por la participación del Asegurado en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes: carrera de karts, paracaidismo, cometa, bungee jumping, ultralivianos y demás deportes considerados de alto riesgo.\n7. Tentativa de suicidio, o lesión intencionalmente causada a si mismo por el Asegurado, ya sea en estado de cordura o demencia.\n8. Lesiones ocurridas como consecuencia de accidentes en el que el Asegurado se encuentra bajo la influencia de bebidas embriagantes o alucinógenas o de sustancias que por su propia naturaleza produzcan dependencia física o síquica, a menos que el Asegurado no haya se haya colocado voluntariamente en el mencionado estado.\n9. Guerra declarada o no y la participación directa y activa en huelga, revolución, conmoción civil, motines, servicio en cualquier fuerza militar o policial de cualquier país u organización.\n10. Hospitalización a causa de eventos catastróficos de la naturaleza tales como pero no limitados a terremoto, erupción volcánica, inundación, tsunami, maremoto, etcétera."
+        },
+        "definiciones": {
+          "encabezado_origen": "DEFINICIONES",
+          "pagina_inicio": 7,
+          "pagina_fin": 7,
+          "texto": "HOSPITALIZACIÓN: Se entiende que ella ocurre cuando el Asegurado se encuentra registrado como paciente de un hospital o clínica por prescripción médica, utilizando al menos, un (1) día completo (24 horas) de servicio de habitación, alimentación y atención general de enfermería en dicha institución.\n\nACCIDENTE: se entiende por el hecho externo, violento y ocasional sufrido por el Asegurado independientemente de su voluntad."
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS PARA PERFECCIONAR LA RECLAMACIÓN",
+          "pagina_inicio": 8,
+          "pagina_fin": 8,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia clínica completa\n2. Informe médico sobre la causa de la hospitalización\n3. Información policial sobre las circunstancias del mismo, si es procedente\n4. Evaluación de un médico nombrado por la Compañía, si esta lo considera conveniente.\n5. Constancia emitida por la clínica u hospital de los días en que el Asegurado permaneció hospitalizado"
+        }
+      },
+      "condiciones_adicionales_pendientes": {
+        "DEDUCIBLE": {
+          "encabezado_origen": "DEDUCIBLE",
+          "pagina_inicio": 8,
+          "pagina_fin": 8,
+          "texto": "El determinado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula"
+        },
+        "MAXIMA EDAD DE INGRESO Y PERMANENCIA": {
+          "encabezado_origen": "MAXIMA EDAD DE INGRESO Y PERMANENCIA",
+          "pagina_inicio": 8,
+          "pagina_fin": 8,
+          "texto": "La determinada para la Póliza a la cual se adhiere esta cláusula"
+        },
+        "PAGO DE LA INDEMNIZACIÓN": {
+          "encabezado_origen": "PAGO DE LA INDEMNIZACIÓN",
+          "pagina_inicio": 8,
+          "pagina_fin": 8,
+          "texto": "La indemnización por la renta diaria por hospitalización es adicional al seguro de muerte accidental, de salud y de gastos médicos que tenga contratado el Asegurado, con la Compañía o con cualquier otra Aseguradora o entidad de salud"
+        }
+      }
+    },
+    {
+      "id": "ap-06",
+      "nombre": "CANASTA FAMILIAR A CAUSA DE MUERTE ACCIDENTAL",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-137-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del Asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 9,
+          "pagina_fin": 9,
+          "texto": "La Compañía otorga cobertura en caso de muerte accidental del Asegurado especificado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, la Compañía garantizará a los Beneficiarios designados en las mismas condiciones la entrega de un mercado mensual por la suma acordada en las condiciones particulares."
+        },
+        "exclusiones": {
+          "encabezado_origen": "EXCLUSIONES DEL AMPARO DE CANASTA FAMILIAR POR MUERTE ACCIDENTAL",
+          "pagina_inicio": 9,
+          "pagina_fin": 9,
+          "texto": "1. Accidente preexistente al ingreso del Asegurado a la Póliza a la que se adhiere esta cláusula.\n2. Muerte sufrida a causa de la participación del Asegurado en actividades ilícitas.\n3. Participación del Asegurado en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes: carrera de karts, paracaidismo, cometa, bungee jumping, ultralivianos y demás deportes considerados de alto riesgo.\n4. Tentativa de suicidio, o lesión intencionalmente causada a si mismo por el Asegurado, ya sea en estado de cordura o demencia.\n5. Muerte ocurrida como consecuencia de accidentes en el que el Asegurado se encuentra bajo la influencia de bebidas embriagantes o alucinógenas o de sustancias que por su propia naturaleza produzcan dependencia física o síquica, a menos que el Asegurado no haya se haya colocado voluntariamente en el mencionado estado.\n6. Muerte ocurrida como consecuencia de accidentes en que el Asegurado viaje en aviones no comerciales o en rutas no reconocidas como comerciales.\n7. Guerra declarada o no y la participación directa y activa en huelga, revolución, conmoción civil, motines, servicio en cualquier fuerza militar o policial de cualquier país u organización."
+        },
+        "definiciones": {
+          "encabezado_origen": "DEFINICIONES",
+          "pagina_inicio": 9,
+          "pagina_fin": 9,
+          "texto": "ACCIDENTE: se entiende por el hecho externo, violento y ocasional sufrido por el Asegurado independientemente de su voluntad."
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS PARA PERFECCIONAR LA RECLAMACIÓN",
+          "pagina_inicio": 9,
+          "pagina_fin": 9,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia clínica completa\n2. Resultados radiológicos y de laboratorio si son procedentes\n3. Informe médico sobre el accidente\n4. Información policial sobre las circunstancias del accidente, si es procedente\n5. Informe de Autopsia."
+        }
+      },
+      "condiciones_adicionales_pendientes": {
+        "MAXIMA EDAD DE INGRESO Y PERMANENCIA": {
+          "encabezado_origen": "MAXIMA EDAD DE INGRESO Y PERMANENCIA",
+          "pagina_inicio": 9,
+          "pagina_fin": 9,
+          "texto": "La determinada para el amparo de vida otorgado por la Póliza a la cual se adhiere esta cláusula"
+        },
+        "PAGO DE LA INDEMNIZACIÓN": {
+          "encabezado_origen": "PAGO DE LA INDEMNIZACIÓN",
+          "pagina_inicio": 10,
+          "pagina_fin": 10,
+          "texto": "La Compañía pagará la indemnización de canasta familiar en forma mensual mediante bonos redimibles en supermercados a nivel nacional, hasta el monto indicado para este amparo en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula.\n\nEn las ciudades donde no sean redimibles los bonos, se indemnizará mensualmente en moneda legal, hasta la suma indicada para este amparo en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula.\n\nLa indemnización por canasta familiar a causa de muerte accidental es adicional al amparo de vida e incapacidad total y permanente, por lo tanto si la Compañía ha pagado el beneficio de incapacidad total y permanente o de muerte del Asegurado, pagará adicionalmente la indemnización por canasta familiar a causa de muerte accidental, a menos que se especifique lo contrario en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula."
+        }
+      }
+    },
+    {
+      "id": "ap-07",
+      "nombre": "CANASTA FAMILIAR A CAUSA DE INCAPACIDAD TOTAL Y PERMANENTE",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-138-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "En consideración al pago de la prima adicional,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 11,
+          "pagina_fin": 11,
+          "texto": "La Compañía otorga cobertura en caso de incapacidad Total y permanente del Asegurado especificado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, la Compañía garantizará a los Beneficiarios designados en las mismas condiciones la entrega de un mercado mensual por la suma acordada en las condiciones particulares."
+        },
+        "exclusiones": {
+          "encabezado_origen": "EXCLUSIONES DEL AMPARO DE CANASTA FAMILIAR POR INCAPACIDAD TOTAL Y PERMANENTE",
+          "pagina_inicio": 11,
+          "pagina_fin": 11,
+          "texto": "1. Accidente preexistente al ingreso del Asegurado a la Póliza a la que se adhiere esta cláusula.\n2. Muerte sufrida a causa de la participación del Asegurado en actividades ilícitas.\n3. Participación del Asegurado en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes: carrera de karts, paracaidismo, cometa, bungee jumping, ultralivianos y demás deportes considerados de alto riesgo.\n4. Tentativa de suicidio, o lesión intencionalmente causada a si mismo por el Asegurado, ya sea en estado de cordura o demencia.\n5. Muerte ocurrida como consecuencia de accidentes en el que el Asegurado se encuentra bajo la influencia de bebidas embriagantes o alucinógenas o de sustancias que por su propia naturaleza produzcan dependencia física o síquica, a menos que el Asegurado no haya se haya colocado voluntariamente en el mencionado estado.\n6. Muerte ocurrida como consecuencia de accidentes en que el Asegurado viaje en aviones no comerciales o en rutas no reconocidas como comerciales.\n7. Guerra declarada o no y la participación directa y activa en huelga, revolución, conmoción civil, motines, servicio en cualquier fuerza militar o policial de cualquier país u organización."
+        },
+        "definiciones": {
+          "encabezado_origen": "DEFINICIONES",
+          "pagina_inicio": 11,
+          "pagina_fin": 11,
+          "texto": "INCAPACIDAD TOTAL Y PERMANENTE\n\nEs la incapacidad sufrida por el Asegurado a causa de enfermedad o accidente que no le permita ejercer ningún trabajo remunerativo."
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS PARA PERFECCIONAR LA RECLAMACIÓN",
+          "pagina_inicio": 12,
+          "pagina_fin": 12,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia clínica completa\n2. Resultados radiológicos y de laboratorio si son procedentes\n3. Informe médico sobre el accidente\n4. Información policial sobre las circunstancias del accidente, si es procedente"
+        }
+      },
+      "condiciones_adicionales_pendientes": {
+        "MAXIMA EDAD DE INGRESO Y PERMANENCIA": {
+          "encabezado_origen": "MAXIMA EDAD DE INGRESO Y PERMANENCIA",
+          "pagina_inicio": 11,
+          "pagina_fin": 11,
+          "texto": "La determinada para el amparo de vida otorgado por la Póliza a la cual se adhiere esta cláusula"
+        },
+        "PAGO DE LA INDEMNIZACIÓN": {
+          "encabezado_origen": "PAGO DE LA INDEMNIZACIÓN",
+          "pagina_inicio": 12,
+          "pagina_fin": 12,
+          "texto": "La Compañía pagará la indemnización de canasta familiar en forma mensual mediante bonos redimibles en supermercados a nivel nacional, hasta el monto indicado para este amparo en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula.\n\nEn las ciudades donde no sean redimibles los bonos, se indemnizará mensualmente en moneda legal, hasta la suma indicada para este amparo en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula.\n\nEn caso de incapacidad total y permanente del Asegurado la Compañía le garantizará un mercado mensual hasta la suma asegurada indicada en las condiciones particulares de esta Póliza para este amparo, después de un período continuo no menor de ciento ochenta (180) días de iniciada la incapacidad.\n\nLa indemnización por canasta familiar a causa de incapacidad total y permanente del Asegurado es adicional al amparo básico de vida otorgado en la Póliza a la que se adhiere esta cláusula, sin embargo, si la Compañía ha entregado la canasta familiar por muerte accidental, cuando el Asegurado fallezca, la Compañía entregará exclusivamente la suma Asegurada del amparo básico de la póliza más las canastas mensuales que falten por entregar de acuerdo al monto y tiempo estipulado en esta cláusula."
+        }
+      }
+    },
+    {
+      "id": "ap-08",
+      "nombre": "AMBULANCIA A CAUSA DE ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-139-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del Asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 13,
+          "pagina_fin": 13,
+          "texto": "La Compañía otorga cobertura en caso de que el Asegurado especificado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, sufra un accidente que esté cubierto por dicha Póliza, la Compañía reconocerá al Asegurado los gastos en que haya incurrido en la utilización de una ambulancia que lo transporte al centro hospitalario o médico más cercano donde pueda ser atendido de acuerdo a la enfermedad o accidente sufrido hasta el límite indicado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula."
+        },
+        "exclusiones": {
+          "encabezado_origen": "EXCLUSIONES DEL AMPARO DE AMBULANCIA",
+          "pagina_inicio": 13,
+          "pagina_fin": 13,
+          "texto": "Las mismas exclusiones contenidas en la Póliza a la cual se adhiere esta cláusula."
+        },
+        "definiciones": {
+          "encabezado_origen": "DEFINICIONES",
+          "pagina_inicio": 13,
+          "pagina_fin": 13,
+          "texto": "ACCIDENTE: se entiende por el hecho externo, violento y ocasional sufrido por el Asegurado independientemente de su voluntad."
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS PARA PERFECCIONAR LA RECLAMACIÓN",
+          "pagina_inicio": 13,
+          "pagina_fin": 13,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia clínica completa\n2. Informe médico sobre el accidente\n3. Información policial sobre las circunstancias del accidente, si es procedente"
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-09",
+      "nombre": "GASTOS FUNERARIOS A CAUSA DE ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-140-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del Asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 14,
+          "pagina_fin": 14,
+          "texto": "La Compañía otorga cobertura en caso de que el Asegurado especificado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, sufra un accidente que esté cubierto por dicha Póliza, la Compañía reconocerá al Asegurado los gastos funerarios en que haya incurrido hasta el límite indicado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula.\n\nSe entienden que están incluidos dentro de estos gastos funerarios los siguientes rubros:\nServicio de tanatopraxia\ncofre metálico\ntraslado\nservicios de velación\narreglos florales\nservicios religiosos\ncremación o nicho\ncenizario\ncolumbario"
+        },
+        "exclusiones": {
+          "encabezado_origen": "EXCLUSIONES DEL AMPARO DE GASTOS FUNERARIOS",
+          "pagina_inicio": 14,
+          "pagina_fin": 14,
+          "texto": "Las mismas exclusiones contenidas en la Póliza a la cual se adhiere esta cláusula."
+        },
+        "definiciones": {
+          "encabezado_origen": "DEFINICIONES",
+          "pagina_inicio": 14,
+          "pagina_fin": 14,
+          "texto": "ACCIDENTE: se entiende por el hecho externo, violento y ocasional sufrido por el Asegurado independientemente de su voluntad."
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS PARA PERFECCIONAR LA RECLAMACION",
+          "pagina_inicio": 14,
+          "pagina_fin": 14,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia clínica completa\n2. Informe médico sobre el accidente\n3. Información policial sobre las circunstancias del accidente, si es procedente\n4. Facturas de gastos funerarios por los rubros descritos en la cobertura de esta cláusula"
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-10",
+      "nombre": "GASTOS ODONTOLÓGICOS A CAUSA DE ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-141-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del Asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 16,
+          "pagina_fin": 16,
+          "texto": "La Compañía otorga cobertura en caso de que el Asegurado especificado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, sufra un accidente que esté cubierto por dicha Póliza, la Compañía reconocerá al Asegurado los gastos odontológicos en que haya incurrido hasta el límite indicado en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula, para.\n\nSe entienden que están incluidos dentro de estos gastos odontológicos los siguientes rubros:\nConsulta\nRadiología\nCuraciones\nTratamientos para la atención de la afección odontológica a causa del accidente\nReconstrucción\nImplantes"
+        },
+        "exclusiones": {
+          "encabezado_origen": "EXCLUSIONES DEL AMPARO DE GASTOS ODONTOLÓGICOS",
+          "pagina_inicio": 16,
+          "pagina_fin": 16,
+          "texto": "Las mismas exclusiones contenidas en la Póliza a la cual se adhiere esta cláusula."
+        },
+        "definiciones": {
+          "encabezado_origen": "DEFINICIONES",
+          "pagina_inicio": 16,
+          "pagina_fin": 16,
+          "texto": "ACCIDENTE: se entiende por el hecho externo, violento y ocasional sufrido por el Asegurado independientemente de su voluntad."
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS PARA PERFECCIONAR LA RECLAMACIÓN",
+          "pagina_inicio": 16,
+          "pagina_fin": 16,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia odontológica completa\n2. Informe médico sobre el accidente\n3. Información policial sobre las circunstancias del accidente, si es procedente\n4. Facturas de gastos odontológicos por los rubros descritos en la cobertura de esta cláusula"
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-11",
+      "nombre": "INVALIDEZ TEMPORAL",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-143-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del Asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 19,
+          "pagina_fin": 19,
+          "texto": "La Compañía otorga el amparo de invalidez temporal si el accidente impide al Asegurado atender sus habituales ocupaciones declaradas. La Compañía pagará la indemnización diaria estipulada en las condiciones particulares de esta Póliza para este amparo por la duración de la invalidez, desde el primer día de tratamiento médico y hasta el máximo de 365 días. Dicha indemnización se reducirá a la mitad tan pronto como el Asegurado pueda dedicarse parcialmente a sus ocupaciones. Si el Asegurado no ejerce ninguna profesión o actividad la indemnización quedará reducida a la mitad desde el día en que pueda salir de su vivienda."
+        }
+      },
+      "condiciones_adicionales_pendientes": {
+        "CONCURRENCIA DE INVALIDECES": {
+          "encabezado_origen": "CONCURRENCIA DE INVALIDECES",
+          "pagina_inicio": 19,
+          "pagina_fin": 19,
+          "texto": "Cuando a una invalidez temporaria acompañe o sobrevenga una invalidez parcial permanente, la indemnización corresponderá a la suma por la invalidez temporaria más lo que resulta de aplicar el porcentaje de la incapacidad final."
+        }
+      }
+    },
+    {
+      "id": "ap-12",
+      "nombre": "GASTOS MÉDICOS",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-144-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del Asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 20,
+          "pagina_fin": 20,
+          "texto": "La Compañía otorga el amparo de gastos médicos si las lesiones sufridas por el Asegurado como consecuencia directa de un accidente cubierto por la presente Póliza, requiriesen tratamiento médico u hospitalización. Dicho tratamiento debe ser efectuado por un médico o un cirujano con título universitario en plena vigencia legal, o reclusión en un hospital o clínica debidamente autorizado. La Compañía pagará los gastos razonables de asistencia médica, farmacéutica y hospitalaria hasta la suma determinada para esta cobertura en las condiciones particulares y restando el deducible convenido.\n\nDichos gastos comprenderán honorarios médicos, medicamentos, útiles de curación, hospitalización, radiografías y aparatos de prótesis. No se indemnizarán los gastos ocasionados por curas de baños medicinales, viajes de convalecencia o tratamiento del dentista.\n\nEn caso de la existencia de otros seguros que amparen gastos médicos, la Compañía no estará obligada al pago de una proporción de suma gastada por ese concepto, mayor que la que guarde el límite de responsabilidad de la Compañía fijado para dicho riesgo en el cuadro de beneficios con el límite total de responsabilidad de todos los seguros válidos y cobrables que amparen este riesgo."
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-13",
+      "nombre": "BECA ESTUDIANTIL A PRIMERA PÉRDIDA POR MUERTE ACCIDENTAL Y/O INCAPACIDAD TOTAL Y PERMANENTE A CAUSA DE ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-145-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 21,
+          "pagina_fin": 21,
+          "texto": "La Compañía otorga el amparo de Beca Estudiantil bajo la modalidad de primera pérdida reconociendo el valor asegurado contratado en caso de muerte a causa de accidente o de incapacidad total y permanente a causa de accidente de cualquiera de las partes que conforman “la pareja asegurada” de acuerdo a su definición en esta cláusula y que han sido especificadas en las condiciones particulares de la Póliza a la que se adhiere esta cláusula.\n\nEl contratante de esta cláusula puede ser una institución educativa, una asociación de padres de familia o la persona natural o jurídica que suscribe el presente contrato con la Compañía para asegurar un número específico de personas a las que representa , que es responsable del pago de la prima y que es el único que puede solicitar cambios a esta cláusula."
+        },
+        "exclusiones": {
+          "encabezado_origen": "EXCLUSIONES DEL AMPARO DE BECA ESTUDIANTIL",
+          "pagina_inicio": 21,
+          "pagina_fin": 21,
+          "texto": "1. Accidente preexistente al ingreso del Asegurado(s) a la Póliza a la que se adhiere esta cláusula.\n2. Muerte sufrida a causa de la participación del Asegurado(s) en actividades ilícitas.\n3. Participación del Asegurado(s) en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes: carrera de karts, paracaidismo, cometa, bungee jumping, ultralivianos y demás deportes considerados de alto riesgo.\n4. Tentativa de suicidio, o lesión intencionalmente causada a si mismo por el Asegurad(s)o, ya sea en estado de cordura o demencia.\n5. Muerte ocurrida como consecuencia de accidentes en el que el Asegurado(s) se encuentra bajo la influencia de bebidas embriagantes o alucinógenas o de sustancias que por su propia naturaleza produzcan dependencia física o síquica, a menos que el Asegurado no haya se haya colocado voluntariamente en el mencionado estado.\n6. Muerte ocurrida como consecuencia de accidentes en que el Asegurado(s) viaje en aviones no comerciales o en rutas no reconocidas como comerciales.\n7. Guerra declarada o no y la participación directa y activa en huelga, revolución, conmoción civil, motines, servicio en cualquier fuerza militar o policial de cualquier país u organización."
+        },
+        "definiciones": {
+          "encabezado_origen": "DEFINICIONES",
+          "pagina_inicio": 22,
+          "pagina_fin": 22,
+          "texto": "Accidente: se entiende por el hecho externo, violento y ocasional sufrido por el Asegurado(s) independientemente de su voluntad.\n\nPareja asegurada: se entiende por las personas que constituyen el padre o la madre y su cónyuge o compañero(a) permanente y de los cuales depende la educación del beneficiario o beneficiarios descritos en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula. La Pareja asegurada puede estar constituida por dos personas que no son padres, pero que son tutores y demuestran a la Compañía que son los responsables económicamente de la educación del o los beneficiarios descritos en las condiciones particulares de la Póliza a la cual se adhiere esta cláusula.\n\nPrimera pérdida: cuando se asegura más de una persona y la Compañía cubre el valor total de la indemnización a la muerte accidental o incapacidad total y permanente a causa de accidente de cualquiera de las personas aseguradas.\n\nBeneficiarios: el o los estudiantes especificados en el certificado de seguro.\n\nCertificado de Seguro: documento que emitirá la Compañía para cada grupo familiar donde se especificará “la pareja asegurada” y el o los estudiantes beneficiarios de esa “pareja asegurada”, el plan contratado y el monto asegurado.\n\nPlanes: los planes que podrán contratarse comprenderán:\nPlan 1:La etapa de escuela de primer a sexto grado o de preescolar a sexto grado.\nPlan 2:La etapa de escuela más la escolar, incluye de primer a sexto grado o de preescolar a sexto grado y los seis años adicionales de colegio.\nPlan 3: La etapa de escuela de primer a sexto grado o de preescolar a sexto grado, más los seis años de colegio y cinco de universidad.\n\nEn cualquiera de los planes podrán incluirse uno o varios estudiantes beneficiarios que dependan económicamente de una misma “pareja asegurada”"
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS PARA PERFECCIONAR LA RECLAMACIÓN",
+          "pagina_inicio": 23,
+          "pagina_fin": 23,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia clínica completa.\n2. Resultados radiológicos y de laboratorio si son procedentes.\n3. Informe médico sobre la enfermedad.\n4. En caso de accidente, información policial sobre las circunstancias del mismo, si es procedente.\n5. Certificado de incapacidad de la autoridad de salud competente o a la que se halle inscrita el Asegurado.\n6. Evaluación de un médico nombrado por la Compañía, si esta lo considera conveniente."
+        }
+      },
+      "condiciones_adicionales_pendientes": {
+        "GRUPO ASEGURABLE": {
+          "encabezado_origen": "GRUPO ASEGURABLE",
+          "pagina_inicio": 22,
+          "pagina_fin": 22,
+          "texto": "Conjunto de personas unidas por un vínculo o interés común, previo o simultáneo, a la adhesión al seguro, que cumple las condiciones exigidas por la Compañía para ser asegurado."
+        },
+        "ELEGIBILIDAD": {
+          "encabezado_origen": "ELEGIBILIDAD",
+          "pagina_inicio": 22,
+          "pagina_fin": 22,
+          "texto": "Las mismas condiciones descritas en el artículo 6 de las condiciones generales de la Póliza a la cual se adhiere esta cláusula.\n\nToda persona o personas que deseen ingresar al grupo deben llenar los formularios de asegurabilidad proporcionados por la Compañía y cumplir los requisitos de elegibilidad contemplados en esta cláusula. El diligenciamiento del formulario mencionado no compromete la responsabilidad de la Compañía y sólo se considera otorgado el amparo cuando la Compañía confirme el ingreso a la Póliza a la cual se adhiere esta cláusula."
+        },
+        "MÁXIMA EDAD DE INGRESO Y PERMANENCIA": {
+          "encabezado_origen": "MÁXIMA EDAD DE INGRESO Y PERMANENCIA",
+          "pagina_inicio": 22,
+          "pagina_fin": 22,
+          "texto": "Edad de ingreso: desde los 18 hasta los 69 años. Máxima edad de permanencia: hasta los 70."
+        },
+        "PAGO DE LA INDEMNIZACIÓN": {
+          "encabezado_origen": "PAGO DE LA INDEMNIZACIÓN",
+          "pagina_inicio": 23,
+          "pagina_fin": 23,
+          "texto": "La Compañía pagará la indemnización de acuerdo al año que este cursando el beneficiario, hasta el límite indicado en el plan contratado y por el número de años contratado en el mismo. El monto de la indemnización se cubrirá en forma mensual a la institución donde se encuentre estudiando el o los beneficiarios, una vez se presente el certificado de la institución donde conste que el beneficiario está matriculado. Si los costos educativos del o los beneficiarios exceden el monto contratado, corresponde a la familia cubrir la diferencia.\n\nEn caso de incapacidad total y permanente por accidente del o los Asegurados la Compañía garantizará la indemnización hasta la suma asegurada indicada en las condiciones particulares de esta Póliza para este amparo, después de un período continuo no menor de ciento ochenta (180) días de iniciada la incapacidad.\n\nLa indemnización de beca estudiantil por incapacidad total y permanente a causa de accidente del o los Asegurados no es adicional al beneficio de beca estudiantil por muerte del Asegurado(s) y por lo tanto, una vez reconocida la indemnización de beca estudiantil por incapacidad total y permanente a causa de accidente, la Compañía quedará libre de toda responsabilidad en lo que se refiere a la indemnización por muerte del Asegurado incapacitado y este y su pareja quedarán además automáticamente excluidos de la Póliza a la que se adhiere esta cláusula.\n\nPara todos los efectos de este amparo queda entendido que el seguro para el cónyuge o compañero permanente sobreviviente asegurado en la póliza terminará con la muerte del otro asegurado. Las mismas condiciones se aplican en caso de incapacidad total y permanente\n\nEn caso de presentarse la muerte simultánea de la pareja asegurada la indemnización se pagará como si fuese una sola vida. Las mismas condiciones se aplican en caso de incapacidad total y permanente.\n\nPara todos los efectos de esta Póliza, si el o los estudiantes beneficiarios no cursan estudio alguno, perderán el derecho a la indemnización."
+        },
+        "BENEFICIO DE AUXILIO ESCOLAR": {
+          "encabezado_origen": "BENEFICIO DE AUXILIO ESCOLAR",
+          "pagina_inicio": 23,
+          "pagina_fin": 23,
+          "texto": "En caso de que la Compañía reconozca el amparo de beca estudiantil otorgado por esta cláusula, la Compañía reconocerá como beneficio de auxilio escolar adicional estipulado en las condiciones particulares que se adhiere esta cláusula, a la familia del o los tutores de beneficiarios estipulados en las mismas condiciones, por los años indicados en el plan contratado."
+        }
+      }
+    },
+    {
+      "id": "ap-14",
+      "nombre": "BECA ESTUDIANTIL POR MUERTE ACCIDENTAL Y/O INCAPACIDAD TOTAL Y PERMANENTE A CAUSA DE ACCIDENTE",
+      "tipo": "adicional",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-146-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": "Con el pago de la prima adicional por parte del Asegurado,",
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 25,
+          "pagina_fin": 25,
+          "texto": "La Compañía otorga el amparo de Beca Estudiantil por el valor asegurado contratado en caso de muerte a causa de accidente o de incapacidad total y permanente a causa de accidente del Asegurado especificado en las condiciones particulares de esta Póliza.\n\nEl contratante de esta cláusula puede ser una institución educativa, una asociación de padres de familia o la persona natural o jurídica que suscribe el presente contrato con la Compañía para asegurar un número específico de personas a las que representa, que es responsable del pago de la prima y que es el único que puede solicitar cambios a esta cláusula."
+        },
+        "exclusiones": {
+          "encabezado_origen": "EXCLUSIONES DEL AMPARO DE BECA ESTUDIANTIL",
+          "pagina_inicio": 25,
+          "pagina_fin": 25,
+          "texto": "1. Accidente preexistente al ingreso del Asegurado a la Póliza a la que se adhiere esta cláusula.\n2. Muerte sufrida a causa de la participación del Asegurado en actividades ilícitas.\n3. Participación del Asegurado en competencia deportivas de alto riesgo y la práctica profesional o como aficionado de los siguientes deportes: carrera de karts, paracaidismo, cometa, bungee jumping, ultralivianos y demás deportes considerados de alto riesgo.\n4. Tentativa de suicidio, o lesión intencionalmente causada a si mismo por el Asegurado, ya sea en estado de cordura o demencia.\n5. Muerte ocurrida como consecuencia de accidentes en el que el Asegurado se encuentra bajo la influencia de bebidas embriagantes o alucinógenas o de sustancias que por su propia naturaleza produzcan dependencia física o síquica, a menos que el Asegurado no haya se haya colocado voluntariamente en el mencionado estado.\n6. Muerte ocurrida como consecuencia de accidentes en que el Asegurado viaje en aviones no comerciales o en rutas no reconocidas como comerciales.\n7. Guerra declarada o no y la participación directa y activa en huelga, revolución, conmoción civil, motines, servicio en cualquier fuerza militar o policial de cualquier país u organización."
+        },
+        "definiciones": {
+          "encabezado_origen": "DEFINICIONES",
+          "pagina_inicio": 26,
+          "pagina_fin": 26,
+          "texto": "ACCIDENTE: se entiende por el hecho externo, violento y ocasional sufrido por el Asegurado(s) independientemente de su voluntad.\n\nBeneficiarios: el o los estudiantes especificados en el certificado de seguro.\n\nCertificado de Seguro: documento que emitirá la Compañía para cada grupo familiar donde se especificará el Asegurado, el o los estudiantes beneficiarios y el monto asegurado."
+        },
+        "documentos": {
+          "encabezado_origen": "DOCUMENTOS PARA PERFECCIONAR LA RECLAMACIÓN",
+          "pagina_inicio": 26,
+          "pagina_fin": 26,
+          "texto": "Además de las mencionadas en las condiciones generales de la póliza:\n1. Historia clínica completa.\n2. Resultados radiológicos y de laboratorio si son procedentes.\n3. Informe médico sobre la enfermedad.\n4. En caso de accidente, información policial sobre las circunstancias del mismo, si es procedente.\n5. Certificado de incapacidad de la autoridad de salud competente o a la que se halle inscrita el Asegurado.\n6. Evaluación de un médico nombrado por la Compañía, si esta lo considera conveniente."
+        }
+      },
+      "condiciones_adicionales_pendientes": {
+        "GRUPO ASEGURABLE": {
+          "encabezado_origen": "GRUPO ASEGURABLE",
+          "pagina_inicio": 26,
+          "pagina_fin": 26,
+          "texto": "Conjunto de personas unidas por un vínculo o interés común, previo o simultáneo, a la adhesión al seguro, que cumple las condiciones exigidas por la Compañía para ser asegurado."
+        },
+        "ELEGIBILIDAD": {
+          "encabezado_origen": "ELEGIBILIDAD",
+          "pagina_inicio": 26,
+          "pagina_fin": 26,
+          "texto": "Las mismas condiciones descritas en el artículo 6 de las condiciones generales de la Póliza a la cual se adhieren esta cláusula.\n\nToda persona o personas que deseen ingresar al grupo deben llenar los formularios de asegurabilidad proporcionados por la Compañía y cumplir los requisitos de elegibilidad contemplados en esta cláusula. El diligenciamiento del formulario mencionado no compromete la responsabilidad de la Compañía y sólo se considera otorgado el amparo cuando la Compañía confirme el ingreso a la Póliza a la cual se adhiere esta cláusula."
+        },
+        "MÁXIMA EDAD DE INGRESO Y PERMANENCIA": {
+          "encabezado_origen": "MÁXIMA EDAD DE INGRESO Y PERMANENCIA",
+          "pagina_inicio": 26,
+          "pagina_fin": 26,
+          "texto": "Edad de ingreso: desde los 18 hasta los 69 años. Máxima edad de permanencia: hasta los 70."
+        },
+        "PAGO DE LA INDEMNIZACIÓN": {
+          "encabezado_origen": "PAGO DE LA INDEMNIZACIÓN",
+          "pagina_inicio": 26,
+          "pagina_fin": 27,
+          "texto": "La Compañía pagará la totalidad de la indemnización contratada al cónyuge sobreviviente o a quien demuestre legalmente ser tutor del o los beneficiarios designados en el certificado de seguro.\n\nEn caso de incapacidad total y permanente por accidente del Asegurado la Compañía garantizará la indemnización hasta la suma asegurada indicada en las condiciones particulares de esta Póliza para este amparo, después de un período continuo no menor de ciento ochenta (180) días de iniciada la incapacidad. La indemnización de beca estudiantil por incapacidad total y permanente a causa de accidente del Asegurado no es adicional al beneficio de beca estudiantil por muerte del Asegurado y por lo tanto, una vez reconocida la indemnización de beca estudiantil por incapacidad total y permanente a causa de accidente, la Compañía quedará libre de toda responsabilidad en lo que se refiere a la indemnización por muerte del Asegurado incapacitado y este quedará automáticamente excluido de la Póliza a la que se adhiere esta cláusula."
+        },
+        "BENEFICIO DE AUXILIO ESCOLAR": {
+          "encabezado_origen": "BENEFICIO DE AUXILIO ESCOLAR",
+          "pagina_inicio": 27,
+          "pagina_fin": 27,
+          "texto": "En caso de que la Compañía reconozca el amparo de beca estudiantil otorgado por esta cláusula, la Compañía reconocerá como beneficio de auxilio escolar el monto adicional estipulado en las condiciones particulares a la que se adhiere esta cláusula, a la familia del o los tutores de beneficiarios estipulados en las mismas condiciones."
+        }
+      }
+    }
+  ],
+  "clausulas_aclaratorias_pendientes": [
+    {
+      "id": "ap-ac-01",
+      "nombre": "AMPARO AUTOMÁTICO DE NUEVOS EMPLEADOS",
+      "tipo": "aclaratoria",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-142-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 18,
+          "pagina_fin": 18,
+          "texto": "Quedan automáticamente amparados por la presente cláusula todo nuevo empleado del Asegurado, siempre que este notifique a la Compañía, el ingreso, dentro de los 15 días siguientes a la fecha del mismo."
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-ac-02",
+      "nombre": "REVISIÓN DE SINIESTRALIDAD",
+      "tipo": "aclaratoria",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-147-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 28,
+          "pagina_fin": 28,
+          "texto": "La Compañía tendrá la facultad de revisar la siniestralidad durante la renovación de la Póliza a la que se adhiere esta cláusula y de considerar que esta supera los límites indicados en las condiciones particulares de la misma, se ajustará la prima proporcionalmente para el período no corrido del siniestro."
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-ac-03",
+      "nombre": "EXTENSIÓN DE VIGENCIA A PRORRATA",
+      "tipo": "aclaratoria",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-148-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 29,
+          "pagina_fin": 29,
+          "texto": "Queda aclarado y convenido que la Compañía, a simple solicitud del Asegurado, otorgará extensión de cobertura hasta por la cantidad de días indicados en las condiciones particulares a partir del vencimiento o aniversario de la póliza según sea el caso, facturando las primas a prorrata que correspondan, previo acuerdo con la Aseguradora."
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-ac-04",
+      "nombre": "NO CANCELACION INDIVIDUAL DE LA POLIZA",
+      "tipo": "aclaratoria",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-149-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 30,
+          "pagina_fin": 30,
+          "texto": "Queda convenido y entendido que, en adición a los términos, exclusiones, cláusulas y condiciones contenidos en la póliza o en ella endosados, la Compañía podrá cancelar anticipadamente y en cualquier tiempo esta póliza; entendiéndose que obligatoriamente tal decisión afectará también a todas las otras pólizas que conformen el programa de seguros del Asegurado, debiendo notificar tal decisión por lo menos con 30 días de anticipación a tal cancelación, especificando claramente la fecha de terminación de los mismos, y devolviendo al Asegurado las primas no devengadas a prorrata del tiempo no corrido en cada una de las pólizas."
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-ac-05",
+      "nombre": "NO CANCELACIÓN INDIVIDUAL DE COBERTURA",
+      "tipo": "aclaratoria",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-150-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 31,
+          "pagina_fin": 31,
+          "texto": "Queda entendido y convenido que, en adición a los términos, exclusiones, clausulas y condiciones contenidos en la póliza o en ella endosados, la compañía podrá cancelar anticipadamente y en cualquier tiempo cualquier cobertura de la póliza; entendiéndose que obligatoriamente tal decisión afectara también a toda la póliza, debiendo notificar tal decisión por lo menos sesenta (60) días antes de tal cancelación."
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-ac-06",
+      "nombre": "ADHESION",
+      "tipo": "aclaratoria",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-151-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 32,
+          "pagina_fin": 32,
+          "texto": "Queda convenido y declarado que la Póliza a la cual se incorpora esta cláusula, se sujetará a las siguientes condiciones adicionales:\n\nSi durante la vigencia de este seguro se presentaran modificaciones legales y apropiadas a las Condiciones Generales de la Póliza, que representaren un beneficio para el Asegurado, tales modificaciones quedarán automáticamente incorporadas a la Póliza, siempre y cuando no implique un aumento de riesgo a las condiciones originalmente pactadas o un aumento de prima."
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-ac-07",
+      "nombre": "AMPLIACIÓN DE AVISO DE SINIESTRO",
+      "tipo": "aclaratoria",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-152-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 33,
+          "pagina_fin": 33,
+          "texto": "Queda convenido y declarado que la Póliza a la cual se incorpora esta cláusula, se sujetará a las siguientes condiciones adicionales:\n\nEl asegurado dispone del número de días adicionales, establecido en las condiciones particulares, para la notificación de un siniestro. Este plazo adicional se cuenta a partir de aquel día en que la oficina principal del asegurado tenga conocimiento del hecho."
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-ac-08",
+      "nombre": "AJUSTADORES, LIQUIDADORES Y PERITOS DE MUTUO ACUERDO",
+      "tipo": "aclaratoria",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-153-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 34,
+          "pagina_fin": 34,
+          "texto": "Se deja establecido y convenido que en caso de presentarse un siniestro que requiera la participación de un ajustador, liquidador o perito, éste podrá ser designado de mutuo acuerdo con el Asegurado.\n\nPara el efecto, la Compañía presentará al Asegurado una terna de tres (3) ajustadores sobre los cuales se escogerá el que deba desempeñar la gestión."
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    },
+    {
+      "id": "ap-ac-09",
+      "nombre": "RENOVACIÓN AUTOMÁTICA",
+      "tipo": "aclaratoria",
+      "archivo_origen": "ACCIDENTES PERSONALES Clausulado.pdf",
+      "sha256": "a9edf0486bdcaaa424f6ed9d841f5463e5c836fe5f63b6b7cb7752f129472c31",
+      "registro_scvs": "SCVS-3-4-CA-154-979004422-14032023",
+      "fecha_registro": "2023-03-14",
+      "introduccion_retirada": null,
+      "estado": "pendiente_validacion_tecnica",
+      "apartados": {
+        "cobertura": {
+          "encabezado_origen": "Texto de la cláusula",
+          "pagina_inicio": 35,
+          "pagina_fin": 35,
+          "texto": "Queda entendido y convenido que, sujeto a los términos y condiciones de la Póliza arriba citada, a la cual se adhiere esta cláusula, la vigencia de esta póliza es anual, renovable automáticamente, con el consentimiento expreso del Asegurado al suscribir esta condición, por períodos iguales y sucesivos de un año.\n\nLa renovación se regirá por las políticas técnicas de la Compañía, por lo que en la fecha prevista para la renovación del seguro, la Compañía podrá ajustar la prima o deducibles, o establecer nuevas condiciones de aseguramiento, previo aviso por correo electrónico a la dirección electrónica registrada en la Póliza, o mediante una comunicación remitida al domicilio registrado por el Asegurado o Contratante, o por cualquier otro mecanismo de contacto, con al menos treinta (30) días de anticipación a la fecha de vencimiento del seguro. Se entenderá que el Asegurado o Contratante acepta el ajuste de prima o deducible, o las nuevas condiciones de aseguramiento, una vez que ha efectuado el pago de la prima correspondiente, caso contrario, terminará la vigencia de la póliza, y asimismo la responsabilidad de la Compañía.\n\nLa renovación automática en la que consiente el Asegurado con la suscripción de esta cláusula, aplicará únicamente para el primer año de vigencia de la Póliza, si el Asegurado autorizó que las cuotas de la prima sean debitadas automáticamente de su cuenta bancaria o tarjeta de crédito.\n\nEl Asegurado acepta y reconoce que la cobertura de las renovaciones efectivamente realizadas a través del contacto que realizará la Compañía o la agencia productora de seguros, aplicará únicamente si se encuentra al día en los pagos mensuales de la prima; y, consiente en que si no se puede realizar el débito de su cuenta bancaria o tarjeta de crédito, por un período de máximo dos meses consecutivos, la Compañía queda en la libertad de cancelar automáticamente la Póliza con sus coberturas, para lo que desde ya renuncia a ser notificado con dicha cancelación de forma expresa."
+        }
+      },
+      "condiciones_adicionales_pendientes": {}
+    }
+  ]
+}
