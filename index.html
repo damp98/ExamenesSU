@@ -2010,7 +2010,7 @@ const cvNormalize=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'
 const cvNode=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
 function cvStatus(text='',error=false){const e=cvEl('cvStatus');e.textContent=text;e.dataset.error=String(error);e.hidden=!text;if(error){const retry=cvNode('button','cv-secondary','Reintentar');retry.type='button';retry.addEventListener('click',()=>cvLoad(true));e.append(retry)}}
 function cvReset(){cvRequest++;cvRows=[];cvSelected=null;cvLoadedRamo=null;cvTab='cobertura';cvProduct='';cvAlliedOpen=false;cvEl('cvSearch').value='';cvEl('cvList').replaceChildren();cvEl('cvContent').replaceChildren();cvEl('cvLayout').hidden=true;cvStatus()}
-function cvNavSync(open){const menu=cvEl('cvNavRamos');menu.hidden=!open;document.querySelector('[data-nav="coberturas"]').setAttribute('aria-expanded',String(open));menu.querySelectorAll('[data-coverage-ramo]').forEach(b=>{const active=open&&b.dataset.coverageRamo===cvRamo;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})}
+function cvNavSync(open){const menu=cvEl('cvNavRamos');menu.hidden=!open;document.querySelector('[data-nav="coberturas"]').setAttribute('aria-expanded',String(open));menu.querySelectorAll('[data-coverage-ramo]').forEach(b=>{const active=open&&extCurrentView==='coberturas'&&b.dataset.coverageRamo===cvRamo;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})}
 cvCatalogs.forEach(r=>{const b=cvNode('button','ext-subitem');b.type='button';b.dataset.coverageRamo=r.id;b.append(cvNode('span','sub-dot'),document.createTextNode(r.label));b.addEventListener('click',()=>{if(cvRamo!==r.id){cvReset();cvRamo=r.id}extNavigate('coberturas')});cvEl('cvNavRamos').append(b)});
 async function cvLoad(force=false){
  if(!currentUser?.id||currentUser.mustChangePassword){cvReset();return}
@@ -2099,7 +2099,7 @@ function extNavigate(view){
 navButtons.forEach(btn=>btn.addEventListener('click',()=>{
  if(btn.dataset.nav==='inicio'){
    extNavigate('inicio');
- }else if(btn.dataset.nav==='coberturas'&&extCurrentView==='coberturas'){cvNavSync(cvEl('cvNavRamos').hidden);}
+ }else if(btn.dataset.nav==='coberturas'){cvNavSync(cvEl('cvNavRamos').hidden);}
  else extNavigate(btn.dataset.nav);
 }));
 document.querySelectorAll('[data-open-module]').forEach(b=>b.addEventListener('click',()=>extNavigate(b.dataset.openModule)));
